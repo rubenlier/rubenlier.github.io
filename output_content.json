@@ -1,1107 +1,1460 @@
 [
   {
-    "input_path": "https://raw.githubusercontent.com/rubenlier/rubenlier.github.io/master/headlines_latest.jsonl?nocache=1795831040",
-    "n_items": 2372,
-    "n_clusters": 2053,
+    "input_path": "https://raw.githubusercontent.com/rubenlier/rubenlier.github.io/master/headlines_latest.jsonl?nocache=1795882279",
+    "n_items": 2561,
+    "n_clusters": 2198,
     "clusters": [
       {
-        "score": 55.32075123195213,
-        "size": 13,
-        "n_sources": 13,
+        "score": 91.26757946295886,
+        "size": 19,
+        "n_sources": 18,
         "n_continents": 7,
         "continents": [
           "China",
-          "East Asia",
           "Europe East",
           "Europe North",
           "Middle East",
-          "North America",
-          "South America"
-        ],
-        "coherence": 0.8004577159881592,
-        "title": "Thanksgiving storms batter US, leaving hundreds of thousands without power",
-        "central_article": {
-          "title": "Thanksgiving storms batter US, leaving hundreds of thousands without power",
-          "url": "https://www.thenationalnews.com/news/us/2026/11/27/thanksgiving-storms-flight-delays-cancellations/",
-          "source_id": "thenationalnews.com",
-          "continent": "Middle East",
-          "published_at": null,
-          "scraped_at_utc": "2026-11-28T01:43:54.196960+00:00"
-        },
-        "members": [
-          {
-            "sim_to_centroid": 0.9121395945549011,
-            "article": {
-              "title": "Thanksgiving storms batter US, leaving hundreds of thousands without power",
-              "url": "https://www.thenationalnews.com/news/us/2026/11/27/thanksgiving-storms-flight-delays-cancellations/",
-              "source_id": "thenationalnews.com",
-              "continent": "Middle East",
-              "published_at": null,
-              "scraped_at_utc": "2026-11-28T01:43:54.196960+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.881933331489563,
-            "article": {
-              "title": "Stormy Thanksgiving weather causes delays and damages for many Americans",
-              "url": "https://www.pbs.org/newshour/show/stormy-thanksgiving-weather-causes-delays-and-damages-for-many-americans",
-              "source_id": "pbs.org",
-              "continent": "North America",
-              "published_at": null,
-              "scraped_at_utc": "2026-11-28T01:45:58.462032+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.8732466697692871,
-            "article": {
-              "title": "Major Thanksgiving storm brings flooding, flight delays across US",
-              "url": "https://www.bbc.com/news/articles/ckm2mz3prq77o",
-              "source_id": "bbc.com",
-              "continent": "Europe North",
-              "published_at": null,
-              "scraped_at_utc": "2026-11-28T01:41:22.943891+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.8303031921386719,
-            "article": {
-              "title": "國際 感恩節風暴襲美東造成數十萬戶停電 航班延誤、遊行改期",
-              "url": "https://www.cna.com.tw/news/aopl/202611280005.aspx",
-              "source_id": "cna.com.tw",
-              "continent": "East Asia",
-              "published_at": null,
-              "scraped_at_utc": "2026-11-28T01:47:49.441555+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.8284281492233276,
-            "article": {
-              "title": "全美感恩節假期受風暴夾擊 東岸多地水浸 中西部降雪逾1呎",
-              "url": "https://www.singtaousa.com/2026/11/27/news/usa/much-country-thanksgiving-featured-nasty-weather/",
-              "source_id": "singtaousa.com",
-              "continent": "China",
-              "published_at": null,
-              "scraped_at_utc": "2026-11-28T01:46:13.092511+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.8242738842964172,
-            "article": {
-              "title": "تواصل انقطاع الكهرباء عن مئات آلاف الأميركيين بعد عاصفة في عيد الشكر",
-              "url": "https://www.annahar.com/ar/370541/تواصل-انقطاع-الكهربا-عن-مئات-لاف-الأميركيين-بعد-عاصفة-في-عيد-الشكر",
-              "source_id": "annahar.com",
-              "continent": "Middle East",
-              "published_at": null,
-              "scraped_at_utc": "2026-11-28T01:44:10.129145+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.812701940536499,
-            "article": {
-              "title": "Major storm batters US on holiday",
-              "url": "https://www.chinadaily.com.cn/a/202611/28/WS6b0a0593e4b03ebf8519f1ea.html",
-              "source_id": "chinadaily.com.cn",
-              "continent": "China",
-              "published_at": null,
-              "scraped_at_utc": "2026-11-28T01:46:02.297719+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.7993721961975098,
-            "article": {
-              "title": "Chuva e vento causam inundações, atrasam voos e deixam quase 1 mi sem luz nos EUA",
-              "url": "https://www1.folha.uol.com.br/mundo/2026/11/tempestade-e-ventania-provocam-inundacoes-atrasam-voos-e-deixam-quase-1-milhao-sem-luz-nos-eua.shtml",
-              "source_id": "folha.uol.com.br",
-              "continent": "South America",
-              "published_at": null,
-              "scraped_at_utc": "2026-11-28T01:42:49.708919+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.7980941534042358,
-            "article": {
-              "title": "Power outages being restored after holiday storms hit U.S. East Coast",
-              "url": "https://www.theglobeandmail.com/world/article-us-thanksgiving-storm-power-east-coast/",
-              "source_id": "theglobeandmail.com",
-              "continent": "North America",
-              "published_at": null,
-              "scraped_at_utc": "2026-11-28T01:43:20.522648+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.7950693964958191,
-            "article": {
-              "title": "JAV po Padėkos dienos audros šimtai tūkstančių žmonių liko be elektros",
-              "url": "https://www.lrt.lt/naujienos/pasaulyje/6/3127502/jav-po-padekos-dienos-audros-simtai-tukstanciu-zmoniu-liko-be-elektros",
-              "source_id": "lrt.lt",
-              "continent": "Europe East",
-              "published_at": null,
-              "scraped_at_utc": "2026-11-28T01:44:49.905710+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.6894605755805969,
-            "article": {
-              "title": "Piden extremar precauciones por efectos de tormenta invernal",
-              "url": "https://www.reforma.com/piden-extremar-precauciones-por-efectos-de-tormenta-invernal/ar3322840?v=2",
-              "source_id": "reforma.com",
-              "continent": "North America",
-              "published_at": null,
-              "scraped_at_utc": "2026-11-28T01:42:31.183129+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.6857149004936218,
-            "article": {
-              "title": "Thanksgiving-lunch valt slecht: 15 medewerkers kliniek VS naar ziekenhuis",
-              "url": "https://www.rtl.nl/nieuws/opmerkelijk/artikel/5667609/voedselvergiftiging-thanksgiving-kliniek-florida",
-              "source_id": "rtl.nl",
-              "continent": "Europe North",
-              "published_at": null,
-              "scraped_at_utc": "2026-11-28T01:41:32.444209+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.6752122640609741,
-            "article": {
-              "title": "The truth behind Thanksgiving 405 Freeway gridlock",
-              "url": "https://www.latimes.com/california/story/2026-11-26/truth-behind-thanksgiving-405-freeway-gridlock",
-              "source_id": "latimes.com",
-              "continent": "North America",
-              "published_at": null,
-              "scraped_at_utc": "2026-11-28T01:45:50.592732+00:00"
-            }
-          }
-        ]
-      },
-      {
-        "score": 37.35171711098796,
-        "size": 8,
-        "n_sources": 8,
-        "n_continents": 6,
-        "continents": [
-          "China",
-          "Europe East",
-          "Europe North",
-          "Europe South",
-          "Middle East",
-          "North America"
-        ],
-        "coherence": 0.8498355746269226,
-        "title": "Canada's top court largely upholds Quebec ban on religious symbols for public servants",
-        "central_article": {
-          "title": "Canada's top court largely upholds Quebec ban on religious symbols for public servants",
-          "url": "https://www.bbc.com/news/articles/cq3dgpy9lem3o",
-          "source_id": "bbc.com",
-          "continent": "Europe North",
-          "published_at": null,
-          "scraped_at_utc": "2026-11-28T01:41:22.943891+00:00"
-        },
-        "members": [
-          {
-            "sim_to_centroid": 0.9438705444335938,
-            "article": {
-              "title": "Canada's top court largely upholds Quebec ban on religious symbols for public servants",
-              "url": "https://www.bbc.com/news/articles/cq3dgpy9lem3o",
-              "source_id": "bbc.com",
-              "continent": "Europe North",
-              "published_at": null,
-              "scraped_at_utc": "2026-11-28T01:41:22.943891+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.9289253950119019,
-            "article": {
-              "title": "Canada’s top court upholds Quebec ban on religious symbols for public servants",
-              "url": "https://www.scmp.com/news/world/united-states-canada/article/3376103/canadas-top-court-upholds-quebec-ban-religious-symbols-public-servants?module=top_story&pgtype=homepage",
-              "source_id": "scmp.com",
-              "continent": "China",
-              "published_at": null,
-              "scraped_at_utc": "2026-11-28T01:45:59.584184+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.9256249666213989,
-            "article": {
-              "title": "Canada's Supreme Court largely upholds a Quebec ban on religious symbols for public servants",
-              "url": "https://www.pbs.org/newshour/world/canadas-supreme-court-largely-upholds-a-quebec-ban-on-religious-symbols-for-public-servants",
-              "source_id": "pbs.org",
-              "continent": "North America",
-              "published_at": null,
-              "scraped_at_utc": "2026-11-28T01:45:58.462032+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.8848491311073303,
-            "article": {
-              "title": "5 , Canada’s top court largely upholds Quebec’s religious symbols ban",
-              "url": "https://www.aljazeera.com/news/2026/11/27/canadas-top-court-largely-upholds-quebecs-religious-symbols-ban",
-              "source_id": "aljazeera.com",
-              "continent": "Middle East",
-              "published_at": null,
-              "scraped_at_utc": "2026-11-28T01:43:52.910147+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.8419626951217651,
-            "article": {
-              "title": "加拿大最高法院基本維持魁北克省禁止公務員佩戴宗教標誌的禁令",
-              "url": "https://www.singtaousa.com/2026/11/27/news/world/canadas-supreme-court-largely-upholds-a-quebec-ban-on-religious-symbols-for-public-servants/",
-              "source_id": "singtaousa.com",
-              "continent": "China",
-              "published_at": null,
-              "scraped_at_utc": "2026-11-28T01:46:13.092511+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.765238881111145,
-            "article": {
-              "title": "Kanados Aukščiausiasis Teismas paliko galioti Kvebeko pasaulietiškumo įstatymą",
-              "url": "https://www.lrt.lt/naujienos/pasaulyje/6/3127508/kanados-auksciausiasis-teismas-paliko-galioti-kvebeko-pasaulietiskumo-istatyma",
-              "source_id": "lrt.lt",
-              "continent": "Europe East",
-              "published_at": null,
-              "scraped_at_utc": "2026-11-28T01:44:49.905710+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.7605990171432495,
-            "article": {
-              "title": "المحكمة العليا الكندية تصادق على قانون علمانية كيبيك",
-              "url": "https://www.annahar.com/international/world/370566/المحكمة-العليا-الكندية-تصادق-على-قانون-علمانية-كيبيك",
-              "source_id": "annahar.com",
-              "continent": "Middle East",
-              "published_at": null,
-              "scraped_at_utc": "2026-11-28T01:44:10.129145+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.7476140856742859,
-            "article": {
-              "title": "La Cour suprême canadienne consacre la laïcité au Québec dans une décision historique",
-              "url": "https://www.lemonde.fr/international/article/2026/11/27/la-cour-supreme-canadienne-consacre-la-laicite-au-quebec-dans-une-decision-historique_6815937_3210.html",
-              "source_id": "lemonde.fr",
-              "continent": "Europe South",
-              "published_at": null,
-              "scraped_at_utc": "2026-11-28T01:42:08.411339+00:00"
-            }
-          }
-        ]
-      },
-      {
-        "score": 36.821165549584705,
-        "size": 8,
-        "n_sources": 8,
-        "n_continents": 7,
-        "continents": [
-          "China",
-          "East Asia",
-          "Europe East",
-          "Europe South",
-          "Middle East",
-          "North America",
+          "Oceania",
+          "South America",
           "South Asia"
         ],
-        "coherence": 0.8161442279815674,
-        "title": "US military fires on ship attempting to breach Iran blockade",
+        "coherence": 0.8355027437210083,
+        "title": "Afghanistan school explosion kills 7 pupils, over 90 injured",
         "central_article": {
-          "title": "US military fires on ship attempting to breach Iran blockade",
-          "url": "https://www.newarab.com/news/us-military-fires-ship-attempting-breach-iran-blockade",
-          "source_id": "newarab.com",
-          "continent": "Middle East",
-          "published_at": null,
-          "scraped_at_utc": "2026-11-28T01:44:05.694272+00:00"
-        },
-        "members": [
-          {
-            "sim_to_centroid": 0.8911003470420837,
-            "article": {
-              "title": "US military fires on ship attempting to breach Iran blockade",
-              "url": "https://www.newarab.com/news/us-military-fires-ship-attempting-breach-iran-blockade",
-              "source_id": "newarab.com",
-              "continent": "Middle East",
-              "published_at": null,
-              "scraped_at_utc": "2026-11-28T01:44:05.694272+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.8859788179397583,
-            "article": {
-              "title": "U.S. strikes vessel attempting blockade run near Iran",
-              "url": "https://www.hindustantimes.com/world-news/us-strikes-vessel-attempting-blockade-run-near-iran-101795809438527.html",
-              "source_id": "hindustantimes.com",
-              "continent": "South Asia",
-              "published_at": null,
-              "scraped_at_utc": "2026-11-28T01:46:27.679490+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.8581565618515015,
-            "article": {
-              "title": "США показали видео удара по кораблю, пытавшемуся прорвать блокаду против Ирана",
-              "url": "https://tengrinews.kz/world_news/ssha-pokazali-video-udara-korablyu-pyitavshemusya-prorvat-614074/",
-              "source_id": "tengrinews.kz",
-              "continent": "Europe East",
-              "published_at": null,
-              "scraped_at_utc": "2026-11-28T01:44:54.826164+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.7883355617523193,
-            "article": {
-              "title": "US strikes alleged Iran blockade runner (VIDEO)",
-              "url": "https://www.rt.com/news/649442-us-strike-iran-blockade-runner/",
-              "source_id": "rt.com",
-              "continent": "Europe East",
-              "published_at": null,
-              "scraped_at_utc": "2026-11-28T01:44:42.338923+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.7850244641304016,
-            "article": {
-              "title": "美军称在阿曼湾击中一艘货船使其丧失航行能力",
-              "url": "https://www.xinhuanet.com/20261128/0a32718c1a9743cd8dbe131c4ca72785/c.html",
-              "source_id": "xinhuanet.com",
-              "continent": "China",
-              "published_at": null,
-              "scraped_at_utc": "2026-11-28T01:46:05.405737+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.7781356573104858,
-            "article": {
-              "title": "國際 美軍擊癱試圖駛離伊朗商船 德黑蘭誓言突破美國封鎖",
-              "url": "https://www.cna.com.tw/news/aopl/202611280013.aspx",
-              "source_id": "cna.com.tw",
-              "continent": "East Asia",
-              "published_at": null,
-              "scraped_at_utc": "2026-11-28T01:47:49.441555+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.7773316502571106,
-            "article": {
-              "title": "U.S. military says it disabled another ship that tried to breach naval blockade on Iranian ports By Konstantin Toropin, Associated Press",
-              "url": "https://www.pbs.org/newshour/world/u-s-military-says-it-disabled-another-ship-that-tried-to-breach-naval-blockade-on-iranian-ports",
-              "source_id": "pbs.org",
-              "continent": "North America",
-              "published_at": null,
-              "scraped_at_utc": "2026-11-28T01:45:58.462032+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.765090823173523,
-            "article": {
-              "title": "Ticker : Iran-Krieg: US-Militär meldet Angriff auf Handelsschiff im Golf von Oman",
-              "url": "https://www.nzz.ch/international/iran-krieg-bahrain-geraet-erneut-unter-iranischen-beschuss-ld.10021246",
-              "source_id": "nzz.ch",
-              "continent": "Europe South",
-              "published_at": null,
-              "scraped_at_utc": "2026-11-28T01:41:47.364564+00:00"
-            }
-          }
-        ]
-      },
-      {
-        "score": 34.64539016693806,
-        "size": 8,
-        "n_sources": 8,
-        "n_continents": 6,
-        "continents": [
-          "China",
-          "Europe East",
-          "Europe North",
-          "Europe South",
-          "North America",
-          "South Asia"
-        ],
-        "coherence": 0.8347927331924438,
-        "title": "Zelensky likens Trump calling Putin a ‘friend’ to friendship with Hitler during WWII",
-        "central_article": {
-          "title": "Zelensky likens Trump calling Putin a ‘friend’ to friendship with Hitler during WWII",
-          "url": "https://www.theglobeandmail.com/world/article-zelensky-trump-putin-friend-remark-hitler/",
-          "source_id": "theglobeandmail.com",
-          "continent": "North America",
-          "published_at": null,
-          "scraped_at_utc": "2026-11-28T01:43:20.522648+00:00"
-        },
-        "members": [
-          {
-            "sim_to_centroid": 0.9060149192810059,
-            "article": {
-              "title": "Zelensky likens Trump calling Putin a ‘friend’ to friendship with Hitler during WWII",
-              "url": "https://www.theglobeandmail.com/world/article-zelensky-trump-putin-friend-remark-hitler/",
-              "source_id": "theglobeandmail.com",
-              "continent": "North America",
-              "published_at": null,
-              "scraped_at_utc": "2026-11-28T01:43:20.522648+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.8821589350700378,
-            "article": {
-              "title": "Karas Ukrainoje. Zelenskis pasmerkė Trumpą už tai, kad šis Putiną pavadino savo „draugu“",
-              "url": "https://www.lrt.lt/naujienos/pasaulyje/6/3127007/karas-ukrainoje-zelenskis-pasmerke-trumpa-uz-tai-kad-sis-putina-pavadino-savo-draugu",
-              "source_id": "lrt.lt",
-              "continent": "Europe East",
-              "published_at": null,
-              "scraped_at_utc": "2026-11-28T01:44:49.905710+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.8641279339790344,
-            "article": {
-              "title": "Putin is a killer. He can’t be Trump’s friend, says Zelensky",
-              "url": "https://www.thetimes.com/world/russia-ukraine-war/article/president-zelensky-trump-putin-kyiv-njbf000kp",
-              "source_id": "thetimes.com",
-              "continent": "Europe North",
-              "published_at": null,
-              "scraped_at_utc": "2026-11-28T01:41:24.620468+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.8320193290710449,
-            "article": {
-              "title": "Oorlog Rusland-Oekraïne Zelensky hekelt \"vreemde vriendschap\" tussen Trump en Poetin: \"Alsof Hitler je vriend is tijdens WOII\" vr 27 nov.",
-              "url": "https://www.vrt.be/vrtnws/nl/2026/11/27/oorlog-rusland-oekraine-volodymyr-zelensky-donald-trump-vladimir/",
-              "source_id": "vrt.be",
-              "continent": "Europe South",
-              "published_at": null,
-              "scraped_at_utc": "2026-11-28T01:42:15.210691+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.8273648023605347,
-            "article": {
-              "title": "特朗普稱普京「我的朋友」 澤連斯基：就像二戰時視希特拉為友",
-              "url": "https://www.singtaousa.com/2026/11/27/news/world/zelenskyy-trump-calling-putin-friend-like-hitler-viewed-friend-wwii/",
-              "source_id": "singtaousa.com",
-              "continent": "China",
-              "published_at": null,
-              "scraped_at_utc": "2026-11-28T01:46:13.092511+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.8181524276733398,
-            "article": {
-              "title": "ট্রাম্পের পুতিনকে বন্ধু বলাটা হিটলারকে বন্ধু বলার মতো: জেলেনস্কি",
-              "url": "https://www.prothomalo.com/world/eegpky4yql",
-              "source_id": "prothomalo.com",
-              "continent": "South Asia",
-              "published_at": null,
-              "scraped_at_utc": "2026-11-28T01:46:31.293293+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.7767760157585144,
-            "article": {
-              "title": "Zelensky launches new attack on Trump",
-              "url": "https://www.rt.com/news/649423-zelensky-trump-putin-patriots/",
-              "source_id": "rt.com",
-              "continent": "Europe East",
-              "published_at": null,
-              "scraped_at_utc": "2026-11-28T01:44:42.338923+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.7717272043228149,
-            "article": {
-              "title": "Funke Mediengruppe Ukrainer lässt Hitler-Vergleich folgen „Ist schon seltsam“: Selenskyj kritisiert Trumps Kumpelei mit „Mörder“ Putin",
-              "url": "https://www.abendblatt.de/politik/article413794244/ist-schon-seltsam-selenskyj-kritisiert-trumps-kumpelei-mit-moerder-putin.html",
-              "source_id": "abendblatt.de",
-              "continent": "Europe North",
-              "published_at": null,
-              "scraped_at_utc": "2026-11-28T01:41:46.070305+00:00"
-            }
-          }
-        ]
-      },
-      {
-        "score": 26.28023379701033,
-        "size": 10,
-        "n_sources": 7,
-        "n_continents": 5,
-        "continents": [
-          "China",
-          "Europe East",
-          "Europe North",
-          "Middle East",
-          "South America"
-        ],
-        "coherence": 0.8426938056945801,
-        "title": "Putin presenta un nuevo submarino nuclear",
-        "central_article": {
-          "title": "Putin presenta un nuevo submarino nuclear",
-          "url": "https://elcomercio.pe/mundo/europa/vladimir-putin-presenta-un-nuevo-submarino-nuclear-rusia-ultimas-noticia/",
-          "source_id": "elcomercio.pe",
-          "continent": "South America",
-          "published_at": null,
-          "scraped_at_utc": "2026-11-28T01:42:56.131122+00:00"
-        },
-        "members": [
-          {
-            "sim_to_centroid": 0.911777138710022,
-            "article": {
-              "title": "Putin presenta un nuevo submarino nuclear",
-              "url": "https://elcomercio.pe/mundo/europa/vladimir-putin-presenta-un-nuevo-submarino-nuclear-rusia-ultimas-noticia/",
-              "source_id": "elcomercio.pe",
-              "continent": "South America",
-              "published_at": null,
-              "scraped_at_utc": "2026-11-28T01:42:56.131122+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.9026226997375488,
-            "article": {
-              "title": "Putin präsentiert neues russisches Atom-U-Boot „Perm“",
-              "url": "https://www.diepresse.com/41499620/putin-praesentiert-neues-russisches-atom-u-boot",
-              "source_id": "diepresse.com",
-              "continent": "Europe North",
-              "published_at": null,
-              "scraped_at_utc": "2026-11-28T01:41:42.859485+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.9004325866699219,
-            "article": {
-              "title": "Putin præsenterer ny atomubåd",
-              "url": "https://www.dr.dk/nyheder/udland/live-krigen-i-ukraine",
-              "source_id": "dr.dk",
-              "continent": "Europe North",
-              "published_at": null,
-              "scraped_at_utc": "2026-11-28T01:41:59.941722+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.8911879658699036,
-            "article": {
-              "title": "Putin unveils new Russian nuclear-powered submarine with hypersonic weapons",
-              "url": "https://www.aljazeera.com/news/2026/11/27/putin-unveils-new-russian-nuclear-powered-submarine-with-hypersonic-weapons",
-              "source_id": "aljazeera.com",
-              "continent": "Middle East",
-              "published_at": null,
-              "scraped_at_utc": "2026-11-28T01:43:52.910147+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.8754132986068726,
-            "article": {
-              "title": "Vladimir Putin løfter sløret for ny atomubåd",
-              "url": "https://www.dr.dk/nyheder/udland/live-krigen-i-ukraine?focusId=12928744",
-              "source_id": "dr.dk",
-              "continent": "Europe North",
-              "published_at": null,
-              "scraped_at_utc": "2026-11-28T01:41:59.941722+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.8320278525352478,
-            "article": {
-              "title": "Russia's defense industry Putin partakes in flag-raising ceremony on submarine Perm",
-              "url": "https://tass.com/politics/2226157",
-              "source_id": "tass.com",
-              "continent": "Europe East",
-              "published_at": null,
-              "scraped_at_utc": "2026-11-28T01:44:45.436997+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.7989593744277954,
-            "article": {
-              "title": "普京：俄新型核潜艇“彼尔姆”号将加入太平洋舰队",
-              "url": "https://www.xinhuanet.com/20261128/6587b75f34a441ddbc6446a071d63882/c.html",
-              "source_id": "xinhuanet.com",
-              "continent": "China",
-              "published_at": null,
-              "scraped_at_utc": "2026-11-28T01:46:05.405737+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.7949063777923584,
-            "article": {
-              "title": "Владимир Путин поднял флаг на атомном подводном ракетоносце «Пермь»",
-              "url": "https://www.kommersant.ru/doc/9144586",
-              "source_id": "kommersant.ru",
-              "continent": "Europe East",
-              "published_at": null,
-              "scraped_at_utc": "2026-11-28T01:44:43.649791+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.7679657340049744,
-            "article": {
-              "title": "Russia's defense industry Putin describes nuclear-powered sub Perm as weapon of global scale",
-              "url": "https://tass.com/defense/2226109",
-              "source_id": "tass.com",
-              "continent": "Europe East",
-              "published_at": null,
-              "scraped_at_utc": "2026-11-28T01:44:45.436997+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.7516449689865112,
-            "article": {
-              "title": "Putin arrives in Severodvinsk",
-              "url": "https://tass.com/politics/2226107",
-              "source_id": "tass.com",
-              "continent": "Europe East",
-              "published_at": null,
-              "scraped_at_utc": "2026-11-28T01:44:45.436997+00:00"
-            }
-          }
-        ]
-      },
-      {
-        "score": 22.629835323222096,
-        "size": 8,
-        "n_sources": 8,
-        "n_continents": 4,
-        "continents": [
-          "China",
-          "Europe North",
-          "Middle East",
-          "South America"
-        ],
-        "coherence": 0.8307066559791565,
-        "title": "Ukraine says it used laser weapon to shoot down Russian drone for first time",
-        "central_article": {
-          "title": "Ukraine says it used laser weapon to shoot down Russian drone for first time",
-          "url": "https://www.scmp.com/news/world/russia-central-asia/article/3376104/ukraine-says-it-used-laser-weapon-shoot-down-russian-drone-first-time?module=top_story&pgtype=homepage",
+          "title": "Afghanistan school explosion kills 7 pupils, over 90 injured",
+          "url": "https://www.scmp.com/news/world/russia-central-asia/article/3376136/afghanistan-school-explosion-kills-7-pupils-over-90-injured?module=top_story&pgtype=homepage",
           "source_id": "scmp.com",
           "continent": "China",
           "published_at": null,
-          "scraped_at_utc": "2026-11-28T01:45:59.584184+00:00"
+          "scraped_at_utc": "2026-11-28T15:56:20.983690+00:00"
         },
         "members": [
           {
-            "sim_to_centroid": 0.9032264351844788,
+            "sim_to_centroid": 0.9033291935920715,
             "article": {
-              "title": "Ukraine says it used laser weapon to shoot down Russian drone for first time",
-              "url": "https://www.scmp.com/news/world/russia-central-asia/article/3376104/ukraine-says-it-used-laser-weapon-shoot-down-russian-drone-first-time?module=top_story&pgtype=homepage",
+              "title": "Afghanistan school explosion kills 7 pupils, over 90 injured",
+              "url": "https://www.scmp.com/news/world/russia-central-asia/article/3376136/afghanistan-school-explosion-kills-7-pupils-over-90-injured?module=top_story&pgtype=homepage",
               "source_id": "scmp.com",
               "continent": "China",
               "published_at": null,
-              "scraped_at_utc": "2026-11-28T01:45:59.584184+00:00"
+              "scraped_at_utc": "2026-11-28T15:56:20.983690+00:00"
             }
           },
           {
-            "sim_to_centroid": 0.8957910537719727,
+            "sim_to_centroid": 0.902041494846344,
             "article": {
-              "title": "Ukraine downs Russian drone with laser in combat first",
-              "url": "https://www.thetimes.com/world/russia-ukraine-war/article/ukraine-laser-beam-russian-drone-gvwqr9jnd",
-              "source_id": "thetimes.com",
+              "title": "Explosion at Afghanistan school kills seven students, wounds 97 people",
+              "url": "https://www.abc.net.au/news/2026-11-28/explosion-at-afghanistan-school/107438626",
+              "source_id": "abc.net.au",
+              "continent": "Oceania",
+              "published_at": null,
+              "scraped_at_utc": "2026-11-28T15:53:15.793694+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.8894211053848267,
+            "article": {
+              "title": "Minst tio döda i explosion vid skola i Afghanistan",
+              "url": "https://www.dn.se/direkt/2026-11-28/minst-tio-doda-i-explosion-vid-skola-i-afghanistan/",
+              "source_id": "dn.se",
               "continent": "Europe North",
               "published_at": null,
-              "scraped_at_utc": "2026-11-28T01:41:24.620468+00:00"
+              "scraped_at_utc": "2026-11-28T15:51:41.104602+00:00"
             }
           },
           {
-            "sim_to_centroid": 0.8827707767486572,
+            "sim_to_centroid": 0.8838262557983398,
             "article": {
-              "title": "Ukraine gelingt Abschuss einer russischen Drohne mit einem Lasersystem",
-              "url": "https://www.welt.de/politik/ausland/article6b0a23aa741a4ef94784ae66/ukraine-krieg-ukraine-gelingt-abschuss-einer-russischen-drohne-mit-einem-lasersystem.html",
-              "source_id": "welt.de",
+              "title": "Afghanistan school blast kills 7 students, injures up to 99",
+              "url": "https://kathmandupost.com/world/2026/11/28/afghanistan-school-blast-kills-7-students-injures-up-to-99",
+              "source_id": "kathmandupost.com",
+              "continent": "South Asia",
+              "published_at": null,
+              "scraped_at_utc": "2026-11-28T15:57:05.620253+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.8823732137680054,
+            "article": {
+              "title": "At least seven killed, 97 injured in explosion at a middle school in eastern Afghanistan",
+              "url": "https://www.thehindu.com/news/international/several-students-reportedly-killed-wounded-in-explosion-at-a-middle-school-in-eastern-afghanistan/article71753929.ece",
+              "source_id": "thehindu.com",
+              "continent": "South Asia",
+              "published_at": null,
+              "scraped_at_utc": "2026-11-28T15:56:50.302828+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.8818613290786743,
+            "article": {
+              "title": "7 students killed in Afghanistan school blast; at least 99 hurt",
+              "url": "https://timesofindia.indiatimes.com/world/south-asia/several-students-killed-in-explosion-at-school-in-afghanistans-kunar-province/articleshow/136241941.cms",
+              "source_id": "timesofindia.indiatimes.com",
+              "continent": "South Asia",
+              "published_at": null,
+              "scraped_at_utc": "2026-11-28T15:56:46.539561+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.876501739025116,
+            "article": {
+              "title": "10 человек погибли и более 100 пострадали при взрыве в школе в Афганистане",
+              "url": "https://www.kommersant.ru/doc/9145070",
+              "source_id": "kommersant.ru",
+              "continent": "Europe East",
+              "published_at": null,
+              "scraped_at_utc": "2026-11-28T15:54:54.208374+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.8737667798995972,
+            "article": {
+              "title": "Zeven leerlingen gedood bij zware explosie nabij Afghaanse school",
+              "url": "https://www.rtl.nl/nieuws/buitenland/artikel/5667705/zeven-leerlingen-gedood-bij-zware-explosie-nabij-afghaanse-school",
+              "source_id": "rtl.nl",
               "continent": "Europe North",
               "published_at": null,
-              "scraped_at_utc": "2026-11-28T01:41:40.425519+00:00"
+              "scraped_at_utc": "2026-11-28T15:51:16.777629+00:00"
             }
           },
           {
-            "sim_to_centroid": 0.8129863142967224,
+            "sim_to_centroid": 0.8737342357635498,
             "article": {
-              "title": "Russian drone strikes hit Ukraine's energy, rail and civilian infrastructure, causing deaths",
-              "url": "https://www.euronews.com/2026/11/27/russian-drone-strikes-hit-ukraines-energy-rail-and-civilian-infrastructure-causing-deaths",
-              "source_id": "euronews.com",
-              "continent": "Europe North",
+              "title": "V eksploziji pri afganistanski šoli ubitih najmanj deset učencev",
+              "url": "https://www.delo.si/novice/svet/v-eksploziji-pri-afganistanski-soli-ubitih-najmanj-deset-ucencev",
+              "source_id": "delo.si",
+              "continent": "Europe East",
               "published_at": null,
-              "scraped_at_utc": "2026-11-28T01:41:27.581608+00:00"
+              "scraped_at_utc": "2026-11-28T15:54:42.261210+00:00"
             }
           },
           {
-            "sim_to_centroid": 0.8009872436523438,
+            "sim_to_centroid": 0.850572943687439,
             "article": {
-              "title": "Rusia repele un ataque ucraniano contra Moscú con más de una decena de drones",
-              "url": "https://www.latercera.com/mundo/noticia/rusia-repele-un-ataque-ucraniano-contra-moscu-con-mas-de-una-decena-de-drones/",
-              "source_id": "latercera.com",
-              "continent": "South America",
+              "title": "阿富汗一中学附近爆炸致10人死亡、逾110人受伤",
+              "url": "https://www.xinhuanet.com/20261128/117e0005641b4dd384c36edaad365daf/c.html",
+              "source_id": "xinhuanet.com",
+              "continent": "China",
               "published_at": null,
-              "scraped_at_utc": "2026-11-28T01:42:57.591604+00:00"
+              "scraped_at_utc": "2026-11-28T15:56:28.267114+00:00"
             }
           },
           {
-            "sim_to_centroid": 0.7965736985206604,
+            "sim_to_centroid": 0.816556453704834,
             "article": {
-              "title": "أوكرانيا تؤكد استخدام ليزر لإسقاط طائرة مسيّرة روسية",
-              "url": "https://www.annahar.com/ar/370550/أوكرانيا-تؤكد-استخدام-ليزر-لإسقاط-طائرة-مسيرة-روسية",
-              "source_id": "annahar.com",
+              "title": "مقتل وجرح العشرات في انفجار داخل مدرسة بولاية كونر شرقي أفغانستان",
+              "url": "https://www.aljazeera.net/news/2026/11/28/%d8%b9%d8%a7%d8%ac%d9%84-%d9%85%d8%b3%d8%a4%d9%88%d9%84-%d8%a3%d9%81%d8%ba%d8%a7%d9%86%d9%8a-%d9%84%d9%84%d8%ac%d8%b2%d9%8a%d8%b1%d8%a9-%d9%82%d8%aa%d9%84%d9%89-%d9%88%d8%ac%d8%b1%d8%ad%d9%89",
+              "source_id": "aljazeera.net",
               "continent": "Middle East",
               "published_at": null,
-              "scraped_at_utc": "2026-11-28T01:44:10.129145+00:00"
+              "scraped_at_utc": "2026-11-28T15:53:52.573245+00:00"
             }
           },
           {
-            "sim_to_centroid": 0.7896892428398132,
+            "sim_to_centroid": 0.8161541819572449,
             "article": {
-              "title": "Russian military flotilla heading to Libya turned around after Ukrainian drones sunk warship",
-              "url": "https://www.jpost.com/international/internationalrussia-ukraine-war/article-916342",
-              "source_id": "jpost.com",
-              "continent": "Middle East",
-              "published_at": null,
-              "scraped_at_utc": "2026-11-28T01:43:55.356479+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.7636284828186035,
-            "article": {
-              "title": "‘Bear trap’: Ukraine hails new operation as Russian casualties mount",
-              "url": "https://www.aljazeera.com/news/2026/11/27/ukraine-rejects-unfavourable-compromises-as-it-frees-more-territory",
+              "title": "At least 10 students killed in blast beside school in Afghanistan’s Kunar",
+              "url": "https://www.aljazeera.com/news/2026/11/28/students-killed-injured-in-school-explosion-in-afghanistans-kunar-region",
               "source_id": "aljazeera.com",
               "continent": "Middle East",
               "published_at": null,
-              "scraped_at_utc": "2026-11-28T01:43:52.910147+00:00"
+              "scraped_at_utc": "2026-11-28T15:53:48.613607+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.8085695505142212,
+            "article": {
+              "title": "tragédia no afeganistão Explosão perto de escola mata 7 estudantes e fere cerca de 100 na provícia de Kunar, no nordeste do país - Qazafi Mal/Xinhua",
+              "url": "https://www1.folha.uol.com.br/mundo/2026/11/explosao-perto-de-escola-mata-7-estudantes-e-fere-cerca-de-100-no-afeganistao.shtml",
+              "source_id": "folha.uol.com.br",
+              "continent": "South America",
+              "published_at": null,
+              "scraped_at_utc": "2026-11-28T15:52:41.597671+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.7882871627807617,
+            "article": {
+              "title": "Afganistan'da patlama! Çok sayıda ölü ve yaralı",
+              "url": "https://www.hurriyet.com.tr/dunya/afganistanda-patlama-6-ogrenci-hayatini-kaybetti-43394163",
+              "source_id": "hurriyet.com.tr",
+              "continent": "Middle East",
+              "published_at": null,
+              "scraped_at_utc": "2026-11-28T15:53:58.190130+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.7880306839942932,
+            "article": {
+              "title": "Afghanistan Opnieuw doden bij een explosie bij een school in Afghanistan, meer dan 100 gewonden Bij de explosie in de oostelijke stad Asadabad vielen tien doden. Het is de derde dodelijke explosie bij een school deze maand in Afghanistan.",
+              "url": "https://www.nrc.nl/nieuws/2026/11/28/opnieuw-doden-bij-een-explosie-bij-een-school-in-afghanistan-meer-dan-100-gewonden-a4942512",
+              "source_id": "nrc.nl",
+              "continent": "Europe North",
+              "published_at": null,
+              "scraped_at_utc": "2026-11-28T15:51:15.386501+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.7826172113418579,
+            "article": {
+              "title": "পাক সীমান্তবর্তী আফগানিস্তানের স্কুলে বিস্ফোরণ, ৭ পড়ুয়ার মৃত্যু,...",
+              "url": "https://bartamanpatrika.com/news/explosion-at-a-school-in-afghanistan-near-the-pakistan-border-7-students-killed-over-a-hundred-injured",
+              "source_id": "bartamanpatrika.com",
+              "continent": "South Asia",
+              "published_at": null,
+              "scraped_at_utc": "2026-11-28T15:57:01.583417+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.7740212678909302,
+            "article": {
+              "title": "Afghanistan explosion kills 10 students and injures more than 100, official says A spokesman for Afghanistan's interior ministry says the blast was caused by carelessness at an explosives depot nearby. 2 hrs ago Asia",
+              "url": "https://www.bbc.com/news/articles/ckp80jyz6dl8o",
+              "source_id": "bbc.com",
+              "continent": "Europe North",
+              "published_at": null,
+              "scraped_at_utc": "2026-11-28T15:51:06.025359+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.7628998756408691,
+            "article": {
+              "title": "Kunar blast students : 7 students martyred, 97 injured in blast near school in Kunar",
+              "url": "https://pajhwok.com/2026/11/28/7-students-martyred-97-injured-in-blast-near-school-in-kunar/",
+              "source_id": "pajhwok.com",
+              "continent": "South Asia",
+              "published_at": null,
+              "scraped_at_utc": "2026-11-28T15:57:11.058875+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.7199883460998535,
+            "article": {
+              "title": "阿富汗库纳尔省爆炸事件已致7死97伤",
+              "url": "https://www.xinhuanet.com/20261128/a06fcd9bcd9041fa9f7cb82c09c8e73f/c.html",
+              "source_id": "xinhuanet.com",
+              "continent": "China",
+              "published_at": null,
+              "scraped_at_utc": "2026-11-28T15:56:28.267114+00:00"
             }
           }
         ]
       },
       {
-        "score": 22.13908396502501,
-        "size": 6,
-        "n_sources": 6,
-        "n_continents": 4,
+        "score": 82.9115306727317,
+        "size": 15,
+        "n_sources": 15,
+        "n_continents": 7,
         "continents": [
-          "China",
+          "Africa",
+          "East Asia",
+          "Europe East",
           "Europe North",
           "Europe South",
-          "South Asia"
+          "Middle East",
+          "South America"
         ],
-        "coherence": 0.8838581442832947,
-        "title": "Hacker dringen offenbar in zentrale Cloud-Plattform der US-Luftwaffe ein",
+        "coherence": 0.852762758731842,
+        "title": "Israel mata a dos trabajadores de Médicos Sin Fronteras en un ataque en ciudad de Gaza",
         "central_article": {
-          "title": "Hacker dringen offenbar in zentrale Cloud-Plattform der US-Luftwaffe ein",
-          "url": "https://www.diepresse.com/41499316/hacker-dringen-in-zentrale-cloud-plattform-der-us-luftwaffe-ein",
-          "source_id": "diepresse.com",
-          "continent": "Europe North",
+          "title": "Israel mata a dos trabajadores de Médicos Sin Fronteras en un ataque en ciudad de Gaza",
+          "url": "https://elcomercio.pe/mundo/oriente-medio/israel-mata-a-dos-trabajadores-de-medicos-sin-fronteras-en-un-ataque-en-ciudad-de-gaza-hospital-al-shifa-hamas-ultimas-noticia/",
+          "source_id": "elcomercio.pe",
+          "continent": "South America",
           "published_at": null,
-          "scraped_at_utc": "2026-11-28T01:41:42.859485+00:00"
+          "scraped_at_utc": "2026-11-28T15:52:48.237743+00:00"
         },
         "members": [
           {
-            "sim_to_centroid": 0.9345503449440002,
+            "sim_to_centroid": 0.9081937074661255,
             "article": {
-              "title": "Hacker dringen offenbar in zentrale Cloud-Plattform der US-Luftwaffe ein",
-              "url": "https://www.diepresse.com/41499316/hacker-dringen-in-zentrale-cloud-plattform-der-us-luftwaffe-ein",
-              "source_id": "diepresse.com",
-              "continent": "Europe North",
+              "title": "Israel mata a dos trabajadores de Médicos Sin Fronteras en un ataque en ciudad de Gaza",
+              "url": "https://elcomercio.pe/mundo/oriente-medio/israel-mata-a-dos-trabajadores-de-medicos-sin-fronteras-en-un-ataque-en-ciudad-de-gaza-hospital-al-shifa-hamas-ultimas-noticia/",
+              "source_id": "elcomercio.pe",
+              "continent": "South America",
               "published_at": null,
-              "scraped_at_utc": "2026-11-28T01:41:42.859485+00:00"
+              "scraped_at_utc": "2026-11-28T15:52:48.237743+00:00"
             }
           },
           {
-            "sim_to_centroid": 0.9160979986190796,
+            "sim_to_centroid": 0.9067025184631348,
+            "article": {
+              "title": "Israeli attack kills two MSF staff in Gaza",
+              "url": "https://www.newarab.com/news/israeli-attack-kills-two-msf-staff-gaza",
+              "source_id": "newarab.com",
+              "continent": "Middle East",
+              "published_at": null,
+              "scraped_at_utc": "2026-11-28T15:54:02.513251+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.8959376811981201,
+            "article": {
+              "title": "Two MSF workers killed in Israeli strike on Gaza",
+              "url": "https://www.premiumtimesng.com/foreign/928588-two-msf-workers-killed-in-israeli-strike-on-gaza.html",
+              "source_id": "premiumtimesng.com",
+              "continent": "Africa",
+              "published_at": null,
+              "scraped_at_utc": "2026-11-28T15:55:36.174058+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.8847864270210266,
+            "article": {
+              "title": "Israeli strike on Gaza kills two medics from Doctors Without Borders",
+              "url": "https://www.france24.com/en/middle-east/20261128-israeli-strike-on-gaza-kills-two-medics-from-doctors-without-borders",
+              "source_id": "france24.com",
+              "continent": "Europe South",
+              "published_at": null,
+              "scraped_at_utc": "2026-11-28T15:52:04.362888+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.8773848414421082,
+            "article": {
+              "title": "Medical charity workers killed in Israeli strike on Gaza",
+              "url": "https://www.thetimes.com/world/middle-east/article/msf-staff-killed-gaza-israel-9vbf3b89s",
+              "source_id": "thetimes.com",
+              "continent": "Europe North",
+              "published_at": null,
+              "scraped_at_utc": "2026-11-28T15:51:08.587307+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.875360906124115,
+            "article": {
+              "title": "Israeli ‘direct hit ‘on Doctors Without Borders Gaza clinic kills 2 staff",
+              "url": "https://www.aljazeera.com/news/2026/11/28/israeli-strike-on-doctors-without-borders-clinic-in-gaza-kills-two-staff",
+              "source_id": "aljazeera.com",
+              "continent": "Middle East",
+              "published_at": null,
+              "scraped_at_utc": "2026-11-28T15:53:48.613607+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.8738383054733276,
+            "article": {
+              "title": "V izraelskem napadu na kliniko MSF v Gazi ubita dva zaposlena",
+              "url": "https://www.delo.si/novice/svet/v-izraelskem-napadu-na-kliniko-msf-v-gazi-ubita-dva-zaposlena",
+              "source_id": "delo.si",
+              "continent": "Europe East",
+              "published_at": null,
+              "scraped_at_utc": "2026-11-28T15:54:42.261210+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.8637298345565796,
+            "article": {
+              "title": "Zwei Ärzte-ohne-Grenzen-Mitarbeiter im Gazastreifen getötet",
+              "url": "https://www.diepresse.com/41500643/zwei-aerzte-ohne-grenzen-mitarbeiter-im-gazastreifen-getoetet",
+              "source_id": "diepresse.com",
+              "continent": "Europe North",
+              "published_at": null,
+              "scraped_at_utc": "2026-11-28T15:51:29.853190+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.8538287281990051,
+            "article": {
+              "title": "Twee medewerkers AzG gedood bij aanval op kliniek in Gaza",
+              "url": "https://www.rtl.nl/nieuws/buitenland/artikel/5667667/twee-medewerkers-artsen-zonder-grenzen-gedood-bij-aanval-op",
+              "source_id": "rtl.nl",
+              "continent": "Europe North",
+              "published_at": null,
+              "scraped_at_utc": "2026-11-28T15:51:16.777629+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.8523461818695068,
+            "article": {
+              "title": "Angriff durch Israels Armee Mitarbeiter von Ärzte ohne Grenzen in Gaza getötet",
+              "url": "https://www.tagesschau.de/ausland/asien/gaza-israel-angriff-hamas-aerzte-ohne-grenzen-100.html",
+              "source_id": "tagesschau.de",
+              "continent": "Europe North",
+              "published_at": null,
+              "scraped_at_utc": "2026-11-28T15:51:21.117408+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.8518522381782532,
+            "article": {
+              "title": "Attaque israélienne Deux employés de MSF tués par une frappe à Gaza",
+              "url": "https://www.lorientlejour.com/article/1555898/deux-employes-de-msf-tues-par-une-frappe-israelienne-a-gaza.html",
+              "source_id": "lorientlejour.com",
+              "continent": "Middle East",
+              "published_at": null,
+              "scraped_at_utc": "2026-11-28T15:53:56.573881+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.8183119893074036,
+            "article": {
+              "title": "Two staff killed in Israeli strike on Gaza medical clinic, MSF says The Israeli military says it targeted \"Hamas terrorists\" in the strike which has been condemned by the World Health Organization. 5 hrs ago Middle East",
+              "url": "https://www.bbc.com/news/articles/cm5y10yydln3o",
+              "source_id": "bbc.com",
+              "continent": "Europe North",
+              "published_at": null,
+              "scraped_at_utc": "2026-11-28T15:51:06.025359+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.7970623970031738,
+            "article": {
+              "title": "MSF ‘outraged’ over Israel’s killing of two employees in Gaza",
+              "url": "https://www.thenationalnews.com/news/mena/2026/11/28/msf-outraged-over-israels-killing-of-two-employees-in-gaza/",
+              "source_id": "thenationalnews.com",
+              "continent": "Middle East",
+              "published_at": null,
+              "scraped_at_utc": "2026-11-28T15:53:50.042182+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.780022382736206,
+            "article": {
+              "title": "Gaza, due operatori di Msf uccisi da un drone israeliano. L'Idf: «Erano miliziani». L’ong: «Colleghi»",
+              "url": "https://www.corriere.it/esteri/26_novembre_28/gaza-due-operatori-di-msf-uccisi-da-un-drone-israeliano-l-idf-erano-miliziani-l-ong-colleghi-789380d3-4301-47be-a7ea-4efef3aadxlk.shtml",
+              "source_id": "corriere.it",
+              "continent": "Europe South",
+              "published_at": null,
+              "scraped_at_utc": "2026-11-28T15:52:18.968207+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.7520818114280701,
+            "article": {
+              "title": "Medical charity decries fatal Israeli strike on clinic",
+              "url": "https://www.bangkokpost.com/world/3362750/medical-charity-decries-fatal-israeli-strike-on-clinic",
+              "source_id": "bangkokpost.com",
+              "continent": "East Asia",
+              "published_at": null,
+              "scraped_at_utc": "2026-11-28T15:57:57.818675+00:00"
+            }
+          }
+        ]
+      },
+      {
+        "score": 61.54035911349307,
+        "size": 19,
+        "n_sources": 16,
+        "n_continents": 7,
+        "continents": [
+          "East Asia",
+          "Europe East",
+          "Europe North",
+          "Europe South",
+          "Middle East",
+          "North America",
+          "South America"
+        ],
+        "coherence": 0.7802388668060303,
+        "title": "Ukraine reportedly launches massive attack on Moscow Oblast with 460 drones.",
+        "central_article": {
+          "title": "Ukraine reportedly launches massive attack on Moscow Oblast with 460 drones.",
+          "url": "https://kyivindependent.com/ukraine-reportedly-launches-massive-attack-on-moscow-oblast-with-460-drones/",
+          "source_id": "kyivindependent.com",
+          "continent": "Europe East",
+          "published_at": null,
+          "scraped_at_utc": "2026-11-28T15:54:45.391071+00:00"
+        },
+        "members": [
+          {
+            "sim_to_centroid": 0.8652805685997009,
+            "article": {
+              "title": "Ukraine reportedly launches massive attack on Moscow Oblast with 460 drones.",
+              "url": "https://kyivindependent.com/ukraine-reportedly-launches-massive-attack-on-moscow-oblast-with-460-drones/",
+              "source_id": "kyivindependent.com",
+              "continent": "Europe East",
+              "published_at": null,
+              "scraped_at_utc": "2026-11-28T15:54:45.391071+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.8640361428260803,
+            "article": {
+              "title": "Nouvelle attaque massive de 1.200 drones ukrainiens contre la Russie",
+              "url": "https://www.lesoir.be/785421/article/2026-11-28/nouvelle-attaque-massive-de-1200-drones-ukrainiens-contre-la-russie",
+              "source_id": "lesoir.be",
+              "continent": "Europe South",
+              "published_at": null,
+              "scraped_at_utc": "2026-11-28T15:52:11.123094+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.840083122253418,
+            "article": {
+              "title": "Ukraine downs Russian drone with laser technology as Moscow intercepts overnight assault",
+              "url": "https://www.france24.com/en/europe/20261128-live-ukraine-downs-russian-drone-with-laser-technology-as-moscow-intercepts-overnight-assault",
+              "source_id": "france24.com",
+              "continent": "Europe South",
+              "published_at": null,
+              "scraped_at_utc": "2026-11-28T15:52:04.362888+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.816697895526886,
+            "article": {
+              "title": "Un muerto, cinco heridos y más de 1.200 drones derribados deja nueva escalada de ataques aéreos entre Ucrania y Rusia",
+              "url": "https://www.latercera.com/mundo/noticia/un-muerto-cinco-heridos-y-mas-de-1200-drones-derribados-deja-nueva-escalada-de-ataques-aereos-entre-ucrania-y-rusia/",
+              "source_id": "latercera.com",
+              "continent": "South America",
+              "published_at": null,
+              "scraped_at_utc": "2026-11-28T15:52:49.862798+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.8160185813903809,
+            "article": {
+              "title": "Russia downs near-record number of drones as deaths mount in Ukraine",
+              "url": "https://www.theglobeandmail.com/world/article-russia-downs-drones-ukraine-deaths-war/",
+              "source_id": "theglobeandmail.com",
+              "continent": "North America",
+              "published_at": null,
+              "scraped_at_utc": "2026-11-28T15:53:14.518552+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.8074633479118347,
+            "article": {
+              "title": "1.246 Drone Ukraina Hujani Rusia dalam Semalam, 460 Sasar Moskwa Global",
+              "url": "https://www.kompas.com/global/read/2026/11/28/200000270/1.246-drone-ukraina-hujani-rusia-dalam-semalam-460-sasar-moskwa?source=sorotan",
+              "source_id": "kompas.com",
+              "continent": "East Asia",
+              "published_at": null,
+              "scraped_at_utc": "2026-11-28T15:58:07.192360+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.8065513372421265,
+            "article": {
+              "title": "Russian Army Intercepts Over 1.2K Ukrainian Drones in Latest Nighttime Air Barrage",
+              "url": "https://www.themoscowtimes.com/2026/11/28/russian-army-intercepts-over-1-2k-ukrainian-drones-in-latest-nighttime-air-a812401",
+              "source_id": "themoscowtimes.com",
+              "continent": "Europe East",
+              "published_at": null,
+              "scraped_at_utc": "2026-11-28T15:54:49.372658+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.791093111038208,
+            "article": {
+              "title": "Ruslands angreb på Ukraine",
+              "url": "https://politiken.dk/tag/main/Konflikten_om_Ukraine",
+              "source_id": "politiken.dk",
+              "continent": "Europe North",
+              "published_at": null,
+              "scraped_at_utc": "2026-11-28T15:51:39.177973+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.7729507684707642,
+            "article": {
+              "title": "Russia downs drones as Kyiv reports first jet drone shot down by laser",
+              "url": "https://www.euronews.com/2026/11/28/russia-says-it-downed-hundreds-of-drones-as-ukraine-reports-first-laser-interception-of-a-",
+              "source_id": "euronews.com",
+              "continent": "Europe North",
+              "published_at": null,
+              "scraped_at_utc": "2026-11-28T15:51:11.095744+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.7711788415908813,
+            "article": {
+              "title": "Russian drones strike Kyiv in daytime, killing 1, hit residential building in Kharkiv.",
+              "url": "https://kyivindependent.com/russian-drones-target-critical-infrastructure-in-kyiv-residential-building-in-kharkiv/",
+              "source_id": "kyivindependent.com",
+              "continent": "Europe East",
+              "published_at": null,
+              "scraped_at_utc": "2026-11-28T15:54:45.391071+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.76437908411026,
+            "article": {
+              "title": "1 t Verden Minst ni drept i droneangrep i Ukraina",
+              "url": "https://www.aftenposten.no/verden/i/8P6w4E/minst-ni-drept-i-droneangrep-i-ukraina",
+              "source_id": "aftenposten.no",
+              "continent": "Europe North",
+              "published_at": null,
+              "scraped_at_utc": "2026-11-28T15:51:42.667036+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.7487632036209106,
+            "article": {
+              "title": "Putin'in göz bebeği hedefte! Ukrayna'dan Rusya'ya ağır darbe hazırlığı",
+              "url": "https://www.hurriyet.com.tr/dunya/putinin-goz-bebegi-hedefte-ukraynadan-rusyaya-agir-darbe-hazirligi-43394521",
+              "source_id": "hurriyet.com.tr",
+              "continent": "Middle East",
+              "published_at": null,
+              "scraped_at_utc": "2026-11-28T15:53:58.190130+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.7450451254844666,
+            "article": {
+              "title": "Russian attacks kill 10, injure 55 across Ukraine over past day as deadly strike hits Chernihiv Oblast businesses.",
+              "url": "https://kyivindependent.com/russian-attacks-kill-10-injure-55-across-ukraine-over-past-day-as-deadly-strike-hits-chernihiv-oblast-businesses/",
+              "source_id": "kyivindependent.com",
+              "continent": "Europe East",
+              "published_at": null,
+              "scraped_at_utc": "2026-11-28T15:54:45.391071+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.7432887554168701,
+            "article": {
+              "title": "Fire reported near oil refinery in Russia's Rostov Oblast amid Ukrainian drone attack.",
+              "url": "https://kyivindependent.com/fire-reported-near-oil-refinery-in-russias-rostov-oblast-amid-ukrainian-drone-attack/",
+              "source_id": "kyivindependent.com",
+              "continent": "Europe East",
+              "published_at": null,
+              "scraped_at_utc": "2026-11-28T15:54:45.391071+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.7415628433227539,
+            "article": {
+              "title": "Direkt. Källor: Ukraina planerar ny attack mot Krimbron",
+              "url": "https://www.dn.se/direkt/ukraina/2026-11-27/kushner-putin-ar-aterhallsam-i-kriget/",
+              "source_id": "dn.se",
+              "continent": "Europe North",
+              "published_at": null,
+              "scraped_at_utc": "2026-11-28T15:51:41.104602+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.7404385209083557,
+            "article": {
+              "title": "Ukraine Used Israeli HiSKY Satellite Tech on Drones in Crimean Bridge Strike",
+              "url": "https://www.kyivpost.com/post/91499",
+              "source_id": "kyivpost.com",
+              "continent": "Europe East",
+              "published_at": null,
+              "scraped_at_utc": "2026-11-28T15:54:43.809048+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.7384311556816101,
+            "article": {
+              "title": "Military operation in Ukraine Russian air defenses down over 300,000 Ukrainian UAVs since start of military operation",
+              "url": "https://tass.com/defense/2226375",
+              "source_id": "tass.com",
+              "continent": "Europe East",
+              "published_at": null,
+              "scraped_at_utc": "2026-11-28T15:54:56.259036+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.7262704372406006,
+            "article": {
+              "title": "Украинские дроны атаковали Новошахтинский НПЗ в Ростовской области. На подлете к Москве сбиты более 120 беспилотников",
+              "url": "https://meduza.io/news/2026/11/28/ukrainskie-drony-atakovali-novoshahtinskiy-npz-v-rostovskoy-oblasti-na-podlete-k-moskve-sbity-bolee-120-bespilotnikov",
+              "source_id": "meduza.io",
+              "continent": "Europe East",
+              "published_at": null,
+              "scraped_at_utc": "2026-11-28T15:54:46.471820+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.7250053882598877,
+            "article": {
+              "title": "Ukraine preparing further strikes to completely destroy Crimea Bridge",
+              "url": "https://georgiatoday.ge/ukraine-preparing-further-strikes-to-completely-destroy-crimea-bridge-the-telegraph/",
+              "source_id": "georgiatoday.ge",
+              "continent": "Europe East",
+              "published_at": null,
+              "scraped_at_utc": "2026-11-28T15:55:04.698926+00:00"
+            }
+          }
+        ]
+      },
+      {
+        "score": 33.8052026356706,
+        "size": 7,
+        "n_sources": 7,
+        "n_continents": 6,
+        "continents": [
+          "China",
+          "Europe East",
+          "Europe North",
+          "Europe South",
+          "North America",
+          "South Asia"
+        ],
+        "coherence": 0.8565890192985535,
+        "title": "Hackers reportedly breach US Air Force cloud platform as Pentagon insists systems are secure",
+        "central_article": {
+          "title": "Hackers reportedly breach US Air Force cloud platform as Pentagon insists systems are secure",
+          "url": "https://www.france24.com/en/americas/20261128-us-military-cloud-platform-reportedly-hacked-as-pentagon-insists-systems-are-secure",
+          "source_id": "france24.com",
+          "continent": "Europe South",
+          "published_at": null,
+          "scraped_at_utc": "2026-11-28T15:52:04.362888+00:00"
+        },
+        "members": [
+          {
+            "sim_to_centroid": 0.9126427173614502,
+            "article": {
+              "title": "Hackers reportedly breach US Air Force cloud platform as Pentagon insists systems are secure",
+              "url": "https://www.france24.com/en/americas/20261128-us-military-cloud-platform-reportedly-hacked-as-pentagon-insists-systems-are-secure",
+              "source_id": "france24.com",
+              "continent": "Europe South",
+              "published_at": null,
+              "scraped_at_utc": "2026-11-28T15:52:04.362888+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.9114923477172852,
+            "article": {
+              "title": "US cloud system : Hackers breach key US Air Force cloud system",
+              "url": "https://pajhwok.com/2026/11/28/hackers-breach-key-us-air-force-cloud-system/",
+              "source_id": "pajhwok.com",
+              "continent": "South Asia",
+              "published_at": null,
+              "scraped_at_utc": "2026-11-28T15:57:11.058875+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.90658038854599,
+            "article": {
+              "title": "Hackers breach US Air Force flagship Cloud One computing platform",
+              "url": "https://kathmandupost.com/world/2026/11/28/hackers-breach-us-air-force-flagship-cloud-one-computing-platform",
+              "source_id": "kathmandupost.com",
+              "continent": "South Asia",
+              "published_at": null,
+              "scraped_at_utc": "2026-11-28T15:57:05.620253+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.898495078086853,
             "article": {
               "title": "Reuters: Hackere trænger ind i cloudplatform for USA's flyvevåben",
               "url": "https://sermitsiaq.ag/samfund/reuters-hackere-traenger-ind-i-cloudplatform-for-usas-flyvevaben/2453121",
               "source_id": "sermitsiaq.ag",
               "continent": "Europe North",
               "published_at": null,
-              "scraped_at_utc": "2026-11-28T01:42:05.375712+00:00"
+              "scraped_at_utc": "2026-11-28T15:51:56.112422+00:00"
             }
           },
           {
-            "sim_to_centroid": 0.9015523195266724,
-            "article": {
-              "title": "ہیکرز کا امریکی فضائیہ کے مرکزی کلاوڈ کمپیوٹنگ پلیٹ فارم پر مبینہ سائبر حملہ",
-              "url": "https://jang.com.pk/news/1637268",
-              "source_id": "jang.com.pk",
-              "continent": "South Asia",
-              "published_at": null,
-              "scraped_at_utc": "2026-11-28T01:46:39.098582+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.8655596971511841,
+            "sim_to_centroid": 0.8654929399490356,
             "article": {
               "title": "路透社：美國空軍最大雲端平台之一Cloud One遭黑客入侵",
               "url": "https://www.singtaousa.com/2026/11/27/news/usa/hackers-breach-us-air-force-flagship-cloud-one-computing-platform/",
               "source_id": "singtaousa.com",
               "continent": "China",
               "published_at": null,
-              "scraped_at_utc": "2026-11-28T01:46:13.092511+00:00"
+              "scraped_at_utc": "2026-11-28T15:56:37.632292+00:00"
             }
           },
           {
-            "sim_to_centroid": 0.8532880544662476,
+            "sim_to_centroid": 0.7530422210693359,
             "article": {
-              "title": "हैकर्स अमेरिका पर लगातार कर रहे साइबर अटैक, अब अमेरिकी वायुसेना के प्रमुख क्लाउड सिस्टम में लगाई सेंध",
-              "url": "https://www.jagran.com/world/america-hackers-breach-key-us-air-force-cloud-system-40450877.html",
-              "source_id": "jagran.com",
-              "continent": "South Asia",
+              "title": "Mundo EE. UU. dice que sus sistemas están seguros luego de reportes de ciberataque a la Fuerza Aérea",
+              "url": "https://www.crhoy.com/mundo/ee-uu-dice-que-sus-sistemas-estan-seguros-luego-de-reportes-de-ciberataque-a-la-fuerza-aerea/",
+              "source_id": "crhoy.com",
+              "continent": "North America",
               "published_at": null,
-              "scraped_at_utc": "2026-11-28T01:46:24.924147+00:00"
+              "scraped_at_utc": "2026-11-28T15:52:30.201157+00:00"
             }
           },
           {
-            "sim_to_centroid": 0.8321003913879395,
+            "sim_to_centroid": 0.7483778595924377,
             "article": {
-              "title": "La Fuerza Aérea de EE.UU. sufrió un hackeo según PBS y NBC",
-              "url": "https://www.rtve.es/noticias/20261128/fuerza-aerea-eeuu-sufrio-hackeo-segun-pbs-nbc/17335132.shtml",
-              "source_id": "rtve.es",
-              "continent": "Europe South",
+              "title": "iPhone users are being hacked",
+              "url": "https://www.rt.com/news/649449-iphone-users-hacked-telegram-durov/",
+              "source_id": "rt.com",
+              "continent": "Europe East",
               "published_at": null,
-              "scraped_at_utc": "2026-11-28T01:42:23.641870+00:00"
+              "scraped_at_utc": "2026-11-28T15:54:52.624172+00:00"
             }
           }
         ]
       },
       {
-        "score": 17.66821911321989,
-        "size": 6,
-        "n_sources": 6,
+        "score": 33.78764965186465,
+        "size": 12,
+        "n_sources": 11,
         "n_continents": 4,
+        "continents": [
+          "East Asia",
+          "Europe North",
+          "North America",
+          "South America"
+        ],
+        "coherence": 0.8471811413764954,
+        "title": "Argentina's bid to stop Falklands oil drilling rejected",
+        "central_article": {
+          "title": "Argentina's bid to stop Falklands oil drilling rejected",
+          "url": "https://www.bbc.com/news/articles/c84gnq3qq9rno",
+          "source_id": "bbc.com",
+          "continent": "Europe North",
+          "published_at": null,
+          "scraped_at_utc": "2026-11-28T15:51:06.025359+00:00"
+        },
+        "members": [
+          {
+            "sim_to_centroid": 0.9093518257141113,
+            "article": {
+              "title": "Argentina's bid to stop Falklands oil drilling rejected",
+              "url": "https://www.bbc.com/news/articles/c84gnq3qq9rno",
+              "source_id": "bbc.com",
+              "continent": "Europe North",
+              "published_at": null,
+              "scraped_at_utc": "2026-11-28T15:51:06.025359+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.9012889862060547,
+            "article": {
+              "title": "Revés para Argentina: Tribunal del Mar rechaza solicitud contra explotación petrolífera británica en Malvinas/Falklands",
+              "url": "https://www.emol.com/noticias/Internacional/2026/11/28/1218471/tribunal-del-mar-argentina-malvinas.html",
+              "source_id": "emol.com",
+              "continent": "South America",
+              "published_at": null,
+              "scraped_at_utc": "2026-11-28T15:52:38.736804+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.8987796306610107,
+            "article": {
+              "title": "Argentina loses bid to halt oil drilling off Falkland Islands",
+              "url": "https://www.euronews.com/2026/11/28/argentina-loses-bid-to-halt-oil-drilling-off-falkland-islands",
+              "source_id": "euronews.com",
+              "continent": "Europe North",
+              "published_at": null,
+              "scraped_at_utc": "2026-11-28T15:51:11.095744+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.8922575116157532,
+            "article": {
+              "title": "Argentina loses court bid to halt Falklands oil project",
+              "url": "https://www.bangkokpost.com/world/3362821/argentina-loses-court-bid-to-halt-falklands-oil-project",
+              "source_id": "bangkokpost.com",
+              "continent": "East Asia",
+              "published_at": null,
+              "scraped_at_utc": "2026-11-28T15:57:57.818675+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.8766518235206604,
+            "article": {
+              "title": "El Tribunal del Mar rechaza el reclamo de Argentina para frenar Sea Lion, el proyecto petrolero británico en las islas Malvinas/Falklands",
+              "url": "https://www.bbc.com/mundo/articles/ck7v21npjpz5o",
+              "source_id": "bbc.com",
+              "continent": "Europe North",
+              "published_at": null,
+              "scraped_at_utc": "2026-11-28T15:52:21.292715+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.873697817325592,
+            "article": {
+              "title": "Argentina Loses Bid to Halt UK Oil Activity Off Falklands",
+              "url": "https://www.bloomberg.com/news/articles/2026-11-28/argentina-fails-in-bid-to-halt-uk-oil-activity-near-falklands?srnd=homepage-americas",
+              "source_id": "bloomberg.com",
+              "continent": "North America",
+              "published_at": null,
+              "scraped_at_utc": "2026-11-28T15:56:16.674604+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.87355637550354,
+            "article": {
+              "title": "Revés para Argentina: Tribunal del Mar rechaza pedido para que Reino Unido frene actividades petroleras en las Malvinas",
+              "url": "https://www.latercera.com/mundo/noticia/reves-para-argentina-tribunal-del-mar-rechaza-pedido-para-que-reino-unido-frene-actividades-petroleras-en-las-malvinas/",
+              "source_id": "latercera.com",
+              "continent": "South America",
+              "published_at": null,
+              "scraped_at_utc": "2026-11-28T15:52:49.862798+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.8178654313087463,
+            "article": {
+              "title": "Argentina fracasa en su intento de bloquear la perforación petrolera británica en Malvinas",
+              "url": "https://www.elespectador.com/mundo/america/argentina-fracasa-en-su-intento-de-bloquear-la-perforacion-petrolera-britanica-en-malvinas/",
+              "source_id": "elespectador.com",
+              "continent": "South America",
+              "published_at": null,
+              "scraped_at_utc": "2026-11-28T15:52:51.107369+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.8137133121490479,
+            "article": {
+              "title": "18 a 3. El Tribunal del Mar rechazó el reclamo argentino para frenar provisoriamente la explotación petrolera en Malvinas",
+              "url": "https://www.lanacion.com.ar/politica/el-tribunal-del-mar-rechazo-el-reclamo-argentino-para-frenar-la-explotacion-petrolera-en-malvinas-nid28112026/",
+              "source_id": "lanacion.com.ar",
+              "continent": "South America",
+              "published_at": null,
+              "scraped_at_utc": "2026-11-28T15:52:34.034493+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.782196044921875,
+            "article": {
+              "title": "FN-domstol afviser at stoppe britisk-israelsk olieprojekt ved Falklandsøerne",
+              "url": "https://www.dr.dk/nyheder/udland/fn-domstol-afviser-stoppe-britisk-israelsk-olieprojekt-ved-falklandsoeerne",
+              "source_id": "dr.dk",
+              "continent": "Europe North",
+              "published_at": null,
+              "scraped_at_utc": "2026-11-28T15:51:50.049403+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.7730698585510254,
+            "article": {
+              "title": "1 uur geleden • Buitenland Olieboringen bij Falklandeilanden mogen doorgaan, Argentijnse eis afgewezen",
+              "url": "https://nos.nl/artikel/2641396-olieboringen-bij-falklandeilanden-mogen-doorgaan-argentijnse-eis-afgewezen",
+              "source_id": "nos.nl",
+              "continent": "Europe North",
+              "published_at": null,
+              "scraped_at_utc": "2026-11-28T15:51:13.469745+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.7537456750869751,
+            "article": {
+              "title": "Geopolitik Internationales Seegericht weist Argentiniens Antrag im Falkland-Streit ab",
+              "url": "https://www.handelsblatt.com/politik/international/geopolitik-seegericht-weist-argentiniens-antrag-im-falkland-streit-ab/100273449.html",
+              "source_id": "handelsblatt.com",
+              "continent": "Europe North",
+              "published_at": null,
+              "scraped_at_utc": "2026-11-28T15:51:25.547026+00:00"
+            }
+          }
+        ]
+      },
+      {
+        "score": 32.06057850676662,
+        "size": 8,
+        "n_sources": 8,
+        "n_continents": 5,
         "continents": [
           "East Asia",
           "Europe East",
           "Europe North",
-          "Middle East"
+          "Europe South",
+          "South Asia"
         ],
-        "coherence": 0.838742733001709,
-        "title": "German Bundestag approves record 2027 budget as borrowing hits €210bn",
+        "coherence": 0.8557495474815369,
+        "title": "U.S. military fires on ship violating Iran blockade",
         "central_article": {
-          "title": "German Bundestag approves record 2027 budget as borrowing hits €210bn",
-          "url": "https://www.euronews.com/2026/11/27/german-bundestag-approves-record-2027-budget-as-borrowing-hits-210bn",
-          "source_id": "euronews.com",
-          "continent": "Europe North",
+          "title": "U.S. military fires on ship violating Iran blockade",
+          "url": "https://www.japantimes.co.jp/news/2026/11/28/world/us-military-fires-ship-iran-blockade/",
+          "source_id": "japantimes.co.jp",
+          "continent": "East Asia",
           "published_at": null,
-          "scraped_at_utc": "2026-11-28T01:41:27.581608+00:00"
+          "scraped_at_utc": "2026-11-28T15:57:43.222688+00:00"
         },
         "members": [
           {
-            "sim_to_centroid": 0.8831080198287964,
+            "sim_to_centroid": 0.9170287847518921,
             "article": {
-              "title": "German Bundestag approves record 2027 budget as borrowing hits €210bn",
-              "url": "https://www.euronews.com/2026/11/27/german-bundestag-approves-record-2027-budget-as-borrowing-hits-210bn",
-              "source_id": "euronews.com",
-              "continent": "Europe North",
-              "published_at": null,
-              "scraped_at_utc": "2026-11-28T01:41:27.581608+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.8691588640213013,
-            "article": {
-              "title": "556 Milliarden Euro: Bundestag beschließt Haushalt 2027",
-              "url": "https://www.zdfheute.de/politik/deutschland/haushalt-2027-beschlossen-abstimmung-bundestag-100.html",
-              "source_id": "zdfheute.de",
-              "continent": "Europe North",
-              "published_at": null,
-              "scraped_at_utc": "2026-11-28T01:41:44.561487+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.8574979901313782,
-            "article": {
-              "title": "Budget 2027 finally passed through a voice vote",
-              "url": "https://www.thestar.com.my/news/nation/2026/11/27/budget-2027-finally-passed-through-a-voice-vote",
-              "source_id": "thestar.com.my",
-              "continent": "East Asia",
-              "published_at": null,
-              "scraped_at_utc": "2026-11-28T01:47:46.355253+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.8515475988388062,
-            "article": {
-              "title": "2027 yılı bütçesi, TBMM Plan ve Bütçe Komisyonu'nda kabul edildi",
-              "url": "https://www.hurriyet.com.tr/gundem/2027-yili-butcesi-tbmm-plan-ve-butce-komisyonunda-kabul-edildi-43393698",
-              "source_id": "hurriyet.com.tr",
-              "continent": "Middle East",
-              "published_at": null,
-              "scraped_at_utc": "2026-11-28T01:44:01.895067+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.7873656749725342,
-            "article": {
-              "title": "Germany votes through nearly 12 billion euros in Ukraine support for 2027.",
-              "url": "https://kyivindependent.com/germany-votes-through-nearly-12-billion-euros-in-ukraine-support-for-2027/",
-              "source_id": "kyivindependent.com",
-              "continent": "Europe East",
-              "published_at": null,
-              "scraped_at_utc": "2026-11-28T01:44:36.100448+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.7837775349617004,
-            "article": {
-              "title": "Deutscher Bundestag beschließt Budget",
-              "url": "https://www.diepresse.com/41499170/deutscher-bundestag-beschliesst-budget",
-              "source_id": "diepresse.com",
-              "continent": "Europe North",
-              "published_at": null,
-              "scraped_at_utc": "2026-11-28T01:41:42.859485+00:00"
-            }
-          }
-        ]
-      },
-      {
-        "score": 15.872527938666183,
-        "size": 5,
-        "n_sources": 5,
-        "n_continents": 4,
-        "continents": [
-          "Europe North",
-          "Middle East",
-          "Oceania",
-          "South America"
-        ],
-        "coherence": 0.8537715077400208,
-        "title": "Gadi Eisenkot accuses Benjamin Netanyahu's Likud party of stalling Israeli government talks",
-        "central_article": {
-          "title": "Gadi Eisenkot accuses Benjamin Netanyahu's Likud party of stalling Israeli government talks",
-          "url": "https://www.sbs.com.au/news/article/eisenkot-accuses-netanyahu-stalling-israel-government-talks/0t7mol6om",
-          "source_id": "sbs.com.au",
-          "continent": "Oceania",
-          "published_at": null,
-          "scraped_at_utc": "2026-11-28T01:43:22.826014+00:00"
-        },
-        "members": [
-          {
-            "sim_to_centroid": 0.8790802359580994,
-            "article": {
-              "title": "Gadi Eisenkot accuses Benjamin Netanyahu's Likud party of stalling Israeli government talks",
-              "url": "https://www.sbs.com.au/news/article/eisenkot-accuses-netanyahu-stalling-israel-government-talks/0t7mol6om",
-              "source_id": "sbs.com.au",
-              "continent": "Oceania",
-              "published_at": null,
-              "scraped_at_utc": "2026-11-28T01:43:22.826014+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.877303957939148,
-            "article": {
-              "title": "Machtpoker in Israel Eisenkot wirft Netanyahu Verzögerung der Koalitionsgespräche vor",
-              "url": "https://www.spiegel.de/ausland/israel-gadi-eisenkot-kritisiert-likud-von-benjamin-netanyahu-wegen-koalitionsgespraechen-a-e8db144e-6357-4c68-8080-d87bf93c7a3c",
-              "source_id": "spiegel.de",
-              "continent": "Europe North",
-              "published_at": null,
-              "scraped_at_utc": "2026-11-28T01:41:37.755721+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.8689712882041931,
-            "article": {
-              "title": "Eisenkot promete un Gobierno en ocho días y mantiene abierta la negociación con Netanyahu",
-              "url": "https://elcomercio.pe/mundo/oriente-medio/israel-gadi-eisenkot-promete-un-gobierno-en-ocho-dias-y-mantiene-abierta-la-negociacion-con-benjamin-netanyahu-ultimas-noticia/",
-              "source_id": "elcomercio.pe",
-              "continent": "South America",
-              "published_at": null,
-              "scraped_at_utc": "2026-11-28T01:42:56.131122+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.8543727993965149,
-            "article": {
-              "title": "Israel: Eisenkot da por perdidas las conversaciones con el Likud y promete un gobierno antes del 6 de diciembre",
-              "url": "https://www.latercera.com/mundo/noticia/israel-eisenkot-da-por-perdidas-las-conversaciones-con-el-likud-y-promete-un-gobierno-antes-del-6-de-diciembre/",
-              "source_id": "latercera.com",
-              "continent": "South America",
-              "published_at": null,
-              "scraped_at_utc": "2026-11-28T01:42:57.591604+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.7891293168067932,
-            "article": {
-              "title": "Netanyahu considers being second in rotation with Eisenkot to form unity gov't, sources tell 'Post'",
-              "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-916326",
-              "source_id": "jpost.com",
-              "continent": "Middle East",
-              "published_at": null,
-              "scraped_at_utc": "2026-11-28T01:43:55.356479+00:00"
-            }
-          }
-        ]
-      },
-      {
-        "score": 14.589994830767369,
-        "size": 5,
-        "n_sources": 5,
-        "n_continents": 3,
-        "continents": [
-          "China",
-          "East Asia",
-          "Middle East"
-        ],
-        "coherence": 0.8944571614265442,
-        "title": "Son of Hamas chief survived Israeli strike, group says",
-        "central_article": {
-          "title": "Son of Hamas chief survived Israeli strike, group says",
-          "url": "https://www.scmp.com/news/world/middle-east/article/3376106/son-hamas-chief-survives-israeli-strike-group-says?module=top_story&pgtype=homepage",
-          "source_id": "scmp.com",
-          "continent": "China",
-          "published_at": null,
-          "scraped_at_utc": "2026-11-28T01:45:59.584184+00:00"
-        },
-        "members": [
-          {
-            "sim_to_centroid": 0.9536650776863098,
-            "article": {
-              "title": "Son of Hamas chief survived Israeli strike, group says",
-              "url": "https://www.scmp.com/news/world/middle-east/article/3376106/son-hamas-chief-survives-israeli-strike-group-says?module=top_story&pgtype=homepage",
-              "source_id": "scmp.com",
-              "continent": "China",
-              "published_at": null,
-              "scraped_at_utc": "2026-11-28T01:45:59.584184+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.9470965266227722,
-            "article": {
-              "title": "Son of Hamas chief survives Israeli strike, militant group says",
-              "url": "https://www.japantimes.co.jp/news/2026/11/28/world/son-hamas-chief-survives-israeli-strike/",
+              "title": "U.S. military fires on ship violating Iran blockade",
+              "url": "https://www.japantimes.co.jp/news/2026/11/28/world/us-military-fires-ship-iran-blockade/",
               "source_id": "japantimes.co.jp",
               "continent": "East Asia",
               "published_at": null,
-              "scraped_at_utc": "2026-11-28T01:47:27.185767+00:00"
+              "scraped_at_utc": "2026-11-28T15:57:43.222688+00:00"
             }
           },
           {
-            "sim_to_centroid": 0.8588047623634338,
+            "sim_to_centroid": 0.9120919704437256,
             "article": {
-              "title": "Israel kills four in Gaza as Hamas chief al-Hayya’s son survives strike",
-              "url": "https://www.aljazeera.com/news/2026/11/27/israel-kills-four-in-gaza-as-hamas-chief-al-hayyas-son-survives-strike",
+              "title": "US military fires at a ship that violated blockade of Iranian ports",
+              "url": "https://www.euronews.com/2026/11/28/us-military-fires-at-a-ship-that-violated-blockade-of-iranian-ports",
+              "source_id": "euronews.com",
+              "continent": "Europe North",
+              "published_at": null,
+              "scraped_at_utc": "2026-11-28T15:51:11.095744+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.899553120136261,
+            "article": {
+              "title": "U.S. strikes vessel attempting blockade run near Iran",
+              "url": "https://www.hindustantimes.com/world-news/us-strikes-vessel-attempting-blockade-run-near-iran-101795809438527.html",
+              "source_id": "hindustantimes.com",
+              "continent": "South Asia",
+              "published_at": null,
+              "scraped_at_utc": "2026-11-28T15:56:51.526389+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.8848915100097656,
+            "article": {
+              "title": "US Military Strikes Merchant Ship Attempting to Breach Iran Blockade in Gulf of Oman",
+              "url": "https://www.kyivpost.com/post/91489",
+              "source_id": "kyivpost.com",
+              "continent": "Europe East",
+              "published_at": null,
+              "scraped_at_utc": "2026-11-28T15:54:43.809048+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.8409309387207031,
+            "article": {
+              "title": "США показали видео удара по кораблю, пытавшемуся прорвать блокаду против Ирана",
+              "url": "https://tengrinews.kz/world_news/ssha-pokazali-video-udara-korablyu-pyitavshemusya-prorvat-614074/",
+              "source_id": "tengrinews.kz",
+              "continent": "Europe East",
+              "published_at": null,
+              "scraped_at_utc": "2026-11-28T15:55:06.954346+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.8179450631141663,
+            "article": {
+              "title": "Funke Mediengruppe Live Iran-Newsblog Streit um Iran-Blockade: US-Militär schießt auf Handelsschiff",
+              "url": "https://www.abendblatt.de/politik/article412829332/iran-news-usa-krieg-aktuell-iran-blockade-us-militaer-schiesst-auf-handelsschiff.html",
+              "source_id": "abendblatt.de",
+              "continent": "Europe North",
+              "published_at": null,
+              "scraped_at_utc": "2026-11-28T15:51:33.826982+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.7998584508895874,
+            "article": {
+              "title": "US strikes alleged Iran blockade runner (VIDEO)",
+              "url": "https://www.rt.com/news/649442-us-strike-iran-blockade-runner/",
+              "source_id": "rt.com",
+              "continent": "Europe East",
+              "published_at": null,
+              "scraped_at_utc": "2026-11-28T15:54:52.624172+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.7736964821815491,
+            "article": {
+              "title": "Ticker : Iran-Krieg: US-Militär meldet Angriff auf Handelsschiff im Golf von Oman",
+              "url": "https://www.nzz.ch/international/iran-krieg-bahrain-geraet-erneut-unter-iranischen-beschuss-ld.10021246",
+              "source_id": "nzz.ch",
+              "continent": "Europe South",
+              "published_at": null,
+              "scraped_at_utc": "2026-11-28T15:51:35.207611+00:00"
+            }
+          }
+        ]
+      },
+      {
+        "score": 23.955691189231892,
+        "size": 8,
+        "n_sources": 8,
+        "n_continents": 4,
+        "continents": [
+          "Europe East",
+          "Europe North",
+          "Europe South",
+          "Middle East"
+        ],
+        "coherence": 0.8420940041542053,
+        "title": "Albania: Protesters call for PM resignation amid clashs",
+        "central_article": {
+          "title": "Albania: Protesters call for PM resignation amid clashs",
+          "url": "https://www.euronews.com/2026/11/28/albania-protesters-call-for-pm-resignation-amid-clashs",
+          "source_id": "euronews.com",
+          "continent": "Europe North",
+          "published_at": null,
+          "scraped_at_utc": "2026-11-28T15:51:11.095744+00:00"
+        },
+        "members": [
+          {
+            "sim_to_centroid": 0.8889891505241394,
+            "article": {
+              "title": "Albania: Protesters call for PM resignation amid clashs",
+              "url": "https://www.euronews.com/2026/11/28/albania-protesters-call-for-pm-resignation-amid-clashs",
+              "source_id": "euronews.com",
+              "continent": "Europe North",
+              "published_at": null,
+              "scraped_at_utc": "2026-11-28T15:51:11.095744+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.8703547716140747,
+            "article": {
+              "title": "Albania police, protesters clash as thousands rally against the government",
+              "url": "https://www.aljazeera.com/news/2026/11/28/albania-police-protesters-clash-as-thousands-rally-against-the-government",
               "source_id": "aljazeera.com",
               "continent": "Middle East",
               "published_at": null,
-              "scraped_at_utc": "2026-11-28T01:43:52.910147+00:00"
+              "scraped_at_utc": "2026-11-28T15:53:48.613607+00:00"
             }
           },
           {
-            "sim_to_centroid": 0.8581644892692566,
+            "sim_to_centroid": 0.8532263040542603,
             "article": {
-              "title": "Hamas says Israel tried to kill chief's son in Gaza",
-              "url": "https://www.newarab.com/news/hamas-says-israel-tried-kill-chiefs-son-gaza",
-              "source_id": "newarab.com",
+              "title": "Protest masiv antiguvernamental la Tirana, Albania / Au fost cocniri violente cu poliția / Manifestanții cer demisia premierului Edi Rama",
+              "url": "https://www.g4media.ro/protest-masiv-antiguvernamental-la-tirana-albania-au-fost-cocniri-violente-cu-politia-manifestantii-cer-demisia-premierului-edi-rama.html",
+              "source_id": "g4media.ro",
+              "continent": "Europe East",
+              "published_at": null,
+              "scraped_at_utc": "2026-11-28T15:54:38.594998+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.8486708402633667,
+            "article": {
+              "title": "Just nu: Nya våldsamma protester i Albanien",
+              "url": "https://www.dn.se/direkt/2026-11-28/valdsamma-protester-i-albanien/",
+              "source_id": "dn.se",
+              "continent": "Europe North",
+              "published_at": null,
+              "scraped_at_utc": "2026-11-28T15:51:41.104602+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.8319219350814819,
+            "article": {
+              "title": "مواجهات في ذكرى استقلال ألبانيا.. محتجون يطالبون باستقالة رئيس الوزراء",
+              "url": "https://www.aljazeera.net/news/2026/11/28/%d9%85%d9%88%d8%a7%d8%ac%d9%87%d8%a7%d8%aa-%d9%81%d9%8a-%d8%b0%d9%83%d8%b1%d9%89-%d8%a7%d8%b3%d8%aa%d9%82%d9%84%d8%a7%d9%84-%d8%a3%d9%84%d8%a8%d8%a7%d9%86%d9%8a%d8%a7",
+              "source_id": "aljazeera.net",
               "continent": "Middle East",
               "published_at": null,
-              "scraped_at_utc": "2026-11-28T01:44:05.694272+00:00"
+              "scraped_at_utc": "2026-11-28T15:53:52.573245+00:00"
             }
           },
           {
-            "sim_to_centroid": 0.8545550107955933,
+            "sim_to_centroid": 0.8311483860015869,
             "article": {
-              "title": "哈马斯领导人之子在以军袭击中幸存",
-              "url": "https://www.xinhuanet.com/20261127/f25d8231c9504f9f976f8e80c79c83f2/c.html",
-              "source_id": "xinhuanet.com",
-              "continent": "China",
+              "title": "Våldsamma protester i Albaniens huvudstad – flera skadade Kräver premiärministerns avgång: ”Det räcker nu”",
+              "url": "https://www.svt.se/nyheter/utrikes/valdsamma-protester-i-albaniens-huvudstad",
+              "source_id": "svt.se",
+              "continent": "Europe North",
               "published_at": null,
-              "scraped_at_utc": "2026-11-28T01:46:05.405737+00:00"
+              "scraped_at_utc": "2026-11-28T15:51:46.520127+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.8131182193756104,
+            "article": {
+              "title": "Europa Opnieuw onlusten in Albanië: duizenden mensen op straat tegen regering op nationale feestdag geleden",
+              "url": "https://www.vrt.be/vrtnws/nl/2026/11/28/opnieuw-onlusten-in-albanie-duizenden-mensen-op-straat-tegen-re/",
+              "source_id": "vrt.be",
+              "continent": "Europe South",
+              "published_at": null,
+              "scraped_at_utc": "2026-11-28T15:52:06.986357+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.7993224859237671,
+            "article": {
+              "title": "Abspielen Zusammenstöße bei Großdemo in Albaniens Hauptstadt Tirana",
+              "url": "https://www.tagesschau.de/ausland/europa/proteste-gegen-regierungschef-in-albanien-100.html",
+              "source_id": "tagesschau.de",
+              "continent": "Europe North",
+              "published_at": null,
+              "scraped_at_utc": "2026-11-28T15:51:21.117408+00:00"
+            }
+          }
+        ]
+      },
+      {
+        "score": 20.316766202328363,
+        "size": 9,
+        "n_sources": 8,
+        "n_continents": 4,
+        "continents": [
+          "East Asia",
+          "Europe North",
+          "Europe South",
+          "Oceania"
+        ],
+        "coherence": 0.8091421127319336,
+        "title": "Taiwan elections: Candidate criticised by China concedes Taipei mayoral race",
+        "central_article": {
+          "title": "Taiwan elections: Candidate criticised by China concedes Taipei mayoral race",
+          "url": "https://www.abc.net.au/news/2026-11-29/taiwan-election-results-chiang-wan-an/107438794",
+          "source_id": "abc.net.au",
+          "continent": "Oceania",
+          "published_at": null,
+          "scraped_at_utc": "2026-11-28T15:53:15.793694+00:00"
+        },
+        "members": [
+          {
+            "sim_to_centroid": 0.8914598226547241,
+            "article": {
+              "title": "Taiwan elections: Candidate criticised by China concedes Taipei mayoral race",
+              "url": "https://www.abc.net.au/news/2026-11-29/taiwan-election-results-chiang-wan-an/107438794",
+              "source_id": "abc.net.au",
+              "continent": "Oceania",
+              "published_at": null,
+              "scraped_at_utc": "2026-11-28T15:53:15.793694+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.870519757270813,
+            "article": {
+              "title": "Taiwan mayoral candidate criticised by Beijing concedes defeat",
+              "url": "https://www.france24.com/en/asia-pacific/20261128-taiwan-holds-local-elections-under-beijing-s-watchful-gaze",
+              "source_id": "france24.com",
+              "continent": "Europe South",
+              "published_at": null,
+              "scraped_at_utc": "2026-11-28T15:52:04.362888+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.8475428223609924,
+            "article": {
+              "title": "Taipei mayor re-elected in tight race; opponent Puma Shen concedes defeat",
+              "url": "https://www.straitstimes.com/asia/east-asia/taiwan-ruling-party-says-its-candidate-puma-shen-lost-taipei-mayoral-election?ref=asia",
+              "source_id": "straitstimes.com",
+              "continent": "East Asia",
+              "published_at": null,
+              "scraped_at_utc": "2026-11-28T15:58:01.310946+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.8105599880218506,
+            "article": {
+              "title": "Tapei conferma il sindaco: a Taiwan vince ancora la democrazia (e la Cina schiera aerei da guerra intorno all'isola)",
+              "url": "https://www.corriere.it/esteri/26_novembre_28/tapei-conferma-il-sindaco-a-tawian-ha-vinto-ancora-la-democrazia-e-la-cina-schiera-aerei-da-guerra-intorno-all-isola-30740ec9-6aa1-494f-8d4c-ea0324fe0xlk.shtml",
+              "source_id": "corriere.it",
+              "continent": "Europe South",
+              "published_at": null,
+              "scraped_at_utc": "2026-11-28T15:52:18.968207+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.794141411781311,
+            "article": {
+              "title": "„Kognitive Kriegsführung“? Peking-Kritiker verliert Bürgermeisterwahl in Taipeh",
+              "url": "https://www.diepresse.com/41500748/kognitive-kriegsfuehrung-peking-kritiker-verliert-buergermeisterwahl-in",
+              "source_id": "diepresse.com",
+              "continent": "Europe North",
+              "published_at": null,
+              "scraped_at_utc": "2026-11-28T15:51:29.853190+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.7840170860290527,
+            "article": {
+              "title": "Taiwan’s ruling DPP concedes Taipei race, gains key cities",
+              "url": "https://www.straitstimes.com/asia/east-asia/taiwans-ruling-dpp-concedes-taipei-race-gains-key-cities?ref=top-stories",
+              "source_id": "straitstimes.com",
+              "continent": "East Asia",
+              "published_at": null,
+              "scraped_at_utc": "2026-11-28T15:58:01.310946+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.7739065885543823,
+            "article": {
+              "title": "Taiwan's KMT holds Taipei mayorships, suffers shock defeat in central city",
+              "url": "https://asia.nikkei.com/politics/taiwan-s-kmt-holds-taipei-mayorships-suffers-shock-defeat-in-central-city",
+              "source_id": "asia.nikkei.com",
+              "continent": "East Asia",
+              "published_at": null,
+              "scraped_at_utc": "2026-11-28T15:57:18.126445+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.7729997634887695,
+            "article": {
+              "title": "Taiwan goes to polls in tight local elections as China watches",
+              "url": "https://www.japantimes.co.jp/news/2026/11/28/asia-pacific/politics/taiwan-local-elections-china/",
+              "source_id": "japantimes.co.jp",
+              "continent": "East Asia",
+              "published_at": null,
+              "scraped_at_utc": "2026-11-28T15:57:43.222688+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.7371317148208618,
+            "article": {
+              "title": "Meet the Taiwanese politician wanted by Beijing",
+              "url": "https://www.channel4.com/news/meet-the-politician-fighting-for-taiwans-independence",
+              "source_id": "channel4.com",
+              "continent": "Europe North",
+              "published_at": null,
+              "scraped_at_utc": "2026-11-28T15:51:09.884176+00:00"
+            }
+          }
+        ]
+      },
+      {
+        "score": 17.178704485799813,
+        "size": 6,
+        "n_sources": 6,
+        "n_continents": 3,
+        "continents": [
+          "Europe North",
+          "South America",
+          "South Asia"
+        ],
+        "coherence": 0.890659749507904,
+        "title": "14 migrants found dead near Spain’s Canary Islands",
+        "central_article": {
+          "title": "14 migrants found dead near Spain’s Canary Islands",
+          "url": "https://pajhwok.com/2026/11/28/14-migrants-found-dead-near-spains-canary-islands/",
+          "source_id": "pajhwok.com",
+          "continent": "South Asia",
+          "published_at": null,
+          "scraped_at_utc": "2026-11-28T15:57:11.058875+00:00"
+        },
+        "members": [
+          {
+            "sim_to_centroid": 0.9419149160385132,
+            "article": {
+              "title": "14 migrants found dead near Spain’s Canary Islands",
+              "url": "https://pajhwok.com/2026/11/28/14-migrants-found-dead-near-spains-canary-islands/",
+              "source_id": "pajhwok.com",
+              "continent": "South Asia",
+              "published_at": null,
+              "scraped_at_utc": "2026-11-28T15:57:11.058875+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.9248855113983154,
+            "article": {
+              "title": "Mindestens 14 Menschen sterben auf Migrantenboot vor den Kanaren",
+              "url": "https://www.diepresse.com/41500801/mindestens-14-menschen-sterben-auf-migrantenboot-vor-den-kanaren",
+              "source_id": "diepresse.com",
+              "continent": "Europe North",
+              "published_at": null,
+              "scraped_at_utc": "2026-11-28T15:51:29.853190+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.9024059772491455,
+            "article": {
+              "title": "Naufrágio mata 14 migrantes refugiados nas ilhas Canárias, na Espanha",
+              "url": "https://oglobo.globo.com/mundo/noticia/2026/11/28/naufragio-mata-14-migrantes-refugiados-nas-ilhas-canarias-na-espanha.ghtml",
+              "source_id": "oglobo.globo.com",
+              "continent": "South America",
+              "published_at": null,
+              "scraped_at_utc": "2026-11-28T15:52:44.463110+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.8901786804199219,
+            "article": {
+              "title": "Bodies of 14 migrants recovered off Canary Islands",
+              "url": "https://www.thetimes.com/world/europe/article/migrants-dead-spain-canary-islands-lmkxkdl89",
+              "source_id": "thetimes.com",
+              "continent": "Europe North",
+              "published_at": null,
+              "scraped_at_utc": "2026-11-28T15:51:08.587307+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.8481230139732361,
+            "article": {
+              "title": "Quinze migrantes morrem tentando chegar às ilhas Canárias; Espanha envia tropas à costa",
+              "url": "https://www1.folha.uol.com.br/mundo/2026/11/oito-migrantes-morrem-tentando-chegar-as-ilhas-canarias-espanha-envia-militares-para-conter-fluxo.shtml",
+              "source_id": "folha.uol.com.br",
+              "continent": "South America",
+              "published_at": null,
+              "scraped_at_utc": "2026-11-28T15:52:41.597671+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.8364500999450684,
+            "article": {
+              "title": "स्पेन के कैनरी द्वीप के पास बड़ा हादसा, प्रवासियों से भरी नाव डूबने से 14 की मौत",
+              "url": "https://www.jagran.com/world/other-spain-many-dead-many-airlifted-in-rescue-of-boat-filled-with-100-migrants-near-canary-islands-40450906.html",
+              "source_id": "jagran.com",
+              "continent": "South Asia",
+              "published_at": null,
+              "scraped_at_utc": "2026-11-28T15:56:49.207574+00:00"
+            }
+          }
+        ]
+      },
+      {
+        "score": 16.408125566770174,
+        "size": 6,
+        "n_sources": 6,
+        "n_continents": 4,
+        "continents": [
+          "Europe East",
+          "Europe North",
+          "Europe South",
+          "Middle East"
+        ],
+        "coherence": 0.8239445686340332,
+        "title": "Spain heads to the polls: What’s at stake?",
+        "central_article": {
+          "title": "Spain heads to the polls: What’s at stake?",
+          "url": "https://www.rt.com/news/649349-spain-polls-immigration-housing/",
+          "source_id": "rt.com",
+          "continent": "Europe East",
+          "published_at": null,
+          "scraped_at_utc": "2026-11-28T15:54:52.624172+00:00"
+        },
+        "members": [
+          {
+            "sim_to_centroid": 0.8830879926681519,
+            "article": {
+              "title": "Spain heads to the polls: What’s at stake?",
+              "url": "https://www.rt.com/news/649349-spain-polls-immigration-housing/",
+              "source_id": "rt.com",
+              "continent": "Europe East",
+              "published_at": null,
+              "scraped_at_utc": "2026-11-28T15:54:52.624172+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.8404776453971863,
+            "article": {
+              "title": "Spanish PM and rivals rally supporters in final pitch for votes",
+              "url": "https://www.bbc.com/news/articles/c8wy5p4gdnwvo",
+              "source_id": "bbc.com",
+              "continent": "Europe North",
+              "published_at": null,
+              "scraped_at_utc": "2026-11-28T15:51:06.025359+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.8156098127365112,
+            "article": {
+              "title": "Two visions of Spain collide as voters weigh PM Sanchez’s record",
+              "url": "https://www.aljazeera.com/news/2026/11/28/two-visions-of-spain-collide-as-voters-weigh-sanchez-record",
+              "source_id": "aljazeera.com",
+              "continent": "Middle East",
+              "published_at": null,
+              "scraped_at_utc": "2026-11-28T15:53:48.613607+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.8155006766319275,
+            "article": {
+              "title": "Elections législatives en Espagne : l’ultime pari de Pedro Sanchez",
+              "url": "https://www.lemonde.fr/international/visuel/2026/11/28/elections-legislatives-en-espagne-l-ultime-pari-de-pedro-sanchez_6816122_3210.html",
+              "source_id": "lemonde.fr",
+              "continent": "Europe South",
+              "published_at": null,
+              "scraped_at_utc": "2026-11-28T15:51:59.663527+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.8069584369659424,
+            "article": {
+              "title": "Spain heads into decisive election as campaigning falls silent",
+              "url": "https://www.euronews.com/2026/11/28/spain-heads-into-decisive-election-as-campaigning-falls-silent",
+              "source_id": "euronews.com",
+              "continent": "Europe North",
+              "published_at": null,
+              "scraped_at_utc": "2026-11-28T15:51:11.095744+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.7820325493812561,
+            "article": {
+              "title": "اتهامات بالعنصرية والفساد في المناظرة الأخيرة قبل انتخابات إسبانيا",
+              "url": "https://www.aljazeera.net/news/2026/11/27/%d8%a7%d9%84%d9%85%d9%86%d8%a7%d8%b8%d8%b1%d8%a9-%d8%a7%d9%84%d8%a3%d8%ae%d9%8a%d8%b1%d8%a9-%d9%85%d8%a7-%d8%a7%d9%84%d8%b0%d9%8a-%d9%82%d8%a7%d9%84%d9%87-%d9%85%d8%b1%d8%b4%d8%ad%d9%88",
+              "source_id": "aljazeera.net",
+              "continent": "Middle East",
+              "published_at": null,
+              "scraped_at_utc": "2026-11-28T15:53:52.573245+00:00"
             }
           }
         ]
       }
     ],
-    "created_at_utc": "2026-11-28T02:08:13Z"
+    "created_at_utc": "2026-11-28T16:25:03Z"
   }
 ]
