@@ -1,16 +1,1014 @@
 [
   {
-    "input_path": "https://raw.githubusercontent.com/rubenlier/rubenlier.github.io/master/headlines_latest.jsonl?nocache=1796069715",
-    "n_items": 2461,
-    "n_clusters": 2040,
+    "input_path": "https://raw.githubusercontent.com/rubenlier/rubenlier.github.io/master/headlines_latest.jsonl?nocache=1796115382",
+    "n_items": 2430,
+    "n_clusters": 2044,
     "clusters": [
       {
-        "score": 124.32553063710914,
-        "size": 25,
-        "n_sources": 23,
+        "score": 170.49792383988668,
+        "size": 39,
+        "n_sources": 32,
         "n_continents": 8,
         "continents": [
+          "China",
+          "East Asia",
+          "Europe East",
+          "Europe North",
+          "Europe South",
+          "Middle East",
+          "Oceania",
+          "South Asia"
+        ],
+        "coherence": 0.818709135055542,
+        "title": "North Korean leader Kim Jong Un arrives in Beijing for his first state visit to China",
+        "central_article": {
+          "title": "North Korean leader Kim Jong Un arrives in Beijing for his first state visit to China",
+          "url": "https://www.straitstimes.com/asia/east-asia/north-korean-leader-kim-jong-un-arrives-in-beijing-for-his-first-state-visit-to-china?ref=top-stories",
+          "source_id": "straitstimes.com",
+          "continent": "East Asia",
+          "published_at": null,
+          "scraped_at_utc": "2026-12-01T08:51:19.504028+00:00"
+        },
+        "members": [
+          {
+            "sim_to_centroid": 0.9468791484832764,
+            "article": {
+              "title": "North Korean leader Kim Jong Un arrives in Beijing for his first state visit to China",
+              "url": "https://www.straitstimes.com/asia/east-asia/north-korean-leader-kim-jong-un-arrives-in-beijing-for-his-first-state-visit-to-china?ref=top-stories",
+              "source_id": "straitstimes.com",
+              "continent": "East Asia",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-01T08:51:19.504028+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.9369721412658691,
+            "article": {
+              "title": "North Korea's Kim Jong Un arrives in China for state visit",
+              "url": "https://www.channelnewsasia.com/east-asia/kim-jong-un-north-korea-china-state-visit-6594361",
+              "source_id": "channelnewsasia.com",
+              "continent": "East Asia",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-01T08:51:00.530077+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.932437539100647,
+            "article": {
+              "title": "North Korea's Kim Jong Un arrives in Beijing on state visit",
+              "url": "https://asia.nikkei.com/politics/international-relations/north-korea-s-kim-jong-un-arrives-in-beijing-on-state-visit",
+              "source_id": "asia.nikkei.com",
+              "continent": "East Asia",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-01T08:50:36.844357+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.9157959222793579,
+            "article": {
+              "title": "N.Korea's Kim Jong Un in China for state visit",
+              "url": "https://www.bangkokpost.com/world/3364325/nkoreas-kim-jong-un-in-china-for-state-visit",
+              "source_id": "bangkokpost.com",
+              "continent": "East Asia",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-01T08:51:15.499878+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.9134418368339539,
+            "article": {
+              "title": "North Korea's Kim Jong-un arrives in China for first state visit with Xi Jinping",
+              "url": "https://www.france24.com/en/asia-pacific/20261201-north-korea-s-kim-jong-un-arrives-in-china-for-first-state-visit-with-xi-jinping",
+              "source_id": "france24.com",
+              "continent": "Europe South",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-01T08:45:29.398254+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.9130386114120483,
+            "article": {
+              "title": "North Korea's Kim Jong Un heads to China for state visit",
+              "url": "https://www.bbc.com/news/articles/c6zjrp3lk84zo",
+              "source_id": "bbc.com",
+              "continent": "Europe North",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-01T08:44:23.905239+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.9124432802200317,
+            "article": {
+              "title": "Le dirigeant nord-coréen Kim Jong Un est arrivé en Chine pour une visite d'Etat",
+              "url": "https://www.rts.ch/info/monde/2026/article/kim-jong-un-en-chine-premiere-visite-d-etat-du-dirigeant-29433799.html",
+              "source_id": "rts.ch",
+              "continent": "Europe South",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-01T08:45:30.852052+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.906672477722168,
+            "article": {
+              "title": "North Korea’s Kim Jong Un in China for first state visit",
+              "url": "https://www.aljazeera.com/news/2026/12/1/north-korean-leader-kim-travels-to-china-for-first-state-visit",
+              "source_id": "aljazeera.com",
+              "continent": "Middle East",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-01T08:46:59.484698+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.9027138948440552,
+            "article": {
+              "title": "North Korea's Kim Jong Un arrives in Beijing for meeting with Xi",
+              "url": "https://www.dawn.com/news/2048311/north-koreas-kim-jong-un-arrives-in-beijing-for-meeting-with-xi",
+              "source_id": "dawn.com",
+              "continent": "South Asia",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-01T08:50:21.514585+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.8999543786048889,
+            "article": {
+              "title": "Noord-Koreaanse leider Kim Jong-un in China voor staatsbezoek",
+              "url": "https://www.rtl.nl/nieuws/buitenland/artikel/5668101/kim-jong-un-staatsbezoek-aan-xi-jinping-trein-china",
+              "source_id": "rtl.nl",
+              "continent": "Europe North",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-01T08:44:37.402719+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.8996042013168335,
+            "article": {
+              "title": "Kim Jong-un er ankommet i Kina på historisk statsbesøg",
+              "url": "https://www.dr.dk/nyheder/udland/kim-jong-un-er-ankommet-til-kina-paa-historisk-statsbesoeg",
+              "source_id": "dr.dk",
+              "continent": "Europe North",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-01T08:45:11.060751+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.8835811018943787,
+            "article": {
+              "title": "North Korean leader Kim Jong Un arrives in Beijing — agency",
+              "url": "https://tass.com/world/2227259",
+              "source_id": "tass.com",
+              "continent": "Europe East",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-01T08:48:03.598966+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.8765422105789185,
+            "article": {
+              "title": "Kim Jong-un als eerste Noord-Koreaanse leider sinds 1982 op staatsbezoek in China",
+              "url": "https://nos.nl/artikel/2641756-kim-jong-un-als-eerste-noord-koreaanse-leider-sinds-1982-op-staatsbezoek-in-china",
+              "source_id": "nos.nl",
+              "continent": "Europe North",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-01T08:44:34.053345+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.871494472026825,
+            "article": {
+              "title": "North Korea’s Kim heads to Beijing for state visit, seeking deeper China ties",
+              "url": "https://kathmandupost.com/world/2026/12/01/north-korea-s-kim-heads-to-beijing-for-state-visit-seeking-deeper-china-ties",
+              "source_id": "kathmandupost.com",
+              "continent": "South Asia",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-01T08:50:20.360510+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.8706523180007935,
+            "article": {
+              "title": "North Korea’s Kim arrives in Beijing by armored train for state visit",
+              "url": "https://www.japantimes.co.jp/news/2026/12/01/asia-pacific/politics/kim-jong-un-china-xi-visit/",
+              "source_id": "japantimes.co.jp",
+              "continent": "East Asia",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-01T08:51:01.878937+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.8392053246498108,
+            "article": {
+              "title": "CNA Now: Kim Jong Un arrives in Beijing in first state visit, plus other news as it happens",
+              "url": "https://www.channelnewsasia.com/singapore/cna-now-dec-1-live-blog-6593571",
+              "source_id": "channelnewsasia.com",
+              "continent": "East Asia",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-01T08:51:00.530077+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.8374379873275757,
+            "article": {
+              "title": "WORLD North Korea's Kim heads to China for first state visit",
+              "url": "https://myrepublica.nagariknetwork.com/news/north-koreas-kim-heads-to-china-for-first-state-visit-80-57.html",
+              "source_id": "myrepublica.nagariknetwork.com",
+              "continent": "South Asia",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-01T08:50:24.691638+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.8357661962509155,
+            "article": {
+              "title": "North Korean leader : North Korean leader arrives in China",
+              "url": "https://pajhwok.com/2026/12/01/north-korean-leader-arrives-in-china-2/",
+              "source_id": "pajhwok.com",
+              "continent": "South Asia",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-01T08:50:26.215495+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.8219660520553589,
+            "article": {
+              "title": "Kim Jong Un's first state visit to China: What's at stake for Beijing and Pyongyang?",
+              "url": "https://www.channelnewsasia.com/east-asia/kim-jong-un-china-first-state-visit-stakes-6595041",
+              "source_id": "channelnewsasia.com",
+              "continent": "East Asia",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-01T08:51:00.530077+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.8193527460098267,
+            "article": {
+              "title": "Kim Čong-un dorazil v obrněném vlaku do Číny. Setká se s prezidentem Si",
+              "url": "https://www.idnes.cz/zpravy/zahranicni/kldr-severni-korea-kim-cong-un-cina-si-tin-pching-schuzka.A261201_072400_zahranicni_tmps",
+              "source_id": "idnes.cz",
+              "continent": "Europe East",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-01T08:47:38.031782+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.8165841102600098,
+            "article": {
+              "title": "Staatsbesuch in Peking Nordkoreas Machthaber Kim Jong Un ist in Peking eingetroffen Kim Jong Un bei Xi: Erster Staatsbesuch seit 44 Jahren Der Diktator ist zum ersten offiziellen Staatsbesuch eines Nordkoreaners seit 44 Jahren in China eingetroffen.",
+              "url": "https://www.srf.ch/news/international/staatsbesuch-in-peking-nordkoreas-machthaber-kim-jong-un-ist-in-peking-eingetroffen",
+              "source_id": "srf.ch",
+              "continent": "Europe South",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-01T08:44:58.309517+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.8133240938186646,
+            "article": {
+              "title": "2 t Verden Nord-Koreas leder Kim Jong-Un har ankommet Beijing",
+              "url": "https://www.aftenposten.no/verden/i/GPaxrx/nord-koreas-leder-kim-jong-un-paa-plass-i-beijing",
+              "source_id": "aftenposten.no",
+              "continent": "Europe North",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-01T08:45:03.977294+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.800585925579071,
+            "article": {
+              "title": "Ким Чен Ын на бронепоезде приехал в Пекин с первым государственным визитом",
+              "url": "https://meduza.io/news/2026/12/01/kim-chen-yn-na-bronepoezde-priehal-v-pekin-s-pervym-gosudarstvennym-vizitom",
+              "source_id": "meduza.io",
+              "continent": "Europe East",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-01T08:47:52.802594+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.7986229062080383,
+            "article": {
+              "title": "China China rolt rode loper uit voor Kim Jong-un: eerste staatsbezoek van Noord-Korea in Peking sinds 1982 geleden",
+              "url": "https://www.vrt.be/vrtnws/nl/2026/12/01/noord-koreaanse-leider-kim-jong-un-in-peking-china/",
+              "source_id": "vrt.be",
+              "continent": "Europe South",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-01T08:45:32.669860+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.789584219455719,
+            "article": {
+              "title": "DPRK top leader arrives in Beijing",
+              "url": "https://en.people.cn/n3/2026/1201/c90000-20524909.html",
+              "source_id": "en.people.cn",
+              "continent": "China",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-01T08:49:41.255358+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.7800688147544861,
+            "article": {
+              "title": "Diplomacy Kim arrives in Beijing for first state visit by North Korean leader in 44 years Observers speculate that the delegation may include Kim’s wife after she was pictured at the station before Monday’s departure.",
+              "url": "https://www.scmp.com/news/china/diplomacy/article/3376362/north-koreas-kim-jong-un-takes-overnight-train-china-first-state-visit?module=flexi_unit-focus&pgtype=homepage",
+              "source_id": "scmp.com",
+              "continent": "China",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-01T08:49:39.682942+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.7676302194595337,
+            "article": {
+              "title": "AP Kim Jong-un ankommet Beijing Nord-Korea Følg saken",
+              "url": "https://www.nrk.no/nyheter/nord-korea-1.12324845",
+              "source_id": "nrk.no",
+              "continent": "Europe North",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-01T08:45:09.453697+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.7471427917480469,
+            "article": {
+              "title": "金正恩氏、なぜ今訪中 非核化問題や米朝会談、経済協力が焦点",
+              "url": "https://www.asahi.com/articles/ASVCZ11Q1VCZUHBI00HM.html?iref=comtop_ThemeLeftS_03",
+              "source_id": "asahi.com",
+              "continent": "East Asia",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-01T08:51:03.416838+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.7408699989318848,
+            "article": {
+              "title": "Κιμ Γιονγκ Ουν:Η επίσκεψη στην Κίνα και η αυξανόμενη ισχύς του στη διεθνή σκακιέρα",
+              "url": "https://www.tovima.gr/2026/11/30/the-wall-street-journal/kim-giongk-oun-i-episkepsi-stin-kina-kai-i-ayksanomeni-isxys-tou-sti-diethni-skakiera/",
+              "source_id": "tovima.gr",
+              "continent": "Europe South",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-01T08:45:45.522344+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.73972487449646,
+            "article": {
+              "title": "Ιστορική επίσκεψη Κιμ Γιονγκ Ουν στην Κίνα: Τα πυρηνικά και το παζάρι με τον Τραμπ",
+              "url": "https://www.tovima.gr/2026/12/01/world/istoriki-episkepsi-kim-giongk-oun-stin-kina-ta-pyrinika-kai-to-pazari-me-ton-tramp/",
+              "source_id": "tovima.gr",
+              "continent": "Europe South",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-01T08:45:45.522344+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.7360278367996216,
+            "article": {
+              "title": "Zakaj Peking ravno zdaj sprejema Kim Džong Una",
+              "url": "https://www.delo.si/novice/svet/zakaj-peking-razkosno-sprejema-kima-ravno-zdaj",
+              "source_id": "delo.si",
+              "continent": "Europe East",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-01T08:47:48.094827+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.7235064506530762,
+            "article": {
+              "title": "Kim Jong-un in no rush to meet Trump as he deepens ties with Beijing",
+              "url": "https://www.smh.com.au/world/asia/kim-jong-un-in-no-rush-to-meet-trump-as-he-deepens-ties-with-beijing-20261201-p61irr.html",
+              "source_id": "smh.com.au",
+              "continent": "Oceania",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-01T08:46:47.910944+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.7230198979377747,
+            "article": {
+              "title": "金正恩氏が中国へ初の国賓訪問、なぜ今？ 米国めぐる中朝の思惑とは",
+              "url": "https://www.asahi.com/articles/ASVCZ42KWVCZUHBI01CM.html?iref=comtop_ThemeLeftS_01",
+              "source_id": "asahi.com",
+              "continent": "East Asia",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-01T08:51:03.416838+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.7226942777633667,
+            "article": {
+              "title": "北朝鮮の金正恩氏が中国を国賓訪問へ 習近平氏の招きで 新華社報道",
+              "url": "https://www.asahi.com/articles/ASVCZ0FH1VCZUHBI00RM.html?iref=comtop_ThemeLeftS_02",
+              "source_id": "asahi.com",
+              "continent": "East Asia",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-01T08:51:03.416838+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.7140706777572632,
+            "article": {
+              "title": "Darüber werden Kim und Xi in Peking sprechen",
+              "url": "https://www.zdfheute.de/politik/ausland/kim-jong-un-china-xi-jinping-besuch-peking-100.html",
+              "source_id": "zdfheute.de",
+              "continent": "Europe North",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-01T08:44:53.268971+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.7098987698554993,
+            "article": {
+              "title": "Inside the slow and secure armoured train that took Kim Jong Un to Beijing",
+              "url": "https://www.straitstimes.com/asia/east-asia/inside-the-slow-and-secure-armoured-train-that-took-kim-jong-un-to-beijing?ref=latest-headlines",
+              "source_id": "straitstimes.com",
+              "continent": "East Asia",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-01T08:51:19.504028+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.703948974609375,
+            "article": {
+              "title": "金正恩乘专列访华 陪同人员、行程安排公布",
+              "url": "https://www.sohu.com/a/1108700573_220095?scm=10001.691_14-200000.0.0-0-0-0-0.",
+              "source_id": "news.sohu.com",
+              "continent": "China",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-01T08:49:57.861269+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.6980264782905579,
+            "article": {
+              "title": "ST Live: Kim Jong Un’s Beijing state visit, fatal Bedok fire",
+              "url": "https://www.straitstimes.com/singapore/st-live-news-as-it-happens11?ref=top-stories",
+              "source_id": "straitstimes.com",
+              "continent": "East Asia",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-01T08:51:19.504028+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.6683728694915771,
+            "article": {
+              "title": "North Korea’s Kim attends military air show with his family (VIDEO, PHOTOS)",
+              "url": "https://www.rt.com/news/649517-north-korea-kim-family-military/",
+              "source_id": "rt.com",
+              "continent": "Europe East",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-01T08:47:59.369647+00:00"
+            }
+          }
+        ]
+      },
+      {
+        "score": 119.51746792512638,
+        "size": 30,
+        "n_sources": 23,
+        "n_continents": 10,
+        "continents": [
           "Africa",
+          "China",
+          "Europe East",
+          "Europe North",
+          "Europe South",
+          "Middle East",
+          "North America",
+          "Oceania",
+          "South America",
+          "South Asia"
+        ],
+        "coherence": 0.7690766453742981,
+        "title": "Spain's election results reflect Europe's growing shift to the right",
+        "central_article": {
+          "title": "Spain's election results reflect Europe's growing shift to the right",
+          "url": "https://www.pbs.org/newshour/show/spains-election-results-reflect-europes-growing-shift-to-the-right",
+          "source_id": "pbs.org",
+          "continent": "North America",
+          "published_at": null,
+          "scraped_at_utc": "2026-12-01T08:49:38.497264+00:00"
+        },
+        "members": [
+          {
+            "sim_to_centroid": 0.9026413559913635,
+            "article": {
+              "title": "Spain's election results reflect Europe's growing shift to the right",
+              "url": "https://www.pbs.org/newshour/show/spains-election-results-reflect-europes-growing-shift-to-the-right",
+              "source_id": "pbs.org",
+              "continent": "North America",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-01T08:49:38.497264+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.8834149837493896,
+            "article": {
+              "title": "Could Spain’s election result be the start of a far-right surge in European elections?",
+              "url": "https://www.channel4.com/news/could-spains-election-result-be-the-start-of-a-far-right-surge-in-european-elections",
+              "source_id": "channel4.com",
+              "continent": "Europe North",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-01T08:44:30.088206+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.8385756015777588,
+            "article": {
+              "title": "Rightward shift: on Spain’s election results",
+              "url": "https://www.thehindu.com/opinion/editorial/rightward-shift-on-spains-election-results/article71761694.ece",
+              "source_id": "thehindu.com",
+              "continent": "South Asia",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-01T08:50:07.958659+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.8380274772644043,
+            "article": {
+              "title": "Wie verändert die Wahl in Spanien die EU-Politik?",
+              "url": "https://www.zdfheute.de/politik/ausland/spanien-wahl-rechtes-lager-folgen-eu-hartlapp-100.html",
+              "source_id": "zdfheute.de",
+              "continent": "Europe North",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-01T08:44:53.268971+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.8161921501159668,
+            "article": {
+              "title": "O que muda com a chegada da extrema direita no governo da Espanha?",
+              "url": "https://oglobo.globo.com/mundo/noticia/2026/12/01/o-que-muda-com-a-chegada-da-extrema-direita-no-governo-da-espanha.ghtml",
+              "source_id": "oglobo.globo.com",
+              "continent": "South America",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-01T08:46:12.972753+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.8139599561691284,
+            "article": {
+              "title": "Spain's far-right surge sets the stage for a major immigration shift",
+              "url": "https://www.sbs.com.au/news/article/spain-election-policy-outcomes/r8r6a0yxk",
+              "source_id": "sbs.com.au",
+              "continent": "Oceania",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-01T08:46:46.764219+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.8132239580154419,
+            "article": {
+              "title": "Spanje maakt met een historische opkomst ruk naar rechts",
+              "url": "https://nos.nl/artikel/2641659-spanje-maakt-met-een-historische-opkomst-ruk-naar-rechts",
+              "source_id": "nos.nl",
+              "continent": "Europe North",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-01T08:44:34.053345+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.8016765117645264,
+            "article": {
+              "title": "El triunfo de PP y Vox en España da impulso a la ola derechista en la UE",
+              "url": "https://www.lavanguardia.com/internacional/20261201/11697410/triunfo-pp-vox-espana-da-impulso-ola-derechista-ue.html",
+              "source_id": "lavanguardia.com",
+              "continent": "Europe South",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-01T08:45:38.109290+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.7995682954788208,
+            "article": {
+              "title": "Spain’s far right makes historic breakthrough",
+              "url": "https://www.channel4.com/news/spains-far-right-makes-historic-breakthrough",
+              "source_id": "channel4.com",
+              "continent": "Europe North",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-01T08:44:30.088206+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.7970185279846191,
+            "article": {
+              "title": "What does Spain's right-wing election win mean for Palestine?",
+              "url": "https://www.newarab.com/analysis/what-does-spains-right-wing-election-win-mean-palestine",
+              "source_id": "newarab.com",
+              "continent": "Middle East",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-01T08:47:16.097425+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.7956250309944153,
+            "article": {
+              "title": "Las claves de la victoria de la derecha en las elecciones de España (y qué puede cambiar si Vox entra en el gobierno)",
+              "url": "https://www.bbc.com/mundo/articles/cx8dve3p7918o",
+              "source_id": "bbc.com",
+              "continent": "Europe North",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-01T08:45:46.689218+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.7853068709373474,
+            "article": {
+              "title": "西班牙左翼首相桑切斯八年执政遭终结 投票率暴涨推动右翼上台",
+              "url": "https://international.caixin.com/2026-11-30/102510196.html",
+              "source_id": "caixin.com",
+              "continent": "China",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-01T08:49:51.428432+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.7752916216850281,
+            "article": {
+              "title": "Los gráficos que muestran la magnitud de la victoria de la derecha en las elecciones en España",
+              "url": "https://www.bbc.com/mundo/articles/cmvg2vje348qo",
+              "source_id": "bbc.com",
+              "continent": "Europe North",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-01T08:45:46.689218+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.7657272815704346,
+            "article": {
+              "title": "Spain’s People’s Party wins election, eyes coalition with far-right Vox",
+              "url": "https://pajhwok.com/2026/11/30/spains-peoples-party-wins-election-eyes-coalition-with-far-right-vox/",
+              "source_id": "pajhwok.com",
+              "continent": "South Asia",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-01T08:50:26.215495+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.7643746137619019,
+            "article": {
+              "title": "Wahl in Spanien: \"Schockwellen nach Europa\"",
+              "url": "https://www.zdfheute.de/politik/ausland/wahl-spanien-presse-100.html",
+              "source_id": "zdfheute.de",
+              "continent": "Europe North",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-01T08:44:53.268971+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.7621601819992065,
+            "article": {
+              "title": "Funke Mediengruppe Deutlicher Sieg Spanien rückt nach rechts: Konservative und Rechtspopulisten besiegen Sánchez",
+              "url": "https://www.abendblatt.de/politik/article413811876/wahl-spanien-ergebnis-aktuell-sC3A1nchez.html",
+              "source_id": "abendblatt.de",
+              "continent": "Europe North",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-01T08:44:54.912569+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.7540409564971924,
+            "article": {
+              "title": "Why Spain's far right could fit comfortably into today's EU",
+              "url": "https://www.euronews.com/2026/11/30/why-spains-far-right-might-not-be-a-headache-for-brussels-for-now",
+              "source_id": "euronews.com",
+              "continent": "Europe North",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-01T08:44:31.499072+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.7523787021636963,
+            "article": {
+              "title": "Spanish Elections: Analysing the impact of Vox Party’s rise to power",
+              "url": "https://www.channel4.com/news/spanish-elections-analysing-the-impact-of-vox-partys-rise-to-power",
+              "source_id": "channel4.com",
+              "continent": "Europe North",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-01T08:44:30.088206+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.7492175102233887,
+            "article": {
+              "title": "La droite remporte les législatives en Espagne et obtient la majorité absolue avec l'extrême droite Monde",
+              "url": "https://www.rts.ch/info/monde/2026/article/espagne-ouverture-des-bureaux-de-vote-pour-les-legislatives-29431518.html",
+              "source_id": "rts.ch",
+              "continent": "Europe South",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-01T08:45:30.852052+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.7462252378463745,
+            "article": {
+              "title": "إسبانيا تطوي صفحة سانشيز وتفتح أبوابها أمام اليمين.. ما الذي جرى؟",
+              "url": "https://www.aljazeera.net/news/2026/11/30/%d8%a5%d8%b3%d8%a8%d8%a7%d9%86%d9%8a%d8%a7-%d8%aa%d8%b7%d9%88%d9%8a-%d8%b5%d9%81%d8%ad%d8%a9-%d8%b3%d8%a7%d9%86%d8%b4%d9%8a%d8%b2-%d9%88%d8%aa%d9%81%d8%aa%d8%ad",
+              "source_id": "aljazeera.net",
+              "continent": "Middle East",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-01T08:47:03.692745+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.7383574843406677,
+            "article": {
+              "title": "Quiénes son los grandes ganadores y los perdedores de las elecciones en España",
+              "url": "https://www.bbc.com/mundo/articles/ckjwj99ewqvjo",
+              "source_id": "bbc.com",
+              "continent": "Europe North",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-01T08:45:46.689218+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.7380812168121338,
+            "article": {
+              "title": "الانتخابات الإسبانية وصعود اليمين .. أي مستقبل للجالية المغربية والمسلمين؟",
+              "url": "https://www.hespress.com/%d8%a7%d9%84%d8%a7%d9%86%d8%aa%d8%ae%d8%a7%d8%a8%d8%a7%d8%aa-%d8%a7%d9%84%d8%a5%d8%b3%d8%a8%d8%a7%d9%86%d9%8a%d8%a9-%d9%88%d8%b5%d8%b9%d9%88%d8%af-%d8%a7%d9%84%d9%8a%d9%85%d9%8a%d9%86-%d8%a3%d9%8a-1848527.html",
+              "source_id": "hespress.com",
+              "continent": "Africa",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-01T08:49:06.377558+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.7237935066223145,
+            "article": {
+              "title": "Konservativt parti får flest stemmer ved valg i Spanien",
+              "url": "https://sermitsiaq.ag/samfund/konservativt-parti-far-flest-stemmer-ved-valg-i-spanien/2453310",
+              "source_id": "sermitsiaq.ag",
+              "continent": "Europe North",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-01T08:45:20.056185+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.7208251357078552,
+            "article": {
+              "title": "Europa pierde un nuevo Gobierno socialdemócrata tras la derrota de Sánchez e intensifica su giro a la derecha",
+              "url": "https://www.rtve.es/noticias/20261130/europa-pierde-gobierno-socialdemocrata-sanchez/17337699.shtml",
+              "source_id": "rtve.es",
+              "continent": "Europe South",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-01T08:45:40.451642+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.7203345894813538,
+            "article": {
+              "title": "Spain heads to the polls as Sanchez faces fight to stay in power",
+              "url": "https://www.channel4.com/news/spain-heads-to-the-polls-as-sanchez-faces-fight-to-stay-in-power",
+              "source_id": "channel4.com",
+              "continent": "Europe North",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-01T08:44:30.088206+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.7195026874542236,
+            "article": {
+              "title": "Funke Mediengruppe Meinung Kein Einzelfall Wahlsieg der Rechten in Spanien: It’s the migration, stupid!",
+              "url": "https://www.abendblatt.de/politik/article413817219/.html",
+              "source_id": "abendblatt.de",
+              "continent": "Europe North",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-01T08:44:54.912569+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.7123227715492249,
+            "article": {
+              "title": "In Europe’s Parliament, Far-Right Parties Collaborate to Boost Influence",
+              "url": "https://balkaninsight.com/2026/11/30/in-europes-parliament-far-right-parties-collaborate-to-boost-influence/rd/",
+              "source_id": "balkaninsight.com",
+              "continent": "Europe East",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-01T08:48:28.370711+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.710564374923706,
+            "article": {
+              "title": "Núñez Feijóo y Abascal cambian el rumbo político de España tras las elecciones",
+              "url": "https://www.elespectador.com/mundo/nunez-feijoo-y-abascal-cambian-el-rumbo-politico-de-espana-tras-las-elecciones/",
+              "source_id": "elespectador.com",
+              "continent": "South America",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-01T08:46:21.879682+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.6717634797096252,
+            "article": {
+              "title": "From the Arctic to the Med, Europe’s center-left has collapsed",
+              "url": "https://www.politico.eu/article/from-the-arctic-to-the-med-europes-center-left-has-collapsed/",
+              "source_id": "politico.eu",
+              "continent": "Europe North",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-01T08:44:32.772619+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.6621079444885254,
+            "article": {
+              "title": "Europe is safe from fascism, but far-right parties pose other dangers",
+              "url": "https://www.irishtimes.com/world/europe/2026/12/01/europe-is-safe-from-fascism-but-far-right-parties-pose-other-dangers/",
+              "source_id": "irishtimes.com",
+              "continent": "Europe North",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-01T08:46:58.323392+00:00"
+            }
+          }
+        ]
+      },
+      {
+        "score": 80.36475291747057,
+        "size": 14,
+        "n_sources": 14,
+        "n_continents": 7,
+        "continents": [
+          "Europe East",
+          "Europe North",
+          "Europe South",
+          "Middle East",
+          "North America",
+          "South America",
+          "South Asia"
+        ],
+        "coherence": 0.8603216409683228,
+        "title": "US judge pauses Fort Hood shooter's firing squad execution",
+        "central_article": {
+          "title": "US judge pauses Fort Hood shooter's firing squad execution",
+          "url": "https://www.france24.com/en/americas/20261130-judge-fort-hood-nidal-hasan-firing-squad-execution",
+          "source_id": "france24.com",
+          "continent": "Europe South",
+          "published_at": null,
+          "scraped_at_utc": "2026-12-01T08:45:29.398254+00:00"
+        },
+        "members": [
+          {
+            "sim_to_centroid": 0.9340333938598633,
+            "article": {
+              "title": "US judge pauses Fort Hood shooter's firing squad execution",
+              "url": "https://www.france24.com/en/americas/20261130-judge-fort-hood-nidal-hasan-firing-squad-execution",
+              "source_id": "france24.com",
+              "continent": "Europe South",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-01T08:45:29.398254+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.9321022033691406,
+            "article": {
+              "title": "US judge delays execution of Fort Hood shooter Nidal Hasan",
+              "url": "https://www.dawn.com/news/2048309/us-judge-delays-execution-of-fort-hood-shooter-nidal-hasan",
+              "source_id": "dawn.com",
+              "continent": "South Asia",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-01T08:50:21.514585+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.9313199520111084,
+            "article": {
+              "title": "US judge pauses scheduled firing-squad execution of Fort Hood shooter",
+              "url": "https://www.euronews.com/2026/12/01/us-judge-pauses-scheduled-firing-squad-execution-of-fort-hood-shooter",
+              "source_id": "euronews.com",
+              "continent": "Europe North",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-01T08:44:31.499072+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.9285257458686829,
+            "article": {
+              "title": "US judge temporarily halts execution of Fort Hood shooter Nidal Hasan",
+              "url": "https://www.aljazeera.com/news/2026/11/30/us-judge-temporarily-halts-execution-of-fort-hood-shooter-nidal-hasan",
+              "source_id": "aljazeera.com",
+              "continent": "Middle East",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-01T08:46:59.484698+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.9076790809631348,
+            "article": {
+              "title": "Amerikaanse rechter stelt executie Fort Hood-schutter uit",
+              "url": "https://www.rtl.nl/nieuws/buitenland/artikel/5668074/executie-fort-hood-schutter-uitgesteld",
+              "source_id": "rtl.nl",
+              "continent": "Europe North",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-01T08:44:37.402719+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.8871710300445557,
+            "article": {
+              "title": "Judge pauses Nidal Hasan's execution this week for killing 13 during 2009 Fort Hood shooting",
+              "url": "https://www.pbs.org/newshour/nation/fort-hood-gunman-asks-federal-judge-to-halt-military-execution",
+              "source_id": "pbs.org",
+              "continent": "North America",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-01T08:49:38.497264+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.8520994782447815,
+            "article": {
+              "title": "Usa, tribunale ferma la condanna a morte per fucilazione del militare autore della strage di Fort Hood",
+              "url": "https://www.corriere.it/esteri/26_novembre_30/usa-tribunale-ferma-la-condanna-a-morte-del-militare-autore-della-strage-di-fort-hood-26e1e1d8-18d0-4b2e-ad33-04f701aeexlk.shtml",
+              "source_id": "corriere.it",
+              "continent": "Europe South",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-01T08:45:43.319952+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.8439199924468994,
+            "article": {
+              "title": "US judge halts Nidal Hasan's execution days before scheduled firing squad",
+              "url": "https://timesofindia.indiatimes.com/world/us/us-judge-pauses-execution-of-nidal-hasan-who-killed-13-people-in-2009-fort-hood-attack/articleshow/136310427.cms",
+              "source_id": "timesofindia.indiatimes.com",
+              "continent": "South Asia",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-01T08:50:04.358288+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.8409489393234253,
+            "article": {
+              "title": "Execuția lui Nidal Hasan, amânată de o instanță. Autorul atacului din Fort Hood își aștepta sentința",
+              "url": "https://www.g4media.ro/executia-lui-nidal-hasan-amanata-de-o-instanta-autorul-atacului-din-fort-hood-isi-astepta-sentinta.html",
+              "source_id": "g4media.ro",
+              "continent": "Europe East",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-01T08:47:44.447213+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.8291183710098267,
+            "article": {
+              "title": "Fragen zum Verfahren Gericht stoppt Erschießung von Fort-Hood-Attentäter",
+              "url": "https://www.spiegel.de/ausland/fort-hood-gericht-stoppt-hinrichtung-von-attentaeter-nidal-hasan-vorerst-a-311add19-c139-4f4d-bca4-77a737099bc8",
+              "source_id": "spiegel.de",
+              "continent": "Europe North",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-01T08:44:44.779405+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.8222124576568604,
+            "article": {
+              "title": "Juez suspende ejecución por fusilamiento de un condenado a muerte en EE. UU.",
+              "url": "https://www.elespectador.com/mundo/america/juez-suspende-ejecucion-por-fusilamiento-de-un-condenado-a-muerte-en-ee-uu/",
+              "source_id": "elespectador.com",
+              "continent": "South America",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-01T08:46:21.879682+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.8105902671813965,
+            "article": {
+              "title": "Firing squad execution of Fort Hood shooter blocked by judge with three days to spare",
+              "url": "https://www.independent.co.uk/news/world/americas/us-politics/nidal-hasan-fort-hood-firing-squad-execution-b3094237.html",
+              "source_id": "independent.co.uk",
+              "continent": "Europe North",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-01T08:44:25.145566+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.7759660482406616,
+            "article": {
+              "title": "Amerikaanse politiek Militaire executie van Fort Hood-schutter mogelijk jaren uitgesteld, Hegseth suggereerde eerder deze executie te livestreamen De executie van de Amerikaanse militair Nidal Hasan, die donderdag zou plaatsvinden, is uitgesteld. Dat heeft een rechter in Kansas City, in de staat Missouri, maandag bepaald. De uitspraak zou de executie van Hasan met jaren kunnen vertragen.",
+              "url": "https://www.nrc.nl/nieuws/2025/09/19/amerikaanse-politiek-19-september-a4906609",
+              "source_id": "nrc.nl",
+              "continent": "Europe North",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-01T08:44:35.919084+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.7488164901733398,
+            "article": {
+              "title": "US-Gericht setzt geplante Hinrichtung in Texas aus",
+              "url": "https://www.zdfheute.de/politik/ausland/militaerhinrichtung-texas-gericht-stopp-100.html",
+              "source_id": "zdfheute.de",
+              "continent": "Europe North",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-01T08:44:53.268971+00:00"
+            }
+          }
+        ]
+      },
+      {
+        "score": 77.08221078375026,
+        "size": 11,
+        "n_sources": 11,
+        "n_continents": 8,
+        "continents": [
+          "China",
           "East Asia",
           "Europe East",
           "Europe North",
@@ -19,7 +1017,793 @@
           "South America",
           "South Asia"
         ],
-        "coherence": 0.8215935230255127,
+        "coherence": 0.8735071420669556,
+        "title": "Canadian government detects suspected AI-assisted cyberattack",
+        "central_article": {
+          "title": "Canadian government detects suspected AI-assisted cyberattack",
+          "url": "https://www.scmp.com/news/world/united-states-canada/article/3376374/canadian-government-detects-suspected-ai-assisted-cyberattack?module=top_story&pgtype=homepage",
+          "source_id": "scmp.com",
+          "continent": "China",
+          "published_at": null,
+          "scraped_at_utc": "2026-12-01T08:49:39.682942+00:00"
+        },
+        "members": [
+          {
+            "sim_to_centroid": 0.9408873319625854,
+            "article": {
+              "title": "Canadian government detects suspected AI-assisted cyberattack",
+              "url": "https://www.scmp.com/news/world/united-states-canada/article/3376374/canadian-government-detects-suspected-ai-assisted-cyberattack?module=top_story&pgtype=homepage",
+              "source_id": "scmp.com",
+              "continent": "China",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-01T08:49:39.682942+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.9369646310806274,
+            "article": {
+              "title": "Canadian government says it was targeted by 'AI-enabled' cyberattack",
+              "url": "https://www.euronews.com/2026/12/01/canadian-government-says-it-was-targeted-by-ai-enabled-cyberattack",
+              "source_id": "euronews.com",
+              "continent": "Europe North",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-01T08:44:31.499072+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.9237877726554871,
+            "article": {
+              "title": "Canada says targeted by 'AI-enabled' cyberattack",
+              "url": "https://www.bangkokpost.com/world/3364376/canada-says-targeted-by-aienabled-cyberattack",
+              "source_id": "bangkokpost.com",
+              "continent": "East Asia",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-01T08:51:15.499878+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.9172512292861938,
+            "article": {
+              "title": "Canada detects a suspected AI-assisted cyberattack and warns some services may be taken offline",
+              "url": "https://www.chicagotribune.com/2026/11/30/canada-suspected-ai-assisted-cyberattack/",
+              "source_id": "chicagotribune.com",
+              "continent": "North America",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-01T08:49:34.962658+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.9111363291740417,
+            "article": {
+              "title": "Gobierno canadiense afirma que fue blanco de un ciberataque con ayuda de la IA",
+              "url": "https://www.emol.com/noticias/Internacional/2026/12/01/1218683/gobierno-canadiese-blanco-ciberataque.html",
+              "source_id": "emol.com",
+              "continent": "South America",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-01T08:46:07.406753+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.9005283713340759,
+            "article": {
+              "title": "Au Canada, le gouvernement dit avoir été victime d’une cyberattaque menée avec « des outils assistés par l’IA »",
+              "url": "https://www.lemonde.fr/international/article/2026/12/01/au-canada-le-gouvernement-dit-avoir-ete-victime-d-une-cyberattaque-menee-avec-l-aide-de-l-ia_6816979_3210.html",
+              "source_id": "lemonde.fr",
+              "continent": "Europe South",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-01T08:45:24.484509+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.9003992080688477,
+            "article": {
+              "title": "Canada detects AI-enabled cyber intrusion, may take public websites offline",
+              "url": "https://www.dawn.com/news/2048296/canada-detects-ai-enabled-cyber-intrusion-may-take-public-websites-offline",
+              "source_id": "dawn.com",
+              "continent": "South Asia",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-01T08:50:21.514585+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.8439275026321411,
+            "article": {
+              "title": "Federal government detects AI-assisted cyberattack, warns some public services may go offline",
+              "url": "https://www.theglobeandmail.com/business/technology/article-federal-government-detects-ai-assisted-cyberattack/",
+              "source_id": "theglobeandmail.com",
+              "continent": "North America",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-01T08:46:43.825398+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.8357788920402527,
+            "article": {
+              "title": "Detecta Canad� presunto hackeo asistido por IA en sus redes",
+              "url": "https://www.reforma.com/canada-detecta-presunto-hackeo-asistido-por-ia-en-sus-redes/ar3324832",
+              "source_id": "reforma.com",
+              "continent": "North America",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-01T08:45:48.009742+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.7560403347015381,
+            "article": {
+              "title": "PM: Cyberattack on UK welfare dept likely AI-enabled",
+              "url": "https://www.azernews.az/region/268415.html",
+              "source_id": "azernews.az",
+              "continent": "Europe East",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-01T08:48:21.810391+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.7418763637542725,
+            "article": {
+              "title": "L’intelligenza artificiale può bucare i codici segreti, il Canada: «Sotto attacco, è guerra ibrida». E Anthropic blocca il nuovo lancio",
+              "url": "https://www.corriere.it/economia/finanza/26_dicembre_01/l-intelligenza-artificiale-puo-bucare-i-codici-segreti-il-canada-sotto-attacco-e-guerra-ibrida-e-anthropic-blocca-il-nuovo-lancio-cb6fdaf4-7b5b-4c2e-8158-8784dc64exlk.shtml",
+              "source_id": "corriere.it",
+              "continent": "Europe South",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-01T08:45:43.319952+00:00"
+            }
+          }
+        ]
+      },
+      {
+        "score": 56.59574591287296,
+        "size": 14,
+        "n_sources": 12,
+        "n_continents": 7,
+        "continents": [
+          "China",
+          "Europe East",
+          "Europe North",
+          "Europe South",
+          "Middle East",
+          "South America",
+          "South Asia"
+        ],
+        "coherence": 0.8210234045982361,
+        "title": "Israel’s Eisenkot speaks to Trump as Netanyahu fights to stay in power",
+        "central_article": {
+          "title": "Israel’s Eisenkot speaks to Trump as Netanyahu fights to stay in power",
+          "url": "https://www.scmp.com/news/world/middle-east/article/3376404/israels-eisenkot-speaks-trump-netanyahu-fights-stay-power?module=top_story&pgtype=homepage",
+          "source_id": "scmp.com",
+          "continent": "China",
+          "published_at": null,
+          "scraped_at_utc": "2026-12-01T08:49:39.682942+00:00"
+        },
+        "members": [
+          {
+            "sim_to_centroid": 0.8960654735565186,
+            "article": {
+              "title": "Israel’s Eisenkot speaks to Trump as Netanyahu fights to stay in power",
+              "url": "https://www.scmp.com/news/world/middle-east/article/3376404/israels-eisenkot-speaks-trump-netanyahu-fights-stay-power?module=top_story&pgtype=homepage",
+              "source_id": "scmp.com",
+              "continent": "China",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-01T08:49:39.682942+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.8900156617164612,
+            "article": {
+              "title": "Eisenkot speaks to Trump over phone call, discusses Iran threat, Hamas, Abraham Accords",
+              "url": "https://www.hindustantimes.com/world-news/gadi-eisenkot-speaks-to-trump-over-phone-call-us-israel-discusses-iran-threat-hamas-and-abraham-accords-101796104874995.html",
+              "source_id": "hindustantimes.com",
+              "continent": "South Asia",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-01T08:50:09.155183+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.8796806335449219,
+            "article": {
+              "title": "Trump calls Eisenkot for first time, discusses Iran, Hamas, expanding Abraham Accords",
+              "url": "https://www.jpost.com/middle-east/article-916688",
+              "source_id": "jpost.com",
+              "continent": "Middle East",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-01T08:47:02.341411+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.8759169578552246,
+            "article": {
+              "title": "Eisenkot, Trump talk Iran, Gaza in phone call",
+              "url": "https://www.azernews.az/region/268427.html",
+              "source_id": "azernews.az",
+              "continent": "Europe East",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-01T08:48:21.810391+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.8372957110404968,
+            "article": {
+              "title": "Eisenkot says Israel unity talks with Netanyahu break down",
+              "url": "https://www.newarab.com/news/eisenkot-says-israel-unity-talks-netanyahu-break-down",
+              "source_id": "newarab.com",
+              "continent": "Middle East",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-01T08:47:16.097425+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.8369346857070923,
+            "article": {
+              "title": "Israël Eisenkot évoque avec Trump « la menace iranienne » lors de leur premier appel officiel",
+              "url": "https://www.lorientlejour.com/article/1556173/eisenkot-evoque-avec-trump-la-menace-iranienne-lors-de-leur-premier-appel-officiel.html",
+              "source_id": "lorientlejour.com",
+              "continent": "Middle East",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-01T08:47:07.984446+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.8312840461730957,
+            "article": {
+              "title": "Eisenkot e Netanyahu têm impasse nas negociações para formar novo governo",
+              "url": "https://www1.folha.uol.com.br/mundo/2026/11/eisenkot-rompe-negociacoes-com-netanyahu-a-sete-dias-do-fim-do-prazo-para-formar-governo-em-israel.shtml",
+              "source_id": "folha.uol.com.br",
+              "continent": "South America",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-01T08:46:10.117805+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.8217194080352783,
+            "article": {
+              "title": "Key players in Eisenkot's push to form new Israeli government this week",
+              "url": "https://www.thenationalnews.com/news/mena/2026/11/30/key-players-in-eisenkots-push-to-form-new-israeli-government-this-week/",
+              "source_id": "thenationalnews.com",
+              "continent": "Middle East",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-01T08:47:00.855416+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.8207451105117798,
+            "article": {
+              "title": "Eisenkot plays down prospects of Israel unity government with Netanyahu",
+              "url": "https://www.channel4.com/news/eisenkot-plays-down-prospects-of-israel-unity-government-with-netanyahu",
+              "source_id": "channel4.com",
+              "continent": "Europe North",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-01T08:44:30.088206+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.7886852622032166,
+            "article": {
+              "title": "'This isn't unity': Eisenkot rejects Netanyahu's offer, calls on Bennett to 'rise to the occasion'",
+              "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-916614",
+              "source_id": "jpost.com",
+              "continent": "Middle East",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-01T08:47:02.341411+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.7703419327735901,
+            "article": {
+              "title": "Ticker : Die USA nach den Midterms: Trump spricht mit Eisenkot über Iran, die Hamas und den Ausbau der Abraham-Abkommen",
+              "url": "https://www.nzz.ch/international/die-usa-nach-den-midterms-gericht-stoppt-die-erschiessung-von-nidal-hasan-in-texas-ld.10056111",
+              "source_id": "nzz.ch",
+              "continent": "Europe South",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-01T08:44:56.735932+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.7545140981674194,
+            "article": {
+              "title": "Eisenkot nearing government ‘Israel has never before seen’, says political commentator",
+              "url": "https://www.channel4.com/news/eisenkot-nearing-government-israel-has-never-before-seen-says-political-commentator",
+              "source_id": "channel4.com",
+              "continent": "Europe North",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-01T08:44:30.088206+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.7488268613815308,
+            "article": {
+              "title": "ट्रम्प ने नेतन्याहू के विरोधी आइजनकोट को फोन किया: ईरान-हमास पर आधे घंटे बात की; बोले- हमले से पहले तय हो इजराइल का अगला PM",
+              "url": "https://www.bhaskar.com/g/international/news/trump-calls-eizenkot-discuss-iran-hamas-israel-pm-future-139852713.html",
+              "source_id": "bhaskar.com",
+              "continent": "South Asia",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-01T08:50:05.574528+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.7423016428947449,
+            "article": {
+              "title": "اتصال بمبادرة أمريكية.. آيزنكوت يبحث مع ترمب \"قضايا إستراتيجية\"",
+              "url": "https://www.aljazeera.net/news/2026/12/1/%d8%ad%d8%b2%d8%a8-%d9%8a%d8%b4%d8%a7%d8%b1-%d8%a2%d9%8a%d8%b2%d9%86%d9%83%d9%88%d8%aa-%d8%aa%d8%ad%d8%af%d8%ab-%d8%a3%d9%85%d8%b3-%d9%87%d8%a7%d8%aa%d9%81%d9%8a%d8%a7-%d9%85%d8%b9",
+              "source_id": "aljazeera.net",
+              "continent": "Middle East",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-01T08:47:03.692745+00:00"
+            }
+          }
+        ]
+      },
+      {
+        "score": 44.622945182883214,
+        "size": 18,
+        "n_sources": 14,
+        "n_continents": 5,
+        "continents": [
+          "China",
+          "Europe East",
+          "Europe North",
+          "Europe South",
+          "North America"
+        ],
+        "coherence": 0.809950590133667,
+        "title": "Estonia closes road border crossings with Russia",
+        "central_article": {
+          "title": "Estonia closes road border crossings with Russia",
+          "url": "https://en.gmw.cn/2026-12/01/content_39132670.htm",
+          "source_id": "gmw.cn",
+          "continent": "China",
+          "published_at": null,
+          "scraped_at_utc": "2026-12-01T08:50:01.732651+00:00"
+        },
+        "members": [
+          {
+            "sim_to_centroid": 0.9175523519515991,
+            "article": {
+              "title": "Estonia closes road border crossings with Russia",
+              "url": "https://en.gmw.cn/2026-12/01/content_39132670.htm",
+              "source_id": "gmw.cn",
+              "continent": "China",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-01T08:50:01.732651+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.8981018662452698,
+            "article": {
+              "title": "Estonia closes almost the entirety of its border with Russia",
+              "url": "https://www.theglobeandmail.com/world/article-estonia-closes-almost-the-entirety-of-its-border-with-russia/",
+              "source_id": "theglobeandmail.com",
+              "continent": "North America",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-01T08:46:43.825398+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.8446468710899353,
+            "article": {
+              "title": "Estonia shuts border crossings with Russia after alleged sabotage",
+              "url": "https://www.euronews.com/2026/11/30/last-people-cross-from-estonia-into-russia-ahead-of-border-closure-after-alleged-sabotage-",
+              "source_id": "euronews.com",
+              "continent": "Europe North",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-01T08:44:31.499072+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.8345026969909668,
+            "article": {
+              "title": "What we know about Estonia’s decision to close border with Russia from December 1",
+              "url": "https://tass.com/world/2227013",
+              "source_id": "tass.com",
+              "continent": "Europe East",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-01T08:48:03.598966+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.8241237998008728,
+            "article": {
+              "title": "Reaktion auf Anschläge Estland schließt die Grenze zu Russland",
+              "url": "https://www.tagesschau.de/ausland/europa/estland-russland-grenzschliessung-100.html",
+              "source_id": "tagesschau.de",
+              "continent": "Europe North",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-01T08:44:42.045769+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.8134436011314392,
+            "article": {
+              "title": "Pedro Sánchez quits and Estonia shuts border with Russia",
+              "url": "https://www.euronews.com/2026/12/01/europe-today-pedro-sanchez-quits-and-estonia-shuts-border-with-russia",
+              "source_id": "euronews.com",
+              "continent": "Europe North",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-01T08:44:31.499072+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.812606692314148,
+            "article": {
+              "title": "Estlands Grenzschließung: Droht eine Eskalation mit Moskau?",
+              "url": "https://www.zdfheute.de/politik/ausland/estland-russland-grenze-schliessung-100.html",
+              "source_id": "zdfheute.de",
+              "continent": "Europe North",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-01T08:44:53.268971+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.811349630355835,
+            "article": {
+              "title": "Estonian checkpoints on Russian border stop letting people through — TV",
+              "url": "https://tass.com/world/2227191",
+              "source_id": "tass.com",
+              "continent": "Europe East",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-01T08:48:03.598966+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.8105860948562622,
+            "article": {
+              "title": "Updated LIVE Photos: Few travelers as Estonia closes land border with Russia Updated",
+              "url": "https://news.err.ee/1610210860/photos-few-people-lined-up-on-final-day-of-narva-border-crossing",
+              "source_id": "news.err.ee",
+              "continent": "Europe East",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-01T08:48:08.083977+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.8098129630088806,
+            "article": {
+              "title": "Что известно о закрытии Эстонией сухопутной границы с Россией",
+              "url": "https://www.kommersant.ru/doc/9146081",
+              "source_id": "kommersant.ru",
+              "continent": "Europe East",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-01T08:48:01.489979+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.8050096035003662,
+            "article": {
+              "title": "Граница Эстонии с Россией официально закрылась. Это основной наземный маршрут, связывающий Москву с Европой",
+              "url": "https://meduza.io/news/2026/11/30/granitsa-estonii-s-rossiey-ofitsialno-zakrylas-eto-osnovnoy-nazemnyy-marshrut-svyazyvayuschiy-moskvu-s-evropoy",
+              "source_id": "meduza.io",
+              "continent": "Europe East",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-01T08:47:52.802594+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.7999005317687988,
+            "article": {
+              "title": "Ticker : Krieg in der Ukraine: Estland schliesst Grenzübergänge nach Russland",
+              "url": "https://www.nzz.ch/international/krieg-in-der-ukraine-estland-schliesst-grenzuebergaenge-nach-russland-ld.10021245",
+              "source_id": "nzz.ch",
+              "continent": "Europe South",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-01T08:44:56.735932+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.7879517078399658,
+            "article": {
+              "title": "Estonia pulls up the drawbridge as tensions with Russia mount",
+              "url": "https://www.euronews.com/2026/12/01/estonia-pulls-up-the-drawbridge-as-tensions-with-russia-mount",
+              "source_id": "euronews.com",
+              "continent": "Europe North",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-01T08:44:31.499072+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.7798913717269897,
+            "article": {
+              "title": "Selenskyj plant offenbar Deal mit Lukaschenko – Estland schließt Grenze zu Russland",
+              "url": "https://www.welt.de/politik/ausland/article6b0e646839eb86163fa24eda/ukraine-krieg-selenskyj-plant-offenbar-deal-mit-lukaschenko-estland-schliesst-grenze-zu-russland.html",
+              "source_id": "welt.de",
+              "continent": "Europe North",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-01T08:44:47.382733+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.7686994075775146,
+            "article": {
+              "title": "Эстония закрыла границу с Россией — минимум на полгода. Вот что происходило на пограничных переходах перед закрытием Фотографии",
+              "url": "https://meduza.io/feature/2026/11/30/estoniya-zakryla-granitsu-s-rossiey-minimum-na-polgoda-vot-chto-proishodilo-na-pogranichnyh-perehodah-pered-zakrytiem",
+              "source_id": "meduza.io",
+              "continent": "Europe East",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-01T08:47:52.802594+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.760165274143219,
+            "article": {
+              "title": "Estland stänger gränsen mot Ryssland – anklagas för järnridå Spänd stämning mellan länderna",
+              "url": "https://www.svt.se/nyheter/utrikes/efter-attacker-nu-stangs-estniska-gransen-mot-ryssland",
+              "source_id": "svt.se",
+              "continent": "Europe North",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-01T08:45:08.010287+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.7531850337982178,
+            "article": {
+              "title": "Après la fermeture de la frontière avec l’Estonie, trois pays de l’UE conservent des points de passage avec la Russie",
+              "url": "https://www.lemonde.fr/international/article/2026/12/01/apres-la-fermeture-de-la-frontiere-estonienne-trois-pays-de-l-union-europeenne-conservent-des-points-de-passage-avec-la-russie_6817148_3210.html",
+              "source_id": "lemonde.fr",
+              "continent": "Europe South",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-01T08:45:24.484509+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.74757981300354,
+            "article": {
+              "title": "Kremlin Warns of ‘Suffering’ Ahead of Estonian Border Closure",
+              "url": "https://www.themoscowtimes.com/2026/11/30/kremlin-warns-of-suffering-ahead-of-estonian-border-closure-a812407",
+              "source_id": "themoscowtimes.com",
+              "continent": "Europe East",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-01T08:47:55.584434+00:00"
+            }
+          }
+        ]
+      },
+      {
+        "score": 28.53564438188344,
+        "size": 9,
+        "n_sources": 9,
+        "n_continents": 4,
+        "continents": [
+          "Europe East",
+          "Europe North",
+          "Middle East",
+          "South America"
+        ],
+        "coherence": 0.8535270094871521,
+        "title": "Seis muertos deja nuevo ataque militar de EE.UU. contra una embarcación en el Caribe",
+        "central_article": {
+          "title": "Seis muertos deja nuevo ataque militar de EE.UU. contra una embarcación en el Caribe",
+          "url": "https://www.latercera.com/mundo/noticia/seis-muertos-deja-nuevo-ataque-militar-de-eeuu-contra-una-embarcacion-en-el-caribe/",
+          "source_id": "latercera.com",
+          "continent": "South America",
+          "published_at": null,
+          "scraped_at_utc": "2026-12-01T08:46:20.521256+00:00"
+        },
+        "members": [
+          {
+            "sim_to_centroid": 0.8996466398239136,
+            "article": {
+              "title": "Seis muertos deja nuevo ataque militar de EE.UU. contra una embarcación en el Caribe",
+              "url": "https://www.latercera.com/mundo/noticia/seis-muertos-deja-nuevo-ataque-militar-de-eeuu-contra-una-embarcacion-en-el-caribe/",
+              "source_id": "latercera.com",
+              "continent": "South America",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-01T08:46:20.521256+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.8933184146881104,
+            "article": {
+              "title": "EUA afirmam ter matado seis narcotraficantes em ataque à lancha no Caribe",
+              "url": "https://oglobo.globo.com/mundo/noticia/2026/12/01/eua-afirmam-ter-matado-seis-narcotraficantes-em-ataque-a-lancha-no-caribe.ghtml",
+              "source_id": "oglobo.globo.com",
+              "continent": "South America",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-01T08:46:12.972753+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.8863418102264404,
+            "article": {
+              "title": "Sex döda i amerikansk båtattack",
+              "url": "https://www.dn.se/direkt/2026-12-01/sex-doda-i-amerikansk-batattack/",
+              "source_id": "dn.se",
+              "continent": "Europe North",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-01T08:45:02.182041+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.8766130208969116,
+            "article": {
+              "title": "VS valt opnieuw vermeende drugsboot aan: zes doden",
+              "url": "https://www.rtl.nl/nieuws/buitenland/artikel/5668088/vs-vallen-vermeende-drugsboot-aan-caribisch-gebied-zes-doden",
+              "source_id": "rtl.nl",
+              "continent": "Europe North",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-01T08:44:37.402719+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.8705463409423828,
+            "article": {
+              "title": "JAV skelbia nukovusios šešis žmones per smūgį laivui Karibų jūroje",
+              "url": "https://www.lrt.lt/naujienos/pasaulyje/6/3131124/jav-skelbia-nukovusios-sesis-zmones-per-smugi-laivui-karibu-juroje",
+              "source_id": "lrt.lt",
+              "continent": "Europe East",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-01T08:48:09.424847+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.8656939268112183,
+            "article": {
+              "title": "US military says six killed in strike on alleged drug boat in Caribbean Sea",
+              "url": "https://www.aljazeera.com/news/2026/12/1/us-military-says-six-killed-in-strike-on-alleged-drug-boat-in-caribbean-sea",
+              "source_id": "aljazeera.com",
+              "continent": "Middle East",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-01T08:46:59.484698+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.8308298587799072,
+            "article": {
+              "title": "Ejército de Estados Unidos afirma que mató a seis narcotraficantes en aguas del Caribe",
+              "url": "https://elcomercio.pe/mundo/eeuu/ejercito-de-estados-unidos-afirma-que-mato-a-seis-narcotraficantes-en-aguas-del-mar-caribe-southcom-donald-trump-oceano-pacifico-ultimas-noticia/",
+              "source_id": "elcomercio.pe",
+              "continent": "South America",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-01T08:46:19.247819+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.7921391129493713,
+            "article": {
+              "title": "Abspielen Sechs Tote bei US-Angriff auf Boot in der Karibik",
+              "url": "https://www.tagesschau.de/ausland/amerika/tote-bei-us-angriff-auf-angebliches-schmugglerboot-100.html",
+              "source_id": "tagesschau.de",
+              "continent": "Europe North",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-01T08:44:42.045769+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.7666140198707581,
+            "article": {
+              "title": "+++ USA unter Trump +++ Sechs Tote bei Angriff auf Schmugglerboot laut US-Militär Live-Blog",
+              "url": "https://www.handelsblatt.com/politik/international/usa-sechs-tote-bei-angriff-auf-schmugglerboot-lautus-militaer/29669594.html",
+              "source_id": "handelsblatt.com",
+              "continent": "Europe North",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-01T08:44:45.955434+00:00"
+            }
+          }
+        ]
+      },
+      {
+        "score": 20.90233095972612,
+        "size": 8,
+        "n_sources": 6,
+        "n_continents": 6,
+        "continents": [
+          "China",
+          "East Asia",
+          "Europe North",
+          "North America",
+          "Oceania",
+          "South America"
+        ],
+        "coherence": 0.7912683486938477,
+        "title": "Nvidia's Huang faces US Congress for questioning over spy scandal",
+        "central_article": {
+          "title": "Nvidia's Huang faces US Congress for questioning over spy scandal",
+          "url": "https://www.euronews.com/2026/12/01/nvidias-jensen-huang-faces-us-congress-for-questioning-over-spy-scandal",
+          "source_id": "euronews.com",
+          "continent": "Europe North",
+          "published_at": null,
+          "scraped_at_utc": "2026-12-01T08:44:31.499072+00:00"
+        },
+        "members": [
+          {
+            "sim_to_centroid": 0.8853244185447693,
+            "article": {
+              "title": "Nvidia's Huang faces US Congress for questioning over spy scandal",
+              "url": "https://www.euronews.com/2026/12/01/nvidias-jensen-huang-faces-us-congress-for-questioning-over-spy-scandal",
+              "source_id": "euronews.com",
+              "continent": "Europe North",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-01T08:44:31.499072+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.8753422498703003,
+            "article": {
+              "title": "Nvidia chief faces Congress over Alice Huang and China chip flows",
+              "url": "https://asia.nikkei.com/business/tech/semiconductors/nvidia-chief-faces-congress-over-alice-huang-and-china-chip-flows",
+              "source_id": "asia.nikkei.com",
+              "continent": "East Asia",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-01T08:50:36.844357+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.8067396283149719,
+            "article": {
+              "title": "Nvidia CEO testimony and shutdown fight highlight busy week for Congress",
+              "url": "https://www.pbs.org/newshour/show/nvidia-ceo-testimony-and-shutdown-fight-highlight-busy-week-for-congress",
+              "source_id": "pbs.org",
+              "continent": "North America",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-01T08:49:38.497264+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.7863153219223022,
+            "article": {
+              "title": "Law and order Premium Nvidia boss to face grilling over alleged spy scandal",
+              "url": "https://thewest.com.au/business/artificial-intelligence/nvidia-boss-to-face-grilling-over-alleged-spy-scandal-c-23235352",
+              "source_id": "thewest.com.au",
+              "continent": "Oceania",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-01T08:46:51.398643+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.7766987681388855,
+            "article": {
+              "title": "Nvidia's shares drop, credit rating on watch two days after Huang's return",
+              "url": "https://asia.nikkei.com/business/technology/artificial-intelligence/nvidia-s-shares-drop-credit-rating-on-watch-two-days-after-huang-s-return",
+              "source_id": "asia.nikkei.com",
+              "continent": "East Asia",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-01T08:50:36.844357+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.7760021090507507,
+            "article": {
+              "title": "Nvidia drama a stress test of AI financing in US",
+              "url": "https://www.chinadaily.com.cn/a/202612/01/WS6b0e0747e4b03ebf8519f837.html",
+              "source_id": "chinadaily.com.cn",
+              "continent": "China",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-01T08:49:43.082530+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.7439447641372681,
+            "article": {
+              "title": "How the Nvidia scandal heightens scrutiny of Chinese access to American chip technology By Kelvin Chan, Associated Press",
+              "url": "https://www.pbs.org/newshour/world/how-the-nvidia-scandal-heightens-scrutiny-of-chinese-access-to-american-chip-technology",
+              "source_id": "pbs.org",
+              "continent": "North America",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-01T08:49:38.497264+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.6797791719436646,
+            "article": {
+              "title": "Las claves de la comparecencia de Jensen Huang hoy ante el Congreso de EE. UU.",
+              "url": "https://www.eltiempo.com/mundo/eeuu-y-canada/nvidia-china-y-los-millonarios-negocios-de-trump-las-claves-de-la-comparecencia-de-jensen-huang-hoy-ante-el-congreso-de-ee-uu-3605603",
+              "source_id": "eltiempo.com",
+              "continent": "South America",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-01T08:46:03.380613+00:00"
+            }
+          }
+        ]
+      },
+      {
+        "score": 20.74660454565544,
+        "size": 7,
+        "n_sources": 7,
+        "n_continents": 4,
+        "continents": [
+          "Africa",
+          "Europe East",
+          "Europe North",
+          "Europe South"
+        ],
+        "coherence": 0.840035617351532,
         "title": "French Court of Appeal sentences ex-president Sarkozy to five years in prison",
         "central_article": {
           "title": "French Court of Appeal sentences ex-president Sarkozy to five years in prison",
@@ -27,1976 +1811,168 @@
           "source_id": "tass.com",
           "continent": "Europe East",
           "published_at": null,
-          "scraped_at_utc": "2026-11-30T19:49:01.919083+00:00"
+          "scraped_at_utc": "2026-12-01T08:48:03.598966+00:00"
         },
         "members": [
           {
-            "sim_to_centroid": 0.8999639749526978,
+            "sim_to_centroid": 0.9031672477722168,
             "article": {
               "title": "French Court of Appeal sentences ex-president Sarkozy to five years in prison",
               "url": "https://tass.com/world/2227089",
               "source_id": "tass.com",
               "continent": "Europe East",
               "published_at": null,
-              "scraped_at_utc": "2026-11-30T19:49:01.919083+00:00"
+              "scraped_at_utc": "2026-12-01T08:48:03.598966+00:00"
             }
           },
           {
-            "sim_to_centroid": 0.8926663994789124,
-            "article": {
-              "title": "Former French president Sarkozy sentenced to five years in prison",
-              "url": "https://www.euronews.com/2026/11/30/france-appeal-court-says-sarkozy-guilty-in-libya-financing-case",
-              "source_id": "euronews.com",
-              "continent": "Europe North",
-              "published_at": null,
-              "scraped_at_utc": "2026-11-30T19:45:43.282371+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.8842105269432068,
-            "article": {
-              "title": "Sarkozy scheitert mit Berufung: Gericht verurteilt Frankreichs Ex-Präsidenten zu fünf Jahren Haft",
-              "url": "https://www.diepresse.com/41510238/sarkozy-scheitert-mit-berufung-gericht-verurteilt-frankreichs-ex-zu",
-              "source_id": "diepresse.com",
-              "continent": "Europe North",
-              "published_at": null,
-              "scraped_at_utc": "2026-11-30T19:46:02.024259+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.8680229187011719,
-            "article": {
-              "title": "Nicolas Sarkozyt öt év börtönbüntetésre ítélte a párizsi fellebbviteli bíróság",
-              "url": "https://telex.hu/kulfold/2026/11/30/nicolas-sarkozyt-ot-ev-bortonbuntetesre-itelte-a-parizsi-fellebbviteli-birosag",
-              "source_id": "telex.hu",
-              "continent": "Europe East",
-              "published_at": null,
-              "scraped_at_utc": "2026-11-30T19:48:28.825700+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.8601411581039429,
-            "article": {
-              "title": "Paris Court of Appeal finds Sarkozy guilty of criminal conspiracy",
-              "url": "https://kathmandupost.com/world/2026/11/30/paris-court-of-appeal-finds-sarkozy-guilty-of-criminal-conspiracy",
-              "source_id": "kathmandupost.com",
-              "continent": "South Asia",
-              "published_at": null,
-              "scraped_at_utc": "2026-11-30T19:51:09.837217+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.8550434708595276,
-            "article": {
-              "title": "French court upholds former French president Sarkozy's jail term over Libya financing",
-              "url": "https://www.dawn.com/news/2048139/french-court-upholds-former-french-president-sarkozys-jail-term-over-libya-financing",
-              "source_id": "dawn.com",
-              "continent": "South Asia",
-              "published_at": null,
-              "scraped_at_utc": "2026-11-30T19:51:11.006671+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.8466583490371704,
+            "sim_to_centroid": 0.855789303779602,
             "article": {
               "title": "Sarkozy ook in hoger beroep veroordeeld voor criminele samenzwering, vijf jaar cel",
               "url": "https://fd.nl/politiek/1621177/sarkozy-ook-in-hoger-beroep-veroordeeld-voor-criminele-samenzwering-vijf-jaar-cel",
               "source_id": "fd.nl",
               "continent": "Europe North",
               "published_at": null,
-              "scraped_at_utc": "2026-11-30T19:45:51.219794+00:00"
+              "scraped_at_utc": "2026-12-01T08:44:39.780761+00:00"
             }
           },
           {
-            "sim_to_centroid": 0.8442738652229309,
-            "article": {
-              "title": "France ex-president Sarkozy found guilty of seeking Libya financing",
-              "url": "https://www.thestar.com.my/news/nation/2026/11/30/france-ex-president-sarkozy-found-guilty-of-seeking-libya-financing",
-              "source_id": "thestar.com.my",
-              "continent": "East Asia",
-              "published_at": null,
-              "scraped_at_utc": "2026-11-30T19:52:10.747528+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.8376584649085999,
-            "article": {
-              "title": "Frankrijk Sarkozy ook in beroep veroordeeld tot 5 jaar gevangenisstraf (maar moet ze nog niet uitzitten)",
-              "url": "https://www.vrt.be/vrtnws/nl/2026/11/30/sarkozy-proces-in-beroep/",
-              "source_id": "vrt.be",
-              "continent": "Europe South",
-              "published_at": null,
-              "scraped_at_utc": "2026-11-30T19:46:37.266043+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.8295372724533081,
-            "article": {
-              "title": "Former French president Sarkozy loses appeal against conspiracy conviction, will go to top court",
-              "url": "https://www.france24.com/en/france/20261130-former-french-president-sarkozy-loses-appeal-against-conspiracy-conviction-will-go-to-top-court",
-              "source_id": "france24.com",
-              "continent": "Europe South",
-              "published_at": null,
-              "scraped_at_utc": "2026-11-30T19:46:34.406469+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.8259927034378052,
-            "article": {
-              "title": "Frankreichs Altpräsident Berufungsgericht bestätigt Haftstrafe gegen Nicolas Sarkozy",
-              "url": "https://www.spiegel.de/ausland/nicolas-sarkozy-frankreich-berufungsgericht-spricht-altpraesident-schuldig-a-fb33eaf4-2d21-4b09-b33f-aee49b8a97a5",
-              "source_id": "spiegel.de",
-              "continent": "Europe North",
-              "published_at": null,
-              "scraped_at_utc": "2026-11-30T19:45:55.157744+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.8240349292755127,
-            "article": {
-              "title": "Justiça da França declara Sarkozy culpado de associação criminosa por financiamento ilegal líbio de campanha",
-              "url": "https://oglobo.globo.com/mundo/noticia/2026/11/30/justica-da-franca-declara-ex-presidente-sarkozy-culpado-de-associacao-criminosa-por-financiamento-ilegal-libio-de-sua-campanha.ghtml",
-              "source_id": "oglobo.globo.com",
-              "continent": "South America",
-              "published_at": null,
-              "scraped_at_utc": "2026-11-30T19:47:15.064967+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.8204616904258728,
+            "sim_to_centroid": 0.8481718301773071,
             "article": {
               "title": "Financement libyen : la peine de prison de Sarkozy confirmée en appel",
               "url": "https://www.jeuneafrique.com/1866975/politique/financement-libyen-la-peine-de-prison-de-sarkozy-confirmee-en-appel/",
               "source_id": "jeuneafrique.com",
               "continent": "Africa",
               "published_at": null,
-              "scraped_at_utc": "2026-11-30T19:49:42.186217+00:00"
+              "scraped_at_utc": "2026-12-01T08:48:47.114715+00:00"
             }
           },
           {
-            "sim_to_centroid": 0.8124661445617676,
+            "sim_to_centroid": 0.8457767963409424,
             "article": {
-              "title": "Sarkozy recibe nueva condena, pero evita regreso inmediato a la cárcel",
-              "url": "https://www.elespectador.com/mundo/europa/sarkozy-recibe-nueva-condena-pero-evita-regreso-inmediato-a-la-carcel/",
-              "source_id": "elespectador.com",
-              "continent": "South America",
-              "published_at": null,
-              "scraped_at_utc": "2026-11-30T19:47:22.233901+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.8081876039505005,
-            "article": {
-              "title": "Nicolas Sarkozy scheitert mit seiner Berufung – dem Ex-Präsidenten droht erneut das Gefängnis",
-              "url": "https://www.nzz.ch/international/schlappe-fuer-sarkozy-erneuter-schuldspruch-fuer-ex-praesident-ld.10078724",
-              "source_id": "nzz.ch",
-              "continent": "Europe South",
-              "published_at": null,
-              "scraped_at_utc": "2026-11-30T19:46:07.305452+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.8021827936172485,
-            "article": {
-              "title": "Condamné à cinq ans de prison, Nicolas Sarkozy se pourvoit en cassation",
-              "url": "https://www.lesoir.be/785811/article/2026-11-30/condamne-cinq-ans-de-prison-nicolas-sarkozy-se-pourvoit-en-cassation",
-              "source_id": "lesoir.be",
-              "continent": "Europe South",
-              "published_at": null,
-              "scraped_at_utc": "2026-11-30T19:46:40.780582+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.8017324805259705,
-            "article": {
-              "title": "Francia, 5 anni a Sarkozy per i fondi dalla Libia: «C'era un patto di corruzione. Ma per ora non andrà in carcere»",
-              "url": "https://www.corriere.it/esteri/26_novembre_30/francia-ex-presidente-sarkozy-condannato-appello-fondi-libia-no-carcere-5a3165b3-84ab-4967-b03b-40b6203d7xlk.shtml",
-              "source_id": "corriere.it",
-              "continent": "Europe South",
-              "published_at": null,
-              "scraped_at_utc": "2026-11-30T19:46:48.149569+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.8006419539451599,
-            "article": {
-              "title": "Justiça da França mantém pena de 5 anos de prisão para Sarkozy Ex-líder foi condenado por financiamento ilegal de campanha com dinheiro da Líbia",
-              "url": "https://www1.folha.uol.com.br/mundo/2026/11/justica-da-franca-mantem-condenacao-de-5-anos-de-prisao-para-sarkozy.shtml",
-              "source_id": "folha.uol.com.br",
-              "continent": "South America",
-              "published_at": null,
-              "scraped_at_utc": "2026-11-30T19:47:13.036772+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.796629786491394,
-            "article": {
-              "title": "Prosecutors demand 7-year sentence for France's ex-president Sarkozy over Libya-funding appeal",
-              "url": "https://www.france24.com/en/france/20260513-prosecutors-to-announce-sentences-sought-for-sarkozy-in-libya-appeal-trial",
-              "source_id": "france24.com",
-              "continent": "Europe South",
-              "published_at": null,
-              "scraped_at_utc": "2026-11-30T19:46:34.406469+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.7921953201293945,
-            "article": {
-              "title": "Sarkozy found guilty but avoids immediate prison time in Gadhafi case",
-              "url": "https://www.politico.eu/article/nicolas-sarkozy-guilty-again-moammar-gadhafi-case-escapes-immediate-prison-time/",
-              "source_id": "politico.eu",
+              "title": "'Seismic verdict': Five year sentence for ex-president Nicolas Sarkozy",
+              "url": "https://www.euronews.com/2026/11/30/france-appeal-court-says-sarkozy-guilty-in-libya-financing-case",
+              "source_id": "euronews.com",
               "continent": "Europe North",
               "published_at": null,
-              "scraped_at_utc": "2026-11-30T19:45:44.611122+00:00"
+              "scraped_at_utc": "2026-12-01T08:44:31.499072+00:00"
             }
           },
           {
-            "sim_to_centroid": 0.787922203540802,
+            "sim_to_centroid": 0.8152458071708679,
             "article": {
               "title": "\"Libyen-Affäre“ in Frankreich Gericht bestätigt Haftstrafe für Ex-Präsident Sarkozy",
               "url": "https://www.tagesschau.de/ausland/europa/frankreich-korruption-prozess-sarkozy-100.html",
               "source_id": "tagesschau.de",
               "continent": "Europe North",
               "published_at": null,
-              "scraped_at_utc": "2026-11-30T19:45:53.101116+00:00"
+              "scraped_at_utc": "2026-12-01T08:44:42.045769+00:00"
             }
           },
           {
-            "sim_to_centroid": 0.7865403294563293,
+            "sim_to_centroid": 0.8123587965965271,
             "article": {
-              "title": "Inmunidad salva a Sarkozy de cargo por corrupción, pero es condenado por asociación ilícita",
-              "url": "https://www.laestrella.com.pa/mundo/inmunidad-salva-a-sarkozy-de-cargo-por-corrupcion-pero-es-condenado-por-asociacion-ilicita-NA27722816",
-              "source_id": "laestrella.com.pa",
-              "continent": "North America",
-              "published_at": null,
-              "scraped_at_utc": "2026-11-30T19:47:04.651053+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.7766354084014893,
-            "article": {
-              "title": "Court rejects Sarkozy appeal in Libya campaign financing case",
-              "url": "https://www.bbc.com/news/articles/cmp3vxqnk3p4o",
-              "source_id": "bbc.com",
-              "continent": "Europe North",
-              "published_at": null,
-              "scraped_at_utc": "2026-11-30T19:45:37.798393+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.7757320404052734,
-            "article": {
-              "title": "Саркози приговорили к пяти годам тюрьмы",
-              "url": "https://ria.ru/20261130/bfmtv-2134936801.html",
-              "source_id": "ria.ru",
-              "continent": "Europe East",
-              "published_at": null,
-              "scraped_at_utc": "2026-11-30T19:49:03.927675+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.7103079557418823,
-            "article": {
-              "title": "France's ex-president Nicolas Sarkozy, wife Carla Bruni to stand trial for alleged witness tampering",
-              "url": "https://www.france24.com/en/france/20261124-france-ex-president-nicolas-sarkozy-wife-carla-stand-trial-over-alleged-witness-tampering",
-              "source_id": "france24.com",
-              "continent": "Europe South",
-              "published_at": null,
-              "scraped_at_utc": "2026-11-30T19:46:34.406469+00:00"
-            }
-          }
-        ]
-      },
-      {
-        "score": 113.57785698111662,
-        "size": 24,
-        "n_sources": 20,
-        "n_continents": 10,
-        "continents": [
-          "Africa",
-          "China",
-          "East Asia",
-          "Europe East",
-          "Europe North",
-          "Europe South",
-          "Middle East",
-          "Oceania",
-          "South America",
-          "South Asia"
-        ],
-        "coherence": 0.7868342399597168,
-        "title": "Rightward shift: on Spain’s election results",
-        "central_article": {
-          "title": "Rightward shift: on Spain’s election results",
-          "url": "https://www.thehindu.com/opinion/editorial/rightward-shift-on-spains-election-results/article71761694.ece",
-          "source_id": "thehindu.com",
-          "continent": "South Asia",
-          "published_at": null,
-          "scraped_at_utc": "2026-11-30T19:50:57.539046+00:00"
-        },
-        "members": [
-          {
-            "sim_to_centroid": 0.8450667262077332,
-            "article": {
-              "title": "Rightward shift: on Spain’s election results",
-              "url": "https://www.thehindu.com/opinion/editorial/rightward-shift-on-spains-election-results/article71761694.ece",
-              "source_id": "thehindu.com",
-              "continent": "South Asia",
-              "published_at": null,
-              "scraped_at_utc": "2026-11-30T19:50:57.539046+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.8310651779174805,
-            "article": {
-              "title": "Spanien hat gewählt: Karten und Grafiken erklären den Rechtsruck",
-              "url": "https://www.nzz.ch/international/spanien-hat-gewaehlt-konservative-laut-ersten-prognosen-vorn-wahlbeteiligung-auf-rekordkurs-ld.10076286",
+              "title": "Nicolas Sarkozy scheitert mit seiner Berufung – dem Ex-Präsidenten droht erneut das Gefängnis",
+              "url": "https://www.nzz.ch/international/schlappe-fuer-sarkozy-erneuter-schuldspruch-fuer-ex-praesident-ld.10078724",
               "source_id": "nzz.ch",
               "continent": "Europe South",
               "published_at": null,
-              "scraped_at_utc": "2026-11-30T19:46:07.305452+00:00"
+              "scraped_at_utc": "2026-12-01T08:44:56.735932+00:00"
             }
           },
           {
-            "sim_to_centroid": 0.8305608630180359,
+            "sim_to_centroid": 0.7997397780418396,
             "article": {
-              "title": "Los gráficos que muestran la magnitud de la victoria de la derecha en las elecciones en España",
-              "url": "https://www.bbc.com/mundo/articles/cmvg2vje348qo",
-              "source_id": "bbc.com",
-              "continent": "Europe North",
-              "published_at": null,
-              "scraped_at_utc": "2026-11-30T19:46:50.948507+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.8285987377166748,
-            "article": {
-              "title": "Spanje kiest rechts: wat betekent dat voor de rest van Europa?",
-              "url": "https://www.rtl.nl/nieuws/buitenland/artikel/5667943/spanje-maakt-een-ruk-naar-rechts-wat-betekent-dat-voor-ons-europa",
-              "source_id": "rtl.nl",
-              "continent": "Europe North",
-              "published_at": null,
-              "scraped_at_utc": "2026-11-30T19:45:49.076549+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.8248107433319092,
-            "article": {
-              "title": "Las claves de la victoria de la derecha en las elecciones de España (y qué puede cambiar si Vox entra en el gobierno)",
-              "url": "https://www.bbc.com/mundo/articles/cx8dve3p7918o",
-              "source_id": "bbc.com",
-              "continent": "Europe North",
-              "published_at": null,
-              "scraped_at_utc": "2026-11-30T19:46:50.948507+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.8216782808303833,
-            "article": {
-              "title": "How the right won in Spain, in maps and charts",
-              "url": "https://www.politico.eu/article/spain-general-election-results-2026-data/",
+              "title": "Sarkozy found guilty but avoids immediate prison time in Gadhafi case",
+              "url": "https://www.politico.eu/article/nicolas-sarkozy-guilty-again-moammar-gadhafi-case-escapes-immediate-prison-time/",
               "source_id": "politico.eu",
               "continent": "Europe North",
               "published_at": null,
-              "scraped_at_utc": "2026-11-30T19:45:44.611122+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.8194053173065186,
-            "article": {
-              "title": "What does Spain's right-wing election win mean for Palestine?",
-              "url": "https://www.newarab.com/analysis/what-does-spains-right-wing-election-win-mean-palestine",
-              "source_id": "newarab.com",
-              "continent": "Middle East",
-              "published_at": null,
-              "scraped_at_utc": "2026-11-30T19:48:16.674194+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.8092383146286011,
-            "article": {
-              "title": "Wie verändert die Wahl in Spanien die EU-Politik?",
-              "url": "https://www.zdfheute.de/politik/ausland/spanien-wahl-rechtes-lager-folgen-eu-hartlapp-100.html",
-              "source_id": "zdfheute.de",
-              "continent": "Europe North",
-              "published_at": null,
-              "scraped_at_utc": "2026-11-30T19:46:03.970406+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.807520866394043,
-            "article": {
-              "title": "Spain's right-wing parties win parliamentary majority as vote counting nears completion",
-              "url": "https://en.gmw.cn/2026-11/30/content_39128690.htm",
-              "source_id": "gmw.cn",
-              "continent": "China",
-              "published_at": null,
-              "scraped_at_utc": "2026-11-30T19:50:51.192330+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.8038537502288818,
-            "article": {
-              "title": "La victoire des conservateurs aux élections législatives en Espagne ouvre les portes du pouvoir à l’extrême droite",
-              "url": "https://www.lemonde.fr/international/article/2026/11/30/en-espagne-la-victoire-des-conservateurs-aux-legislatives-ouvre-les-portes-du-pouvoir-au-parti-d-extreme-droite-vox_6816590_3210.html",
-              "source_id": "lemonde.fr",
-              "continent": "Europe South",
-              "published_at": null,
-              "scraped_at_utc": "2026-11-30T19:46:29.450087+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.7858906984329224,
-            "article": {
-              "title": "Elecciones en España: el conservador Partido Popular logra la victoria y podrá gobernar con el apoyo de la extrema derecha de Vox",
-              "url": "https://www.bbc.com/mundo/articles/cwgklzygd5gno",
-              "source_id": "bbc.com",
-              "continent": "Europe North",
-              "published_at": null,
-              "scraped_at_utc": "2026-11-30T19:46:50.948507+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.7829705476760864,
-            "article": {
-              "title": "Trump to Gaza: How will Spain’s right-wing win change its foreign policy?",
-              "url": "https://www.aljazeera.com/news/2026/11/30/trump-to-gaza-how-will-spains-right-wing-win-change-its-foreign-policy",
-              "source_id": "aljazeera.com",
-              "continent": "Middle East",
-              "published_at": null,
-              "scraped_at_utc": "2026-11-30T19:48:01.325634+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.7827144861221313,
-            "article": {
-              "title": "Quiénes son los grandes ganadores y perdedores de las elecciones en España",
-              "url": "https://www.bbc.com/mundo/articles/ckjwj99ewqvjo",
-              "source_id": "bbc.com",
-              "continent": "Europe North",
-              "published_at": null,
-              "scraped_at_utc": "2026-11-30T19:46:50.948507+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.7810053825378418,
-            "article": {
-              "title": "Spanje maakt met een historische opkomst ruk naar rechts",
-              "url": "https://nos.nl/artikel/2641659-spanje-maakt-met-een-historische-opkomst-ruk-naar-rechts",
-              "source_id": "nos.nl",
-              "continent": "Europe North",
-              "published_at": null,
-              "scraped_at_utc": "2026-11-30T19:45:45.691123+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.7786004543304443,
-            "article": {
-              "title": "Funke Mediengruppe Deutlicher Sieg Spanien rückt nach rechts: Konservative und Rechtspopulisten besiegen Sánchez",
-              "url": "https://www.abendblatt.de/politik/article413811876/wahl-spanien-ergebnis-aktuell-sC3A1nchez.html",
-              "source_id": "abendblatt.de",
-              "continent": "Europe North",
-              "published_at": null,
-              "scraped_at_utc": "2026-11-30T19:46:05.819343+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.7708970904350281,
-            "article": {
-              "title": "News analysis The left’s defeat in Spain’s election offers encouraging lessons for right-wing parties in Europe",
-              "url": "https://www.straitstimes.com/world/the-lefts-defeat-in-the-spain-election-offers-encouraging-lessons-for-right-wing-parties-across?ref=top-stories",
-              "source_id": "straitstimes.com",
-              "continent": "East Asia",
-              "published_at": null,
-              "scraped_at_utc": "2026-11-30T19:52:08.216544+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.770669162273407,
-            "article": {
-              "title": "Socialists' eight-year rule in Spain to end as right-wing bloc claims power",
-              "url": "https://www.sbs.com.au/news/article/socialists-eight-year-rule-in-spain-to-end-as-right-wing-bloc-poised-to-take-power/cuy0wn3a7",
-              "source_id": "sbs.com.au",
-              "continent": "Oceania",
-              "published_at": null,
-              "scraped_at_utc": "2026-11-30T19:47:46.718267+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.7701950669288635,
-            "article": {
-              "title": "The biggest winners and losers of Spain’s election night",
-              "url": "https://www.politico.eu/article/spain-election-2026-winners-losers-alberto-nunez-feijoo-santiago-abascal-pedro-sanchez/",
-              "source_id": "politico.eu",
-              "continent": "Europe North",
-              "published_at": null,
-              "scraped_at_utc": "2026-11-30T19:45:44.611122+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.761288046836853,
-            "article": {
-              "title": "إسرائيل وفوز اليمين الإسباني في الانتخابات.. احتفاء ظاهر وأهداف كامنة",
-              "url": "https://www.aljazeera.net/news/2026/11/30/%d8%a5%d8%b3%d8%b1%d8%a7%d8%a6%d9%8a%d9%84-%d9%88%d9%81%d9%88%d8%b2-%d8%a7%d9%84%d9%8a%d9%85%d9%8a%d9%86-%d8%a7%d9%84%d8%a5%d8%b3%d8%a8%d8%a7%d9%86%d9%8a-%d9%81%d9%8a",
-              "source_id": "aljazeera.net",
-              "continent": "Middle East",
-              "published_at": null,
-              "scraped_at_utc": "2026-11-30T19:48:05.698212+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.7513241171836853,
-            "article": {
-              "title": "Elecciones en España. El mapa de resultados y cómo quedó el balance de poder en el Congreso",
-              "url": "https://www.lanacion.com.ar/el-mundo/elecciones-en-espana-el-mapa-de-resultados-y-como-quedo-el-balance-de-poder-en-el-congreso-nid29112026/",
-              "source_id": "lanacion.com.ar",
-              "continent": "South America",
-              "published_at": null,
-              "scraped_at_utc": "2026-11-30T19:47:06.451110+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.7455543279647827,
-            "article": {
-              "title": "La droite et l’extrême droite au pouvoir en Espagne : quel impact sur l’immigration, Gaza et l’Algérie ?",
-              "url": "https://www.tsa-algerie.com/la-droite-et-lextreme-droite-au-pouvoir-en-espagne-quel-impact-sur-limmigration-gaza-et-lalgerie/",
-              "source_id": "tsa-algerie.com",
-              "continent": "Africa",
-              "published_at": null,
-              "scraped_at_utc": "2026-11-30T19:49:54.574308+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.7381085157394409,
-            "article": {
-              "title": "Estas son las fechas claves para formar gobierno en España tras el viro a la derecha",
-              "url": "https://www.elespectador.com/mundo/europa/estas-son-las-fechas-claves-para-formar-gobierno-en-espana-tras-el-viro-a-la-derecha/",
-              "source_id": "elespectador.com",
-              "continent": "South America",
-              "published_at": null,
-              "scraped_at_utc": "2026-11-30T19:47:22.233901+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.7333117127418518,
-            "article": {
-              "title": "Két győzelem és a szélsőjobboldal kellett a spanyol Néppártnak,...",
-              "url": "https://telex.hu/kulfold/2026/11/30/spanyolorszag-valasztas-feijoo-neppart-abascal-vox-sanchez-szocialistak-kormanyvaltas-jobboldal-szelsojobb",
-              "source_id": "telex.hu",
-              "continent": "Europe East",
-              "published_at": null,
-              "scraped_at_utc": "2026-11-30T19:48:28.825700+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.709693968296051,
-            "article": {
-              "title": "FACTBOX: Results of Spain’s snap general election",
-              "url": "https://tass.com/world/2227023",
-              "source_id": "tass.com",
-              "continent": "Europe East",
-              "published_at": null,
-              "scraped_at_utc": "2026-11-30T19:49:01.919083+00:00"
+              "scraped_at_utc": "2026-12-01T08:44:32.772619+00:00"
             }
           }
         ]
       },
       {
-        "score": 96.02779112913242,
-        "size": 22,
-        "n_sources": 19,
-        "n_continents": 8,
-        "continents": [
-          "China",
-          "East Asia",
-          "Europe East",
-          "Europe North",
-          "Europe South",
-          "Middle East",
-          "North America",
-          "South America"
-        ],
-        "coherence": 0.8081514239311218,
-        "title": "Estonsko uzavřelo hranici s Ruskem",
-        "central_article": {
-          "title": "Estonsko uzavřelo hranici s Ruskem",
-          "url": "https://ct24.ceskatelevize.cz/clanek/svet/estonsko-uzavira-hranici-s-ruskem-380086",
-          "source_id": "ct24.ceskatelevize.cz",
-          "continent": "Europe East",
-          "published_at": null,
-          "scraped_at_utc": "2026-11-30T19:48:35.060304+00:00"
-        },
-        "members": [
-          {
-            "sim_to_centroid": 0.9124603271484375,
-            "article": {
-              "title": "Estonsko uzavřelo hranici s Ruskem",
-              "url": "https://ct24.ceskatelevize.cz/clanek/svet/estonsko-uzavira-hranici-s-ruskem-380086",
-              "source_id": "ct24.ceskatelevize.cz",
-              "continent": "Europe East",
-              "published_at": null,
-              "scraped_at_utc": "2026-11-30T19:48:35.060304+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.8967748880386353,
-            "article": {
-              "title": "Estonia set to close border with Russia amid mounting tensions",
-              "url": "https://www.japantimes.co.jp/news/2026/11/30/world/estonia-border-russia-tensions/",
-              "source_id": "japantimes.co.jp",
-              "continent": "East Asia",
-              "published_at": null,
-              "scraped_at_utc": "2026-11-30T19:51:46.336313+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.8910606503486633,
-            "article": {
-              "title": "Estonia closes almost the entirety of its border with Russia",
-              "url": "https://www.theglobeandmail.com/world/article-estonia-closes-almost-the-entirety-of-its-border-with-russia/",
-              "source_id": "theglobeandmail.com",
-              "continent": "North America",
-              "published_at": null,
-              "scraped_at_utc": "2026-11-30T19:47:44.195771+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.8821709156036377,
-            "article": {
-              "title": "Estonija zaprla mejo, Moskva svari pred preganjanjem Rusov",
-              "url": "https://www.delo.si/novice/svet/estonija-zaprla-mejo-moskva-svari-pred-preganjanjem-rusov",
-              "source_id": "delo.si",
-              "continent": "Europe East",
-              "published_at": null,
-              "scraped_at_utc": "2026-11-30T19:48:45.488224+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.8701835870742798,
-            "article": {
-              "title": "Estonia prepares to close Russian border crossings, deepening rift",
-              "url": "https://www.aljazeera.com/news/2026/11/30/estonia-prepares-to-close-russian-border-crossings-deepening-rift",
-              "source_id": "aljazeera.com",
-              "continent": "Middle East",
-              "published_at": null,
-              "scraped_at_utc": "2026-11-30T19:48:01.325634+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.8641735315322876,
-            "article": {
-              "title": "Estonia closes road border crossings with Russia, citing 'growing sabotage campaign'.",
-              "url": "https://kyivindependent.com/estonia-closes-road-border-crossings-with-russia-citing-growing-sabotage-campaign/",
-              "source_id": "kyivindependent.com",
-              "continent": "Europe East",
-              "published_at": null,
-              "scraped_at_utc": "2026-11-30T19:48:48.666764+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.8553035259246826,
-            "article": {
-              "title": "Estonia closes Russia border over Ukraine war, alleged sabotage",
-              "url": "https://www.scmp.com/news/world/russia-central-asia/article/3376346/estonia-prepares-shut-russia-border-amid-ukraine-war-tensions?module=latest&pgtype=homepage",
-              "source_id": "scmp.com",
-              "continent": "China",
-              "published_at": null,
-              "scraped_at_utc": "2026-11-30T19:50:31.658911+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.8537834286689758,
-            "article": {
-              "title": "Estonia to shut border with Russia over alleged sabotage plot",
-              "url": "https://www.france24.com/en/europe/20261130-estonia-border-russia-alleged-sabotage-plot",
-              "source_id": "france24.com",
-              "continent": "Europe South",
-              "published_at": null,
-              "scraped_at_utc": "2026-11-30T19:46:34.406469+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.8262263536453247,
-            "article": {
-              "title": "What we know about Estonia’s decision to close border with Russia from December 1",
-              "url": "https://tass.com/world/2227013",
-              "source_id": "tass.com",
-              "continent": "Europe East",
-              "published_at": null,
-              "scraped_at_utc": "2026-11-30T19:49:01.919083+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.8234272003173828,
-            "article": {
-              "title": "Estland macht die Grenze zu Russland dicht: „Hau ab in dein Deutschland“",
-              "url": "https://www.diepresse.com/41506474/estland-macht-die-grenze-zu-russland-dicht-hau-ab-in-dein-deutschland",
-              "source_id": "diepresse.com",
-              "continent": "Europe North",
-              "published_at": null,
-              "scraped_at_utc": "2026-11-30T19:46:02.024259+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.8065261840820312,
-            "article": {
-              "title": "Updated LIVE Photos: Few travelers as Estonia closes land border with Russia Updated",
-              "url": "https://news.err.ee/1610210860/photos-few-travelers-as-estonia-closes-land-border-with-russia",
-              "source_id": "news.err.ee",
-              "continent": "Europe East",
-              "published_at": null,
-              "scraped_at_utc": "2026-11-30T19:49:05.353921+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.800782322883606,
-            "article": {
-              "title": "Что известно о закрытии Эстонией сухопутной границы с Россией",
-              "url": "https://www.kommersant.ru/doc/9146081",
-              "source_id": "kommersant.ru",
-              "continent": "Europe East",
-              "published_at": null,
-              "scraped_at_utc": "2026-11-30T19:48:59.978067+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.7896322011947632,
-            "article": {
-              "title": "Estonia's border closure, Spanish election results: Kremlin briefing",
-              "url": "https://tass.com/politics/2226963",
-              "source_id": "tass.com",
-              "continent": "Europe East",
-              "published_at": null,
-              "scraped_at_utc": "2026-11-30T19:49:01.919083+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.7896027565002441,
-            "article": {
-              "title": "Граница Эстонии с Россией официально закрылась. Это основной наземный маршрут, связывающий Москву с Европой",
-              "url": "https://meduza.io/news/2026/11/30/granitsa-estonii-s-rossiey-ofitsialno-zakrylas-eto-osnovnoy-nazemnyy-marshrut-svyazyvayuschiy-moskvu-s-evropoy",
-              "source_id": "meduza.io",
-              "continent": "Europe East",
-              "published_at": null,
-              "scraped_at_utc": "2026-11-30T19:48:49.823082+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.772993803024292,
-            "article": {
-              "title": "Η Ρωσία προσκαλεί τους Ευρωπαίους στη Μόσχα και απειλεί με «σύντομο» πόλεμο - Η Εσθονία κλείνει τα σύνορα",
-              "url": "https://www.tovima.gr/2026/11/30/world/rosia-proskalei-tous-eyropaious-sti-mosxa-kai-tous-apeilei-me-syntomo-polemo/",
-              "source_id": "tovima.gr",
-              "continent": "Europe South",
-              "published_at": null,
-              "scraped_at_utc": "2026-11-30T19:46:49.797809+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.7719413042068481,
-            "article": {
-              "title": "Kremlin Warns of ‘Suffering’ Ahead of Estonian Border Closure",
-              "url": "https://www.themoscowtimes.com/2026/11/30/kremlin-warns-of-suffering-ahead-of-estonian-border-closure-a812407",
-              "source_id": "themoscowtimes.com",
-              "continent": "Europe East",
-              "published_at": null,
-              "scraped_at_utc": "2026-11-30T19:48:52.499898+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.7606778740882874,
-            "article": {
-              "title": "Europa planeja guerra em até 5 anos com Rússia, e conflito será curto, diz chanceler de Moscou Tensão entre Moscou e membros europeus da Otan sobe; Estônia fecha fronteira nesta terça",
-              "url": "https://www1.folha.uol.com.br/mundo/2026/11/europa-planeja-guerra-contra-russia-em-ate-5-anos-diz-chanceler.shtml",
-              "source_id": "folha.uol.com.br",
-              "continent": "South America",
-              "published_at": null,
-              "scraped_at_utc": "2026-11-30T19:47:13.036772+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.743770956993103,
-            "article": {
-              "title": "Эстония закрыла границу с Россией — минимум на полгода. Вот что происходило на пограничных переходах перед закрытием Фотографии",
-              "url": "https://meduza.io/feature/2026/11/30/estoniya-zakryla-granitsu-s-rossiey-minimum-na-polgoda-vot-chto-proishodilo-na-pogranichnyh-perehodah-pered-zakrytiem",
-              "source_id": "meduza.io",
-              "continent": "Europe East",
-              "published_at": null,
-              "scraped_at_utc": "2026-11-30T19:48:49.823082+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.7287247180938721,
-            "article": {
-              "title": "Efter misstänkta attacker – nu stänger Estland ryska gränsen Spänd stämning mellan länderna – anklagas för en ny järnridå",
-              "url": "https://www.svt.se/nyheter/utrikes/efter-attacker-nu-stangs-estniska-gransen-mot-ryssland",
-              "source_id": "svt.se",
-              "continent": "Europe North",
-              "published_at": null,
-              "scraped_at_utc": "2026-11-30T19:46:16.751032+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.7284677028656006,
-            "article": {
-              "title": "russia's war in ukraine: latest from estonia",
-              "url": "https://news.err.ee/k/ukraine-latest",
-              "source_id": "news.err.ee",
-              "continent": "Europe East",
-              "published_at": null,
-              "scraped_at_utc": "2026-11-30T19:49:05.353921+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.7178961038589478,
-            "article": {
-              "title": "3 t Verden Estland stenger grensen, Storskog står åpen",
-              "url": "https://www.aftenposten.no/verden/i/r8gl3K/estland-stenger-grensen-storskog-staar-aapen",
-              "source_id": "aftenposten.no",
-              "continent": "Europe North",
-              "published_at": null,
-              "scraped_at_utc": "2026-11-30T19:46:13.604500+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.6927517652511597,
-            "article": {
-              "title": "俄称爱沙尼亚关闭口岸是“不友好政策的延续”",
-              "url": "https://www.xinhuanet.com/20261130/91b4028c1a7c4c89bbb9fefe1816d0a8/c.html",
-              "source_id": "xinhuanet.com",
-              "continent": "China",
-              "published_at": null,
-              "scraped_at_utc": "2026-11-30T19:50:37.850614+00:00"
-            }
-          }
-        ]
-      },
-      {
-        "score": 92.85127802183781,
-        "size": 27,
-        "n_sources": 22,
-        "n_continents": 7,
-        "continents": [
-          "China",
-          "East Asia",
-          "Europe East",
-          "Europe North",
-          "Europe South",
-          "North America",
-          "South America"
-        ],
-        "coherence": 0.798809289932251,
-        "title": "Spain's Pedro Sánchez quits as Socialist leader after election loss",
-        "central_article": {
-          "title": "Spain's Pedro Sánchez quits as Socialist leader after election loss",
-          "url": "https://www.euronews.com/2026/11/30/spains-pedro-sanchez-quits-as-socialist-leader-after-brusing-election-loss-party-says",
-          "source_id": "euronews.com",
-          "continent": "Europe North",
-          "published_at": null,
-          "scraped_at_utc": "2026-11-30T19:45:43.282371+00:00"
-        },
-        "members": [
-          {
-            "sim_to_centroid": 0.9254047870635986,
-            "article": {
-              "title": "Spain's Pedro Sánchez quits as Socialist leader after election loss",
-              "url": "https://www.euronews.com/2026/11/30/spains-pedro-sanchez-quits-as-socialist-leader-after-brusing-election-loss-party-says",
-              "source_id": "euronews.com",
-              "continent": "Europe North",
-              "published_at": null,
-              "scraped_at_utc": "2026-11-30T19:45:43.282371+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.9123559594154358,
-            "article": {
-              "title": "Spain’s Sánchez quits as Socialist leader after election defeat",
-              "url": "https://www.politico.eu/article/spain-sanchez-resigns-socialist-leader-after-election-defeat/",
-              "source_id": "politico.eu",
-              "continent": "Europe North",
-              "published_at": null,
-              "scraped_at_utc": "2026-11-30T19:45:44.611122+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.9111723303794861,
-            "article": {
-              "title": "Spanish Prime Minister Sánchez Resigns as Socialist Party Leader After Election Defeat",
-              "url": "https://time.com/article/2026/11/30/spain-election-results-conservatives-pp-far-right-vox-sanchez-feijoo-abascal-explainer/",
-              "source_id": "time.com",
-              "continent": "North America",
-              "published_at": null,
-              "scraped_at_utc": "2026-11-30T19:50:29.060149+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.9039514064788818,
-            "article": {
-              "title": "Spanish PM Sanchez steps down as PSOE leader after election defeat",
-              "url": "https://english.news.cn/20261130/cb68e74e7fdf4181974dd7cca982f515/c.html",
-              "source_id": "english.news.cn",
-              "continent": "China",
-              "published_at": null,
-              "scraped_at_utc": "2026-11-30T19:50:36.483927+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.8961313962936401,
-            "article": {
-              "title": "Pedro Sánchez deixa o comando de seu partido após derrota para direita em eleição na Espanha",
-              "url": "https://www1.folha.uol.com.br/mundo/2026/11/pedro-sanchez-deixa-comando-do-psoe-apos-derrota-eleitoral-na-espanha.shtml",
-              "source_id": "folha.uol.com.br",
-              "continent": "South America",
-              "published_at": null,
-              "scraped_at_utc": "2026-11-30T19:47:13.036772+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.850989580154419,
-            "article": {
-              "title": "Sánchez dimite como secretario general del PSOE tras la derrota electoral",
-              "url": "https://www.lavanguardia.com/politica/20261130/11696893/sanchez-dimite-deja-psoe-manos-gestora-convocara-congreso-mayo.html",
-              "source_id": "lavanguardia.com",
-              "continent": "Europe South",
-              "published_at": null,
-              "scraped_at_utc": "2026-11-30T19:46:42.501953+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.8401889204978943,
-            "article": {
-              "title": "Pedro Sánchez renuncia al liderazgo del PSOE y a su acta de diputado tras perder las elecciones generales en España",
-              "url": "https://www.bbc.com/mundo/articles/c9143p78m07yo",
-              "source_id": "bbc.com",
-              "continent": "Europe North",
-              "published_at": null,
-              "scraped_at_utc": "2026-11-30T19:46:50.948507+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.8387972712516785,
-            "article": {
-              "title": "Abspielen Nach Wahlniederlage in Spanien: Sánchez tritt als Parteichef zurück",
-              "url": "https://www.tagesschau.de/ausland/europa/spanien-sanchez-ruecktritt-100.html",
-              "source_id": "tagesschau.de",
-              "continent": "Europe North",
-              "published_at": null,
-              "scraped_at_utc": "2026-11-30T19:45:53.101116+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.8283141851425171,
-            "article": {
-              "title": "Sonné par la victoire de la droite et de Vox, Pedro Sánchez se retire",
-              "url": "https://www.lesoir.be/785818/article/2026-11-30/sonne-par-la-victoire-de-la-droite-et-de-vox-pedro-sanchez-se-retire",
-              "source_id": "lesoir.be",
-              "continent": "Europe South",
-              "published_at": null,
-              "scraped_at_utc": "2026-11-30T19:46:40.780582+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.8105558753013611,
-            "article": {
-              "title": "Derrotado en las elecciones, Pedro Sánchez renuncia a su cargo en el Psoe",
-              "url": "https://www.14ymedio.com/internacional/derrotado-elecciones-pedro-sanchez-renuncia_1_1133880.html",
-              "source_id": "14ymedio.com",
-              "continent": "North America",
-              "published_at": null,
-              "scraped_at_utc": "2026-11-30T19:46:54.463487+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.8044775724411011,
-            "article": {
-              "title": "Spain's right wing seeks coalition as PM resigns as party leader over election loss",
-              "url": "https://www.bbc.com/news/articles/cmly52nyq0ldo",
-              "source_id": "bbc.com",
-              "continent": "Europe North",
-              "published_at": null,
-              "scraped_at_utc": "2026-11-30T19:45:37.798393+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.8039453625679016,
-            "article": {
-              "title": "Sánchez dimite como secretario general del PSOE tras su derrota electoral del 29N: \"España sabrá encontrar el camino del progreso\"",
-              "url": "https://www.rtve.es/noticias/20261130/sanchez-dimite-tras-su-derrota-psoe-estara-dirigido-por-gestora-hasta-elecciones-autonomicas-municipales-mayo/17337035.shtml",
-              "source_id": "rtve.es",
-              "continent": "Europe South",
-              "published_at": null,
-              "scraped_at_utc": "2026-11-30T19:46:44.958762+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.7813892364501953,
-            "article": {
-              "title": "Pedro Sánchez’s luck finally runs out",
-              "url": "https://www.politico.eu/article/spain-election-pedro-sanchez-luck-finally-runs-out/",
-              "source_id": "politico.eu",
-              "continent": "Europe North",
-              "published_at": null,
-              "scraped_at_utc": "2026-11-30T19:45:44.611122+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.7796940803527832,
-            "article": {
-              "title": "Transición en España. Sánchez renunció como líder del PSOE y Vox empieza a mostrar sus cartas para negociar con el PP",
-              "url": "https://www.lanacion.com.ar/el-mundo/pedro-sanchez-renuncio-a-la-secretaria-general-del-psoe-tras-la-derrota-electoral-en-espana-nid30112026/",
-              "source_id": "lanacion.com.ar",
-              "continent": "South America",
-              "published_at": null,
-              "scraped_at_utc": "2026-11-30T19:47:06.451110+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.7749264240264893,
-            "article": {
-              "title": "Pedro Sánchez odhaja, skrajna desnica postavlja pogoje",
-              "url": "https://www.delo.si/novice/svet/pedro-sanchez-odhaja-skrajna-desnica-postavlja-pogoje",
-              "source_id": "delo.si",
-              "continent": "Europe East",
-              "published_at": null,
-              "scraped_at_utc": "2026-11-30T19:48:45.488224+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.773094654083252,
-            "article": {
-              "title": "'A bad day, a big loss': Europe's socialists mourn Sánchez's fall",
-              "url": "https://www.euronews.com/2026/11/30/a-bad-day-a-big-loss-europes-socialists-in-mourning-over-sanchezs-defeat",
-              "source_id": "euronews.com",
-              "continent": "Europe North",
-              "published_at": null,
-              "scraped_at_utc": "2026-11-30T19:45:43.282371+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.7625327706336975,
-            "article": {
-              "title": "La Spagna vira a destra: Sánchez si dimette da segretario del Psoe. Feijóo: «Abbattuto il muro». E Abascal: «Metteremo ordine nel Paese» |",
-              "url": "https://www.corriere.it/esteri/diretta-live/26_novembre_30/spagna-elezioni-2026-risultati-vinto.shtml",
-              "source_id": "corriere.it",
-              "continent": "Europe South",
-              "published_at": null,
-              "scraped_at_utc": "2026-11-30T19:46:48.149569+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.7587900757789612,
-            "article": {
-              "title": "Por qué a Pedro Sánchez no le bastó con su capacidad de resistencia y qué llevó a su derrota tras 8 años de gobierno socialista en España",
-              "url": "https://www.bbc.com/mundo/articles/cqy7rekekpr2o",
-              "source_id": "bbc.com",
-              "continent": "Europe North",
-              "published_at": null,
-              "scraped_at_utc": "2026-11-30T19:46:50.948507+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.7495380640029907,
-            "article": {
-              "title": "Spain heads to the polls as Sanchez faces fight to stay in power",
-              "url": "https://www.channel4.com/news/spain-heads-to-the-polls-as-sanchez-faces-fight-to-stay-in-power",
-              "source_id": "channel4.com",
-              "continent": "Europe North",
-              "published_at": null,
-              "scraped_at_utc": "2026-11-30T19:45:41.951144+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.7482207417488098,
-            "article": {
-              "title": "En Espagne, Pedro Sanchez, l’éternel combattant, se retire de la vie politique",
-              "url": "https://www.lemonde.fr/international/article/2026/11/30/en-espagne-pedro-sanchez-l-eternel-combattant-se-retire-de-la-vie-politique_6816670_3210.html",
-              "source_id": "lemonde.fr",
-              "continent": "Europe South",
-              "published_at": null,
-              "scraped_at_utc": "2026-11-30T19:46:29.450087+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.7457811832427979,
-            "article": {
-              "title": "Así queda el mapa. La derrota de Pedro Sánchez profundiza el giro a la derecha en Europa y deja a una izquierda más debilitada",
-              "url": "https://www.lanacion.com.ar/el-mundo/la-derrota-de-pedro-sanchez-profundiza-el-giro-a-la-derecha-en-europa-y-deja-a-una-izquierda-mas-nid30112026/",
-              "source_id": "lanacion.com.ar",
-              "continent": "South America",
-              "published_at": null,
-              "scraped_at_utc": "2026-11-30T19:47:06.451110+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.7414055466651917,
-            "article": {
-              "title": "Dimite Pedro S�nchez como l�der del Partido Socialista",
-              "url": "https://www.reforma.com/dimite-pedro-sanchez-como-lider-del-partido-socialista/ar3324176",
-              "source_id": "reforma.com",
-              "continent": "North America",
-              "published_at": null,
-              "scraped_at_utc": "2026-11-30T19:46:53.246483+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.7327243089675903,
-            "article": {
-              "title": "Verkiezingen Spanje Analyse Na acht jaar valt het doek voor Sánchez, de conservatieve PP wordt de grootste en kan regeren met radicaal-rechts",
-              "url": "https://www.nrc.nl/nieuws/2026/11/29/na-acht-jaar-valt-het-doek-voor-de-spaanse-premier-sanchez-de-conservatieve-pp-wordt-de-grootste-en-kan-regeren-met-radicaal-rechts-a4942533",
-              "source_id": "nrc.nl",
-              "continent": "Europe North",
-              "published_at": null,
-              "scraped_at_utc": "2026-11-30T19:45:47.272433+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.7326036691665649,
-            "article": {
-              "title": "Câteva lecții mari pentru PSD după ce socialiștii din Spania au pierdut puterea",
-              "url": "https://www.g4media.ro/cateva-lectii-mari-pentru-psd-dupa-ce-socialistii-din-spania-au-pierdut-puterea.html",
-              "source_id": "g4media.ro",
-              "continent": "Europe East",
-              "published_at": null,
-              "scraped_at_utc": "2026-11-30T19:48:38.864101+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.7306310534477234,
-            "article": {
-              "title": "西班牙左翼首相桑切斯八年执政遭终结 投票率暴涨推动右翼上台",
-              "url": "https://international.caixin.com/2026-11-30/102510196.html",
-              "source_id": "caixin.com",
-              "continent": "China",
-              "published_at": null,
-              "scraped_at_utc": "2026-11-30T19:50:41.424640+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.7173687815666199,
-            "article": {
-              "title": "國際 西班牙執政黨大選失利 總理桑傑士辭黨職且不再任議員",
-              "url": "https://www.cna.com.tw/news/aopl/202611300288.aspx",
-              "source_id": "cna.com.tw",
-              "continent": "East Asia",
-              "published_at": null,
-              "scraped_at_utc": "2026-11-30T19:52:13.131425+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.712863028049469,
-            "article": {
-              "title": "Spain After Sánchez: Where the Election Winners Stand on Ukraine",
-              "url": "https://www.kyivpost.com/post/91661",
-              "source_id": "kyivpost.com",
-              "continent": "Europe East",
-              "published_at": null,
-              "scraped_at_utc": "2026-11-30T19:48:47.270760+00:00"
-            }
-          }
-        ]
-      },
-      {
-        "score": 49.578328755994775,
-        "size": 12,
-        "n_sources": 11,
-        "n_continents": 6,
-        "continents": [
-          "East Asia",
-          "Europe North",
-          "Europe South",
-          "North America",
-          "Oceania",
-          "South America"
-        ],
-        "coherence": 0.842779815196991,
-        "title": "Duterte pleads not guilty to alleged crimes against humanity at ICC trial",
-        "central_article": {
-          "title": "Duterte pleads not guilty to alleged crimes against humanity at ICC trial",
-          "url": "https://www.theglobeandmail.com/world/article-duterte-trial-philippines-crimes-against-humanity/",
-          "source_id": "theglobeandmail.com",
-          "continent": "North America",
-          "published_at": null,
-          "scraped_at_utc": "2026-11-30T19:47:44.195771+00:00"
-        },
-        "members": [
-          {
-            "sim_to_centroid": 0.9215317964553833,
-            "article": {
-              "title": "Duterte pleads not guilty to alleged crimes against humanity at ICC trial",
-              "url": "https://www.theglobeandmail.com/world/article-duterte-trial-philippines-crimes-against-humanity/",
-              "source_id": "theglobeandmail.com",
-              "continent": "North America",
-              "published_at": null,
-              "scraped_at_utc": "2026-11-30T19:47:44.195771+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.9213782548904419,
-            "article": {
-              "title": "Ex-Philippines leader Duterte pleads not guilty as landmark ICC trial begins",
-              "url": "https://www.france24.com/en/asia-pacific/20261130-ex-philippines-leader-duterte-faces-blockbuster-icc-trial-for-crimes-against-humanity",
-              "source_id": "france24.com",
-              "continent": "Europe South",
-              "published_at": null,
-              "scraped_at_utc": "2026-11-30T19:46:34.406469+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.9155676364898682,
-            "article": {
-              "title": "Rodrigo Duterte pleads not guilty at ICC as trial begins",
-              "url": "https://asia.nikkei.com/politics/rodrigo-duterte-pleads-not-guilty-at-icc-as-trial-begins",
-              "source_id": "asia.nikkei.com",
-              "continent": "East Asia",
-              "published_at": null,
-              "scraped_at_utc": "2026-11-30T19:51:22.102498+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.9103676676750183,
-            "article": {
-              "title": "Rodrigo Duterte rejects crimes against humanity charges as landmark ICC trial opens",
-              "url": "https://www.sbs.com.au/news/article/rodrigo-duterte-icc-trial/zwl01v0k7",
-              "source_id": "sbs.com.au",
-              "continent": "Oceania",
-              "published_at": null,
-              "scraped_at_utc": "2026-11-30T19:47:46.718267+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.8969274163246155,
-            "article": {
-              "title": "Duterte rejects crimes against humanity charges at landmark ICC trial",
-              "url": "https://www.channelnewsasia.com/shorts/duterte-rejects-crimes-against-humanity-charges-landmark-icc-trial-6592766",
-              "source_id": "channelnewsasia.com",
-              "continent": "East Asia",
-              "published_at": null,
-              "scraped_at_utc": "2026-11-30T19:51:44.866228+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.8969274163246155,
-            "article": {
-              "title": "Duterte rejects crimes against humanity charges at landmark ICC trial",
-              "url": "https://www.bangkokpost.com/world/3363760/duterte-rejects-crimes-against-humanity-charges-at-landmark-icc-trial",
-              "source_id": "bangkokpost.com",
-              "continent": "East Asia",
-              "published_at": null,
-              "scraped_at_utc": "2026-11-30T19:52:04.171350+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.8154301047325134,
-            "article": {
-              "title": "‘He’s a liar!’: Grief turns to fury as Rodrigo Duterte pleads not guilty in landmark trial",
-              "url": "https://www.straitstimes.com/asia/se-asia/hes-a-liar-grief-turns-to-fury-as-duterte-pleads-not-guilty-in-landmark-trial?ref=top-stories",
-              "source_id": "straitstimes.com",
-              "continent": "East Asia",
-              "published_at": null,
-              "scraped_at_utc": "2026-11-30T19:52:08.216544+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.8048847317695618,
-            "article": {
-              "title": "'Liar': Victims' families watch as Duterte enters ICC plea",
-              "url": "https://www.bangkokpost.com/world/3363781/liar-victims-families-watch-as-duterte-enters-icc-plea",
-              "source_id": "bangkokpost.com",
-              "continent": "East Asia",
-              "published_at": null,
-              "scraped_at_utc": "2026-11-30T19:52:04.171350+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.802618682384491,
-            "article": {
-              "title": "Internationaal Strafhof Reportage Van achter glas kijken nabestaanden toe op eerste dag van proces tegen Duterte bij ICC: ‘Hij vertoonde geen enkele emotie’ Op de eerste dag van zijn proces bij het Internationaal Strafhof in Den Haag verklaarde de Filippijnse oud-president onschuldig te zijn aan de aanklachten tegen hem. Nabestaanden vinden het een voorrecht om hem voor de rechter te zien, aanhangers zijn kritisch. „Als hij wordt berecht, dan hoort dat in de Filippijnen te gebeuren.”",
-              "url": "https://www.nrc.nl/nieuws/2026/11/30/van-achter-glas-kijken-nabestaanden-toe-op-eerste-dag-van-proces-tegen-duterte-bij-icc-hij-vertoonde-geen-enkele-emotie-a4942253",
-              "source_id": "nrc.nl",
-              "continent": "Europe North",
-              "published_at": null,
-              "scraped_at_utc": "2026-11-30T19:45:47.272433+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.759697437286377,
-            "article": {
-              "title": "Ex-Präsident der Philippinen plädiert auf nicht schuldig",
-              "url": "https://www.zdfheute.de/politik/ausland/philippinen-duterte-strafgerichtshof-100.html",
-              "source_id": "zdfheute.de",
-              "continent": "Europe North",
-              "published_at": null,
-              "scraped_at_utc": "2026-11-30T19:46:03.970406+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.7353144884109497,
-            "article": {
-              "title": "國際 菲律賓前總統杜特蒂國際刑事法院受審 對掃毒戰違反人道罪指控不認罪",
-              "url": "https://www.cna.com.tw/news/aopl/202611300281.aspx",
-              "source_id": "cna.com.tw",
-              "continent": "East Asia",
-              "published_at": null,
-              "scraped_at_utc": "2026-11-30T19:52:13.131425+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.7327122092247009,
-            "article": {
-              "title": "TPI julga Duterte por crimes nas Filipinas; ex-líder é acusado de comandar esquadrão da morte",
-              "url": "https://www1.folha.uol.com.br/mundo/2026/11/tpi-julga-duterte-por-crimes-nas-filipinas-ex-presidente-e-acusado-de-chefiar-esquadrao-da-morte.shtml",
-              "source_id": "folha.uol.com.br",
-              "continent": "South America",
-              "published_at": null,
-              "scraped_at_utc": "2026-11-30T19:47:13.036772+00:00"
-            }
-          }
-        ]
-      },
-      {
-        "score": 46.42558512398768,
-        "size": 10,
-        "n_sources": 10,
-        "n_continents": 7,
-        "continents": [
-          "China",
-          "East Asia",
-          "Europe East",
-          "Europe North",
-          "Europe South",
-          "North America",
-          "South America"
-        ],
-        "coherence": 0.81787109375,
-        "title": "Kim Jong-un to pay first state visit ever to China",
-        "central_article": {
-          "title": "Kim Jong-un to pay first state visit ever to China",
-          "url": "https://www.rt.com/news/649510-north-korea-kim-china/",
-          "source_id": "rt.com",
-          "continent": "Europe East",
-          "published_at": null,
-          "scraped_at_utc": "2026-11-30T19:48:57.988191+00:00"
-        },
-        "members": [
-          {
-            "sim_to_centroid": 0.8923160433769226,
-            "article": {
-              "title": "Kim Jong-un to pay first state visit ever to China",
-              "url": "https://www.rt.com/news/649510-north-korea-kim-china/",
-              "source_id": "rt.com",
-              "continent": "Europe East",
-              "published_at": null,
-              "scraped_at_utc": "2026-11-30T19:48:57.988191+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.8870292901992798,
-            "article": {
-              "title": "North Korea’s Kim to meet with Xi on first official state visit to China",
-              "url": "https://www.france24.com/en/asia-pacific/20261130-north-korea-leader-kim-jong-un-china",
-              "source_id": "france24.com",
-              "continent": "Europe South",
-              "published_at": null,
-              "scraped_at_utc": "2026-11-30T19:46:34.406469+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.8468132019042969,
-            "article": {
-              "title": "After shunning Trump, North Korea’s Kim heads to China for Xi meeting",
-              "url": "https://www.japantimes.co.jp/news/2026/11/30/asia-pacific/politics/kim-china-trip-xi-meeting/",
-              "source_id": "japantimes.co.jp",
-              "continent": "East Asia",
-              "published_at": null,
-              "scraped_at_utc": "2026-11-30T19:51:46.336313+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.8336510062217712,
-            "article": {
-              "title": "Is North Korean leader Kim Jong-un’s China trip linked to the Xi-Trump summit?",
-              "url": "https://www.scmp.com/news/china/diplomacy/article/3376313/north-korean-leader-kim-jong-uns-china-trip-linked-xi-trump-summit?module=top_story&pgtype=homepage",
-              "source_id": "scmp.com",
-              "continent": "China",
-              "published_at": null,
-              "scraped_at_utc": "2026-11-30T19:50:31.658911+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.800475001335144,
-            "article": {
-              "title": "Xi invites North Korea's Kim to China for state visit By Hyung-Jin Kim, Seung Min Kim, Associated Press",
-              "url": "https://www.pbs.org/newshour/world/xi-invites-north-koreas-kim-to-china-for-state-visit",
-              "source_id": "pbs.org",
-              "continent": "North America",
-              "published_at": null,
-              "scraped_at_utc": "2026-11-30T19:50:30.480110+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.7947417497634888,
-            "article": {
-              "title": "China maakt zich op voor zeldzaam staatsbezoek Kim Jong-un",
-              "url": "https://nos.nl/artikel/2641628-china-maakt-zich-op-voor-zeldzaam-staatsbezoek-kim-jong-un",
-              "source_id": "nos.nl",
-              "continent": "Europe North",
-              "published_at": null,
-              "scraped_at_utc": "2026-11-30T19:45:45.691123+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.7904033064842224,
-            "article": {
-              "title": "Kim Jong-un realizará visita de Estado à China antes de possível reinício de diálogo com Trump Analistas veem viagem do ditador da Coreia do Norte como preparação para novo contato",
-              "url": "https://www1.folha.uol.com.br/mundo/2026/11/kim-jong-un-fara-visita-de-estado-a-china-antes-de-possivel-retomada-de-dialogo-com-trump.shtml",
-              "source_id": "folha.uol.com.br",
-              "continent": "South America",
-              "published_at": null,
-              "scraped_at_utc": "2026-11-30T19:47:13.036772+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.7851787805557251,
-            "article": {
-              "title": "DPRK top leader to pay state visit to China",
-              "url": "https://en.people.cn/n3/2026/1130/c90000-20524335.html",
-              "source_id": "en.people.cn",
-              "continent": "China",
-              "published_at": null,
-              "scraped_at_utc": "2026-11-30T19:50:33.282253+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.7846436500549316,
-            "article": {
-              "title": "Nordkoreas Diktator fährt erstmals im Panzerzug nach Peking: Doch „Kim misstraut China zutiefst“",
-              "url": "https://www.diepresse.com/41507341/nordkoreas-diktator-faehrt-erstmals-im-panzerzug-nach-peking-doch-kim",
-              "source_id": "diepresse.com",
-              "continent": "Europe North",
-              "published_at": null,
-              "scraped_at_utc": "2026-11-30T19:46:02.024259+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.7634595632553101,
-            "article": {
-              "title": "金正恩氏が中国へ初の国賓訪問、なぜ今？ 米国めぐる中朝の思惑とは",
-              "url": "https://www.asahi.com/articles/ASVCZ42KWVCZUHBI01CM.html?iref=comtop_Topnews2_02",
-              "source_id": "asahi.com",
-              "continent": "East Asia",
-              "published_at": null,
-              "scraped_at_utc": "2026-11-30T19:51:48.409236+00:00"
-            }
-          }
-        ]
-      },
-      {
-        "score": 35.48559088047372,
-        "size": 11,
-        "n_sources": 9,
-        "n_continents": 6,
-        "continents": [
-          "China",
-          "Europe North",
-          "Europe South",
-          "Middle East",
-          "South America",
-          "South Asia"
-        ],
-        "coherence": 0.8160285353660583,
-        "title": "Colapsan las negociaciones entre Eisenkot y Netanyahu para formar un gobierno de unidad en Israel",
-        "central_article": {
-          "title": "Colapsan las negociaciones entre Eisenkot y Netanyahu para formar un gobierno de unidad en Israel",
-          "url": "https://elcomercio.pe/mundo/oriente-medio/colapsan-las-negociaciones-entre-benjamin-netanyahu-y-gadi-eisenkot-para-formar-un-gobierno-de-unidad-en-israel-noticia/",
-          "source_id": "elcomercio.pe",
-          "continent": "South America",
-          "published_at": null,
-          "scraped_at_utc": "2026-11-30T19:47:19.218835+00:00"
-        },
-        "members": [
-          {
-            "sim_to_centroid": 0.897510290145874,
-            "article": {
-              "title": "Colapsan las negociaciones entre Eisenkot y Netanyahu para formar un gobierno de unidad en Israel",
-              "url": "https://elcomercio.pe/mundo/oriente-medio/colapsan-las-negociaciones-entre-benjamin-netanyahu-y-gadi-eisenkot-para-formar-un-gobierno-de-unidad-en-israel-noticia/",
-              "source_id": "elcomercio.pe",
-              "continent": "South America",
-              "published_at": null,
-              "scraped_at_utc": "2026-11-30T19:47:19.218835+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.8937976360321045,
-            "article": {
-              "title": "Eisenkot plays down prospects of Israel unity government with Netanyahu",
-              "url": "https://www.channel4.com/news/eisenkot-plays-down-prospects-of-israel-unity-government-with-netanyahu",
-              "source_id": "channel4.com",
-              "continent": "Europe North",
-              "published_at": null,
-              "scraped_at_utc": "2026-11-30T19:45:41.951144+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.8822120428085327,
-            "article": {
-              "title": "Eisenkot says Israel unity talks with Netanyahu break down",
-              "url": "https://www.newarab.com/news/eisenkot-says-israel-unity-talks-netanyahu-break-down",
-              "source_id": "newarab.com",
-              "continent": "Middle East",
-              "published_at": null,
-              "scraped_at_utc": "2026-11-30T19:48:16.674194+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.8446013927459717,
-            "article": {
-              "title": "Middle East live: Negotiations with PM Netanyahu are at an 'impasse', says Eisenkot",
-              "url": "https://www.france24.com/en/middle-east/20261130-live-israel-gaza-access-international-stabilisation-force",
-              "source_id": "france24.com",
-              "continent": "Europe South",
-              "published_at": null,
-              "scraped_at_utc": "2026-11-30T19:46:34.406469+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.8419928550720215,
-            "article": {
-              "title": "'This isn't unity': Eisenkot rejects Netanyahu's offer, calls on Bennett to 'rise to the occasion'",
-              "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-916614",
-              "source_id": "jpost.com",
-              "continent": "Middle East",
-              "published_at": null,
-              "scraped_at_utc": "2026-11-30T19:48:04.156741+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.8190603256225586,
-            "article": {
-              "title": "Netanyahu sought support for Iran attack this week, Eisenkot pushed back: Report",
-              "url": "https://www.hindustantimes.com/world-news/netanyahu-sought-support-for-iran-attack-this-week-eisenkot-pushed-back-report-101796048335898.html",
-              "source_id": "hindustantimes.com",
-              "continent": "South Asia",
-              "published_at": null,
-              "scraped_at_utc": "2026-11-30T19:50:58.736704+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.7795560956001282,
-            "article": {
-              "title": "Eisenkot nearing government ‘Israel has never before seen’, says political commentator",
-              "url": "https://www.channel4.com/news/eisenkot-nearing-government-israel-has-never-before-seen-says-political-commentator",
-              "source_id": "channel4.com",
-              "continent": "Europe North",
-              "published_at": null,
-              "scraped_at_utc": "2026-11-30T19:45:41.951144+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.7775852680206299,
-            "article": {
-              "title": "内塔尼亚胡与艾森科特立场分歧显著 以色列“轮流执政”提议再度搁浅",
-              "url": "https://international.caixin.com/2026-11-30/102510223.html",
-              "source_id": "caixin.com",
-              "continent": "China",
-              "published_at": null,
-              "scraped_at_utc": "2026-11-30T19:50:41.424640+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.7652732133865356,
-            "article": {
-              "title": "How Eisenkot's potential rise to power could reshape Israel's approach to striking Iran",
-              "url": "https://www.jpost.com/israel-news/defense-news/article-916514",
-              "source_id": "jpost.com",
-              "continent": "Middle East",
-              "published_at": null,
-              "scraped_at_utc": "2026-11-30T19:48:04.156741+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.7528963088989258,
-            "article": {
-              "title": "艾森科特称与利库德集团组阁谈判“陷入僵局”",
-              "url": "https://www.xinhuanet.com/20261201/b42716b49e21409ba465ca8c71725582/c.html",
-              "source_id": "xinhuanet.com",
-              "continent": "China",
-              "published_at": null,
-              "scraped_at_utc": "2026-11-30T19:50:37.850614+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.7218285799026489,
-            "article": {
-              "title": "Israël Les négociations pour un gouvernement d'union avec le parti de Netanyahu dans une « impasse »,...",
-              "url": "https://www.lorientlejour.com/article/1556104/les-negociations-pour-un-gouvernement-dunion-avec-le-parti-de-netanyahu-dans-une-impasse-selon-eisenkot.html",
-              "source_id": "lorientlejour.com",
-              "continent": "Middle East",
-              "published_at": null,
-              "scraped_at_utc": "2026-11-30T19:48:10.425639+00:00"
-            }
-          }
-        ]
-      },
-      {
-        "score": 28.17318327261857,
-        "size": 9,
-        "n_sources": 9,
+        "score": 20.0,
+        "size": 5,
+        "n_sources": 5,
         "n_continents": 4,
         "continents": [
-          "China",
-          "East Asia",
-          "Europe North",
-          "South America"
-        ],
-        "coherence": 0.8509703278541565,
-        "title": "Schweden: Konservativer Kristersson wieder Regierungschef",
-        "central_article": {
-          "title": "Schweden: Konservativer Kristersson wieder Regierungschef",
-          "url": "https://www.zdfheute.de/politik/schweden-wahl-ministerpraesident-kristersson-schwedendemokraten-zentrum-100.html",
-          "source_id": "zdfheute.de",
-          "continent": "Europe North",
-          "published_at": null,
-          "scraped_at_utc": "2026-11-30T19:46:03.970406+00:00"
-        },
-        "members": [
-          {
-            "sim_to_centroid": 0.909399151802063,
-            "article": {
-              "title": "Schweden: Konservativer Kristersson wieder Regierungschef",
-              "url": "https://www.zdfheute.de/politik/schweden-wahl-ministerpraesident-kristersson-schwedendemokraten-zentrum-100.html",
-              "source_id": "zdfheute.de",
-              "continent": "Europe North",
-              "published_at": null,
-              "scraped_at_utc": "2026-11-30T19:46:03.970406+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.8886650800704956,
-            "article": {
-              "title": "Ulf Kristersson er blevet genvalgt som Sveriges statsminister",
-              "url": "https://sermitsiaq.ag/samfund/ulf-kristersson-er-blevet-genvalgt-som-sveriges-statsminister/2453714",
-              "source_id": "sermitsiaq.ag",
-              "continent": "Europe North",
-              "published_at": null,
-              "scraped_at_utc": "2026-11-30T19:46:25.168745+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.8870495557785034,
-            "article": {
-              "title": "Abstimmung in Stockholm Kristersson erneut zum Regierungschef in Schweden gewählt",
-              "url": "https://www.spiegel.de/ausland/schweden-ulf-kristersson-erneut-zum-regierungschef-in-schweden-gewaehlt-a-55261bb9-6648-4534-a9ff-3d51a4c499e3",
-              "source_id": "spiegel.de",
-              "continent": "Europe North",
-              "published_at": null,
-              "scraped_at_utc": "2026-11-30T19:45:55.157744+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.8788023591041565,
-            "article": {
-              "title": "Audio Schweden: Kristersson wird wieder Ministerpräsident",
-              "url": "https://www.tagesschau.de/ausland/europa/schweden-ministerpraesident-kristersson-102.html",
-              "source_id": "tagesschau.de",
-              "continent": "Europe North",
-              "published_at": null,
-              "scraped_at_utc": "2026-11-30T19:45:53.101116+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.8734148144721985,
-            "article": {
-              "title": "Reuters Kristersson valgt som statsminister igjen Sverige Følg saken",
-              "url": "https://www.nrk.no/nyheter/sverige-1.14892471",
-              "source_id": "nrk.no",
-              "continent": "Europe North",
-              "published_at": null,
-              "scraped_at_utc": "2026-11-30T19:46:18.090371+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.8450499773025513,
-            "article": {
-              "title": "瑞典议会批准克里斯特松再次出任首相",
-              "url": "https://www.xinhuanet.com/20261201/36fcf4e60ca74dd78ec825f564ca3d89/c.html",
-              "source_id": "xinhuanet.com",
-              "continent": "China",
-              "published_at": null,
-              "scraped_at_utc": "2026-11-30T19:50:37.850614+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.8329704999923706,
-            "article": {
-              "title": "Ulf Kristersson revalida su mandato como primer ministro de Suecia gracias a la abstención de la extrema derecha",
-              "url": "https://www.latercera.com/mundo/noticia/ulf-kristersson-revalida-su-mandato-como-primer-ministro-de-suecia-gracias-a-la-abstencion-de-la-extrema-derecha/",
-              "source_id": "latercera.com",
-              "continent": "South America",
-              "published_at": null,
-              "scraped_at_utc": "2026-11-30T19:47:20.748264+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.7891658544540405,
-            "article": {
-              "title": "• Kristersson vald till statsminister",
-              "url": "https://www.dn.se/sverige/ulf-kristersson-vald-till-statsminister/",
-              "source_id": "dn.se",
-              "continent": "Europe North",
-              "published_at": null,
-              "scraped_at_utc": "2026-11-30T19:46:12.006552+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.7542157173156738,
-            "article": {
-              "title": "國際 瑞典中間黨倒戈組閣僵局78天落幕 克里斯特森續任總理",
-              "url": "https://www.cna.com.tw/news/aopl/202611300312.aspx",
-              "source_id": "cna.com.tw",
-              "continent": "East Asia",
-              "published_at": null,
-              "scraped_at_utc": "2026-11-30T19:52:13.131425+00:00"
-            }
-          }
-        ]
-      },
-      {
-        "score": 22.807208531280978,
-        "size": 10,
-        "n_sources": 8,
-        "n_continents": 5,
-        "continents": [
-          "Africa",
           "Europe East",
           "Europe North",
-          "North America",
-          "Oceania"
+          "Oceania",
+          "South Asia"
         ],
-        "coherence": 0.7876394391059875,
-        "title": "Russia steps up assault on Ukraine’s power grid as winter looms",
+        "coherence": 0.9334012866020203,
+        "title": "'Slopaganda' named Oxford's 2026 word of the year",
         "central_article": {
-          "title": "Russia steps up assault on Ukraine’s power grid as winter looms",
-          "url": "https://www.abc.net.au/news/2026-12-01/russia-energy-strikes-ukraine-winter/107440888",
+          "title": "'Slopaganda' named Oxford's 2026 word of the year",
+          "url": "https://www.abc.net.au/news/2026-12-01/slopaganda-named-oxford-2026-word-of-the-year/107446432",
           "source_id": "abc.net.au",
           "continent": "Oceania",
           "published_at": null,
-          "scraped_at_utc": "2026-11-30T19:47:45.505335+00:00"
+          "scraped_at_utc": "2026-12-01T08:46:45.154937+00:00"
         },
         "members": [
           {
-            "sim_to_centroid": 0.8749992251396179,
+            "sim_to_centroid": 0.9763786196708679,
             "article": {
-              "title": "Russia steps up assault on Ukraine’s power grid as winter looms",
-              "url": "https://www.abc.net.au/news/2026-12-01/russia-energy-strikes-ukraine-winter/107440888",
+              "title": "'Slopaganda' named Oxford's 2026 word of the year",
+              "url": "https://www.abc.net.au/news/2026-12-01/slopaganda-named-oxford-2026-word-of-the-year/107446432",
               "source_id": "abc.net.au",
               "continent": "Oceania",
               "published_at": null,
-              "scraped_at_utc": "2026-11-30T19:47:45.505335+00:00"
+              "scraped_at_utc": "2026-12-01T08:46:45.154937+00:00"
             }
           },
           {
-            "sim_to_centroid": 0.845382809638977,
+            "sim_to_centroid": 0.9731725454330444,
             "article": {
-              "title": "Russia targets Ukraine’s power grid as winter looms, EU and NATO officials meet in Kyiv",
-              "url": "https://www.theglobeandmail.com/world/article-russia-strikes-ukraine-energy-sites/",
-              "source_id": "theglobeandmail.com",
-              "continent": "North America",
-              "published_at": null,
-              "scraped_at_utc": "2026-11-30T19:47:44.195771+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.8042770624160767,
-            "article": {
-              "title": "Ukraine strikes at Russia’s African supply lines",
-              "url": "https://www.theafricareport.com/437247/ukraine-strikes-at-russias-african-supply-lines/",
-              "source_id": "theafricareport.com",
-              "continent": "Africa",
-              "published_at": null,
-              "scraped_at_utc": "2026-11-30T19:49:39.720674+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.8025709390640259,
-            "article": {
-              "title": "Ruslands angreb på Ukraine",
-              "url": "https://politiken.dk/tag/main/Konflikten_om_Ukraine",
-              "source_id": "politiken.dk",
-              "continent": "Europe North",
-              "published_at": null,
-              "scraped_at_utc": "2026-11-30T19:46:10.147761+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.7837826013565063,
-            "article": {
-              "title": "Russian forces strike Ukrainian UAV assembly, launch sites over past day — top brass",
-              "url": "https://tass.com/politics/2226965",
-              "source_id": "tass.com",
-              "continent": "Europe East",
-              "published_at": null,
-              "scraped_at_utc": "2026-11-30T19:49:01.919083+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.7824327945709229,
-            "article": {
-              "title": "Ukraine Has Shaken Russia's Confidence in Its Naval Power Projection",
-              "url": "https://www.themoscowtimes.com/2026/11/26/ukraine-has-shaken-russia-s-confidence-in-its-naval-power-projection-a812382",
-              "source_id": "themoscowtimes.com",
-              "continent": "Europe East",
-              "published_at": null,
-              "scraped_at_utc": "2026-11-30T19:48:52.499898+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.7760735750198364,
-            "article": {
-              "title": "Reporter's notebook: Inside a Ukrainian power plant caught in cycle of Russian destruction",
-              "url": "https://kyivindependent.com/reporters-notebook-inside-a-ukrainian-power-plant-caught-in-cycle-of-russian-destruction-2/",
-              "source_id": "kyivindependent.com",
-              "continent": "Europe East",
-              "published_at": null,
-              "scraped_at_utc": "2026-11-30T19:48:48.666764+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.7489105463027954,
-            "article": {
-              "title": "Bridges become new battlefield between Russia and Ukraine as front line gains freeze",
-              "url": "https://kyivindependent.com/bridges-become-new-battlefield-between-russia-and-ukraine-as-front-line-gains-freeze/",
-              "source_id": "kyivindependent.com",
-              "continent": "Europe East",
-              "published_at": null,
-              "scraped_at_utc": "2026-11-30T19:48:48.666764+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.747247576713562,
-            "article": {
-              "title": "Zelenski avertizează că Rusia intenţionează să lanseze noi atacuri asupra infrastructurii ucrainene",
-              "url": "https://www.g4media.ro/zelenski-avertizeaza-ca-rusia-intentioneaza-sa-lanseze-noi-atacuri-asupra-infrastructurii-ucrainene.html",
-              "source_id": "g4media.ro",
-              "continent": "Europe East",
-              "published_at": null,
-              "scraped_at_utc": "2026-11-30T19:48:38.864101+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.7107175588607788,
-            "article": {
-              "title": "Kyiv hotels become wartime offices as businesses face another winter without power",
-              "url": "https://kyivindependent.com/kyiv-hotels-become-wartime-offices-as-businesses-face-another-winter-without-power/",
-              "source_id": "kyivindependent.com",
-              "continent": "Europe East",
-              "published_at": null,
-              "scraped_at_utc": "2026-11-30T19:48:48.666764+00:00"
-            }
-          }
-        ]
-      },
-      {
-        "score": 20.807509461688518,
-        "size": 7,
-        "n_sources": 7,
-        "n_continents": 4,
-        "continents": [
-          "Europe North",
-          "North America",
-          "South America",
-          "South Asia"
-        ],
-        "coherence": 0.8406218886375427,
-        "title": "Terremoto de magnitude 6,8 atinge sul do México e é sentido na capital; vídeos",
-        "central_article": {
-          "title": "Terremoto de magnitude 6,8 atinge sul do México e é sentido na capital; vídeos",
-          "url": "https://oglobo.globo.com/mundo/noticia/2026/11/30/terremoto-de-magnitude-68-atinge-sul-do-mexico-e-e-sentido-na-capital.ghtml",
-          "source_id": "oglobo.globo.com",
-          "continent": "South America",
-          "published_at": null,
-          "scraped_at_utc": "2026-11-30T19:47:15.064967+00:00"
-        },
-        "members": [
-          {
-            "sim_to_centroid": 0.898665726184845,
-            "article": {
-              "title": "Terremoto de magnitude 6,8 atinge sul do México e é sentido na capital; vídeos",
-              "url": "https://oglobo.globo.com/mundo/noticia/2026/11/30/terremoto-de-magnitude-68-atinge-sul-do-mexico-e-e-sentido-na-capital.ghtml",
-              "source_id": "oglobo.globo.com",
-              "continent": "South America",
-              "published_at": null,
-              "scraped_at_utc": "2026-11-30T19:47:15.064967+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.8978826999664307,
-            "article": {
-              "title": "Un terremoto de magnitud 6,8 sacude el sur de México y se siente en la capital",
-              "url": "https://www.bbc.com/mundo/articles/cqevr1nykxg7o",
+              "title": "'Slopaganda' named Oxford word of the year 2026",
+              "url": "https://www.bbc.com/news/articles/c6rrgeevnw8lo",
               "source_id": "bbc.com",
               "continent": "Europe North",
               "published_at": null,
-              "scraped_at_utc": "2026-11-30T19:46:50.948507+00:00"
+              "scraped_at_utc": "2026-12-01T08:44:23.905239+00:00"
             }
           },
           {
-            "sim_to_centroid": 0.8616403341293335,
+            "sim_to_centroid": 0.9646221995353699,
             "article": {
-              "title": "मैक्सिको के चियापास में 6.8 तीव्रता का तेज भूकंप, राजधानी में बजे इमरजेंसी अलार्म",
-              "url": "https://www.jagran.com/world/other-mexico-earthquake-6-8-magnitude-tremor-hits-chiapas-state-40453585.html",
-              "source_id": "jagran.com",
+              "title": "Oxford names ‘slopaganda’ its Word of the Year 2026",
+              "url": "https://kathmandupost.com/world/2026/12/01/oxford-names-slopaganda-its-word-of-the-year-2026",
+              "source_id": "kathmandupost.com",
               "continent": "South Asia",
               "published_at": null,
-              "scraped_at_utc": "2026-11-30T19:50:56.363513+00:00"
+              "scraped_at_utc": "2026-12-01T08:50:20.360510+00:00"
             }
           },
           {
-            "sim_to_centroid": 0.8491697907447815,
+            "sim_to_centroid": 0.9072242975234985,
             "article": {
-              "title": "Un sismo de magnitud 6,8 sacude Chiapas y dispara la alerta en varias partes de México",
-              "url": "https://elpais.com/mexico/2026-11-30/un-sismo-de-68-sacude-el-sur-de-mexico.html",
-              "source_id": "elpais.com",
-              "continent": "North America",
+              "title": "'Slopaganda' named word of the year by Oxford University Press",
+              "url": "https://www.rnz.co.nz/news/world/2930772/slopaganda-named-word-of-the-year-by-oxford-university-press",
+              "source_id": "rnz.co.nz",
+              "continent": "Oceania",
               "published_at": null,
-              "scraped_at_utc": "2026-11-30T19:46:52.186678+00:00"
+              "scraped_at_utc": "2026-12-01T08:46:52.900043+00:00"
             }
           },
           {
-            "sim_to_centroid": 0.8182440996170044,
+            "sim_to_centroid": 0.8456090092658997,
             "article": {
-              "title": "मेक्सिको में 6.8 तीव्रता का भूकंप: राजधानी में अलर्ट बजा, दक्षिणी इलाके में तेज झटके; नुकसान की खबर नहीं Play video",
-              "url": "https://www.bhaskar.com/international/news/alaska-earthquake-tsunami-warning-usgs-report-live-update-139841040.html",
-              "source_id": "bhaskar.com",
-              "continent": "South Asia",
+              "title": "Оксфордский словарь выбрал слово 2026 года — «слопаганда». Это низкокачественная пропаганда, созданная с применением ИИ",
+              "url": "https://meduza.io/news/2026/12/01/oksfordskiy-slovar-vybral-slovo-2026-goda-slopaganda-eto-nizkokachestvennaya-propaganda-sozdannaya-s-uchastiem-ii",
+              "source_id": "meduza.io",
+              "continent": "Europe East",
               "published_at": null,
-              "scraped_at_utc": "2026-11-30T19:50:55.075241+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.8053725957870483,
-            "article": {
-              "title": "Se percibe sismo en CDMX",
-              "url": "https://www.reforma.com/se-percibe-sismo-en-cdmx/ar3324193?v=8",
-              "source_id": "reforma.com",
-              "continent": "North America",
-              "published_at": null,
-              "scraped_at_utc": "2026-11-30T19:46:53.246483+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.7533777952194214,
-            "article": {
-              "title": "Los impresionantes videos del duro temblor que sacudió a México: “Fue muy fuerte”",
-              "url": "https://www.semana.com/mundo/articulo/los-impresionantes-videos-del-duro-temblor-que-sacudio-a-mexico-fue-muy-fuerte/202611/",
-              "source_id": "semana.com",
-              "continent": "South America",
-              "published_at": null,
-              "scraped_at_utc": "2026-11-30T19:47:09.064478+00:00"
+              "scraped_at_utc": "2026-12-01T08:47:52.802594+00:00"
             }
           }
         ]
       }
     ],
-    "created_at_utc": "2026-11-30T20:27:20Z"
+    "created_at_utc": "2026-12-01T09:08:58Z"
   }
 ]
