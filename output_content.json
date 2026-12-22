@@ -1,13 +1,947 @@
 [
   {
-    "input_path": "https://raw.githubusercontent.com/rubenlier/rubenlier.github.io/master/headlines_latest.jsonl?nocache=1797951612",
-    "n_items": 2428,
-    "n_clusters": 2033,
+    "input_path": "https://raw.githubusercontent.com/rubenlier/rubenlier.github.io/master/headlines_latest.jsonl?nocache=1797983313",
+    "n_items": 2490,
+    "n_clusters": 2062,
     "clusters": [
       {
-        "score": 66.78558165908257,
-        "size": 12,
-        "n_sources": 12,
+        "score": 168.33781165711204,
+        "size": 38,
+        "n_sources": 33,
+        "n_continents": 9,
+        "continents": [
+          "East Asia",
+          "Europe East",
+          "Europe North",
+          "Europe South",
+          "Middle East",
+          "North America",
+          "Oceania",
+          "South America",
+          "South Asia"
+        ],
+        "coherence": 0.7864481210708618,
+        "title": "Israel’s New PM Eisenkot Meets Trump With Iran High on Agenda",
+        "central_article": {
+          "title": "Israel’s New PM Eisenkot Meets Trump With Iran High on Agenda",
+          "url": "https://www.kyivpost.com/post/93702",
+          "source_id": "kyivpost.com",
+          "continent": "Europe East",
+          "published_at": null,
+          "scraped_at_utc": "2026-12-22T23:39:00.533682+00:00"
+        },
+        "members": [
+          {
+            "sim_to_centroid": 0.900772750377655,
+            "article": {
+              "title": "Israel’s New PM Eisenkot Meets Trump With Iran High on Agenda",
+              "url": "https://www.kyivpost.com/post/93702",
+              "source_id": "kyivpost.com",
+              "continent": "Europe East",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-22T23:39:00.533682+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.8989230394363403,
+            "article": {
+              "title": "Israel's new prime minister Gadi Eisenkot arrives in US for talks with Trump",
+              "url": "https://www.sbs.com.au/news/article/israel-new-prime-minister-gadi-eisenkot-in-us-for-talks-with-trump/ws6a3afoz",
+              "source_id": "sbs.com.au",
+              "continent": "Oceania",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-22T23:38:06.709003+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.8928667306900024,
+            "article": {
+              "title": "Israel’s Eisenkot arrives in Florida for first face-to-face meeting with Trump",
+              "url": "https://www.theglobeandmail.com/world/us-politics/article-trump-israel-eisenkot-meeting-discuss-iran-gaza/",
+              "source_id": "theglobeandmail.com",
+              "continent": "North America",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-22T23:38:03.704252+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.8897925615310669,
+            "article": {
+              "title": "Trump riceve il premier israeliano Eisenkot in Florida: «Credo che andremo molto d'accordo»",
+              "url": "https://www.corriere.it/esteri/diretta-live/26_dicembre_22/guerra-iran-usa-e-israele-le-notizie-in-diretta-netanyahu-dodici-giorni-fa-ho-dato-l-ordine-di-attaccare-l-iran-ma-eisenkot-l-ha.shtml",
+              "source_id": "corriere.it",
+              "continent": "Europe South",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-22T23:37:07.895206+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.8896200656890869,
+            "article": {
+              "title": "Besuch in Mar-a-Lago: Israels neuer Premier Eisenkot trifft Trump",
+              "url": "https://www.tagesschau.de/ausland/amerika/eisenkot-antrittsbesuch-bei-trump-100.html",
+              "source_id": "tagesschau.de",
+              "continent": "Europe North",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-22T23:36:11.195438+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.8754967451095581,
+            "article": {
+              "title": "Trump and Israel's Eisenkot test ties in first face-to-face talks in Florida",
+              "url": "https://www.france24.com/en/middle-east/20261222-live-un-raises-appeal-to-4-6-billion-in-2027-as-gazans-struggle-to-survive",
+              "source_id": "france24.com",
+              "continent": "Europe South",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-22T23:36:51.586709+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.860834002494812,
+            "article": {
+              "title": "New Israel PM Eisenkot in US to befriend Trump and reverse dwindling support",
+              "url": "https://www.dawn.com/news/2053010/new-israel-pm-eisenkot-in-us-to-befriend-trump-and-reverse-dwindling-support",
+              "source_id": "dawn.com",
+              "continent": "South Asia",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-22T23:41:31.416073+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.8554045557975769,
+            "article": {
+              "title": "Trump welcomes Israel’s new PM Gadi Eisenkot at Mar-a-Lago",
+              "url": "https://www.hindustantimes.com/world-news/trump-eisenkot-meeting-live-updates-israel-new-prime-minister-gadi-eisenkot-first-talks-florida-iran-gaza-syria-101797948159765.html",
+              "source_id": "hindustantimes.com",
+              "continent": "South Asia",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-22T23:41:16.942632+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.8507192134857178,
+            "article": {
+              "title": "Trump to meet Israel's Eisenkot as Iran war and rebuild of Gaza hang in balance",
+              "url": "https://www.thenationalnews.com/news/us/2026/12/22/trump-to-meet-israels-new-prime-minister-eisenkot-as-iran-war-and-gaza-reconstruction-hang-in-balance/",
+              "source_id": "thenationalnews.com",
+              "continent": "Middle East",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-22T23:38:18.288343+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.8313134908676147,
+            "article": {
+              "title": "Trump hosts Gadi Eisenkot as Israel scales back Iran demands",
+              "url": "https://www.thetimes.com/world/middle-east/article/trump-gadi-eisenkot-meeting-israel-prime-minister-slwkh80qr",
+              "source_id": "thetimes.com",
+              "continent": "Europe North",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-22T23:35:58.164795+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.8276978135108948,
+            "article": {
+              "title": "Verenigde Staten \"Ik heb gehoord dat hij best stoer is\": Trump ontmoet nieuwe Israëlische premier Eisenkot voor het eerst geleden",
+              "url": "https://www.vrt.be/vrtnws/nl/2026/12/22/ontmoeting-eisenkot-trump/",
+              "source_id": "vrt.be",
+              "continent": "Europe South",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-22T23:36:54.822697+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.8183735609054565,
+            "article": {
+              "title": "odkaz Prezident USA Trump jedná s izraelským premiérem Eisenkotem",
+              "url": "https://ct24.ceskatelevize.cz/clanek/svet/prezident-usa-trump-se-setka-s-izraelskym-premierem-eisenkotem-380704",
+              "source_id": "ct24.ceskatelevize.cz",
+              "continent": "Europe East",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-22T23:38:50.517300+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.8118241429328918,
+            "article": {
+              "title": "New Israel PM meets Trump as Iran looms",
+              "url": "https://www.newarab.com/news/new-israel-pm-meets-trump-iran-looms",
+              "source_id": "newarab.com",
+              "continent": "Middle East",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-22T23:38:32.042121+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.8118240833282471,
+            "article": {
+              "title": "New Israel PM meets Trump as Iran looms",
+              "url": "https://www.channelnewsasia.com/world/israel-pm-gadi-eisenkot-trump-iran-6732511",
+              "source_id": "channelnewsasia.com",
+              "continent": "East Asia",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-22T23:42:03.664850+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.8085843324661255,
+            "article": {
+              "title": "Deadly Israeli attacks on Gaza surge as Eisenkot set to meet Trump in US",
+              "url": "https://www.aljazeera.com/news/2026/12/22/deadly-israeli-attacks-on-gaza-surge-as-eisenkot-set-to-meet-trump-in-us",
+              "source_id": "aljazeera.com",
+              "continent": "Middle East",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-22T23:38:16.958699+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.8008395433425903,
+            "article": {
+              "title": "Trump calls Eisenkot 'tough guy, nice guy' as two meet for first time in Florida",
+              "url": "https://www.jpost.com/israel-news/article-919049",
+              "source_id": "jpost.com",
+              "continent": "Middle East",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-22T23:38:19.617771+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.800142765045166,
+            "article": {
+              "title": "« Il m’a l’air d’être un homme sympa » : Gadi Eisenkot rencontre Trump pour un premier échange",
+              "url": "https://www.lesoir.be/789936/article/2026-12-22/il-ma-lair-detre-un-homme-sympa-gadi-eisenkot-rencontre-trump-pour-un-premier",
+              "source_id": "lesoir.be",
+              "continent": "Europe South",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-22T23:36:59.037721+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.7956018447875977,
+            "article": {
+              "title": "Israeli defense officials weigh Syria compromise as Trump urges Eisenkot on deal",
+              "url": "https://www.jpost.com/israel-news/defense-news/article-919056",
+              "source_id": "jpost.com",
+              "continent": "Middle East",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-22T23:38:19.617771+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.7928869128227234,
+            "article": {
+              "title": "Jacquelyn Martin/AP Eisenkot och Trump inleder samtal På plats i Florida • Irankriget och Gaza är överst på agendan.",
+              "url": "https://www.dn.se/direkt/mellanostern/2026-12-22/eisenkot-och-trump-inleder-samtal/",
+              "source_id": "dn.se",
+              "continent": "Europe North",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-22T23:36:30.629861+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.7917603254318237,
+            "article": {
+              "title": "What to Expect From Trump’s First Meeting With Israel’s New Prime Minister",
+              "url": "https://time.com/article/2026/12/21/what-to-expect-from-trump-s-first-meeting-with-israel-s-new-prime-minister/",
+              "source_id": "time.com",
+              "continent": "North America",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-22T23:40:45.938057+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.7815648317337036,
+            "article": {
+              "title": "Trump empfängt Eisenkot: Stimmt die Chemie?",
+              "url": "https://www.zdfheute.de/politik/ausland/trump-eisenkot-treffen-chemie-100.html",
+              "source_id": "zdfheute.de",
+              "continent": "Europe North",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-22T23:36:21.463471+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.7809858918190002,
+            "article": {
+              "title": "Trump: Netanyahu is ‘certainly trying to sabotage' gov’t, says he looks forward to seeing Eisenkot",
+              "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919048",
+              "source_id": "jpost.com",
+              "continent": "Middle East",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-22T23:38:19.617771+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.7662491798400879,
+            "article": {
+              "title": "Funke Mediengruppe Viele heikle Fragen Trump trifft Eisenkot in Florida: Worum geht es beim ersten Treffen?",
+              "url": "https://www.abendblatt.de/politik/article414010988/trump-trifft-eisenkot-in-florida-worum-geht-es-beim-ersten-treffen.html",
+              "source_id": "abendblatt.de",
+              "continent": "Europe North",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-22T23:36:23.033980+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.7609480619430542,
+            "article": {
+              "title": "Em primeira viagem internacional, premier de Israel visita Trump com Irã e resgate diplomático na agenda",
+              "url": "https://oglobo.globo.com/mundo/noticia/2026/12/22/em-primeira-viagem-internacional-premier-de-israel-visita-trump-com-ira-e-resgate-diplomatico-na-agenda.ghtml",
+              "source_id": "oglobo.globo.com",
+              "continent": "South America",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-22T23:37:34.003250+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.7544283270835876,
+            "article": {
+              "title": "Eisenkot y Trump terminan su reunión privada: nuevo tono, la misma agenda",
+              "url": "https://www.elespectador.com/mundo/mas-paises/eisenkot-trump-agenda-israel-ee-uu/",
+              "source_id": "elespectador.com",
+              "continent": "South America",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-22T23:37:40.494280+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.7541533708572388,
+            "article": {
+              "title": "صدر ٹرمپ سے اسرائیلی وزیراعظم گادی آئزنکوٹ کی اہم ملاقات",
+              "url": "https://jang.com.pk/news/1644361",
+              "source_id": "jang.com.pk",
+              "continent": "South Asia",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-22T23:41:32.521436+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.7400182485580444,
+            "article": {
+              "title": "32 sek Just nu Här möts Gadi Eisenkot och Donald Trump för första gången Mellanösternexperten: Det här står på spel under Floridamötet",
+              "url": "https://www.svt.se/nyheter/utrikes/gadi-eisenkot-moter-donald-trump-for-forsta-gangen",
+              "source_id": "svt.se",
+              "continent": "Europe North",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-22T23:36:36.549589+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.7346644401550293,
+            "article": {
+              "title": "Six issues set to dominate the first Trump-Eisenkot meeting",
+              "url": "https://www.newarab.com/analysis/six-issues-set-dominate-first-trump-eisenkot-meeting",
+              "source_id": "newarab.com",
+              "continent": "Middle East",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-22T23:38:32.042121+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.7296146750450134,
+            "article": {
+              "title": "Cumbre en Mar-a-Lago. Trump y Eisenkot abren un nuevo capítulo en la relación entre ambos países: armas e irán, en la agenda Leído",
+              "url": "https://www.lanacion.com.ar/estados-unidos/trump-recibio-a-eisenkot-en-un-encuentro-que-puede-marcar-el-rumbo-de-la-relacion-entre-los-dos-nid22122026/",
+              "source_id": "lanacion.com.ar",
+              "continent": "South America",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-22T23:37:23.681917+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.7221651673316956,
+            "article": {
+              "title": "Le point à 20h : Macron défend son bilan au Liban et esquisse l’après-Finul ; Eisenkot chez Trump...",
+              "url": "https://www.lorientlejour.com/article/1558647/le-point-a-20h-macron-defend-son-bilan-au-liban-et-esquisse-lapres-finul-eisenkot-chez-trump-le-hezbollah-bloque-le-ring-et-bechara-el-khoury.html",
+              "source_id": "lorientlejour.com",
+              "continent": "Middle East",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-22T23:38:26.211022+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.7204965949058533,
+            "article": {
+              "title": "newsticker Krieg im Nahen Osten Treffen zwischen Donald Trump und Gadi Eisenkot hat begonnen Die neuesten Einträge aus dem Liveticker: Gestern, Bericht: 17 Tote bei Angriff auf Lager im Jemen Gestern, Irakische Regierung warnt USA Gestern, UNO erhöht Spendenaufruf für Gaza und Palästinensergebiete",
+              "url": "https://www.srf.ch/news/international/nahost/krieg-im-nahen-osten-treffen-zwischen-donald-trump-und-gadi-eisenkot-hat-begonnen",
+              "source_id": "srf.ch",
+              "continent": "Europe South",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-22T23:36:27.143679+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.7132351398468018,
+            "article": {
+              "title": "Die neuesten Entwicklungen : Machtwechsel in Israel: Eisenkot und die Polizei warnen vor weiterer Eskalation",
+              "url": "https://www.nzz.ch/international/machtwechsel-in-israel-die-neuesten-entwicklungen-ld.10098411",
+              "source_id": "nzz.ch",
+              "continent": "Europe South",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-22T23:36:24.451858+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.7126914858818054,
+            "article": {
+              "title": "Israeli PM vows ‘no compromise’ on Iran before Trump meeting",
+              "url": "https://www.thetimes.com/world/middle-east/article/gadi-eisenkot-trump-meeting-iran-netanyahu-s89pczp0q",
+              "source_id": "thetimes.com",
+              "continent": "Europe North",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-22T23:35:58.164795+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.7017786502838135,
+            "article": {
+              "title": "Trump accuses Netanyahu of ‘sabotage’ ahead of meeting with Israel’s new leader",
+              "url": "https://www.smh.com.au/world/north-america/trump-accuses-netanyahu-of-sabotage-ahead-of-meeting-with-israel-s-new-leader-20261223-p61odx.html",
+              "source_id": "smh.com.au",
+              "continent": "Oceania",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-22T23:38:07.898799+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.6842492818832397,
+            "article": {
+              "title": "國際 以色列新總理訪美 尋求與川普交好並挽回支持度",
+              "url": "https://www.cna.com.tw/news/aopl/202612220323.aspx",
+              "source_id": "cna.com.tw",
+              "continent": "East Asia",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-22T23:42:27.697190+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.6765258312225342,
+            "article": {
+              "title": "Moroccan king gushes over Eisenkot in new letter to Israeli PM",
+              "url": "https://www.newarab.com/news/moroccan-king-gushes-over-eisenkot-new-letter-israeli-pm",
+              "source_id": "newarab.com",
+              "continent": "Middle East",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-22T23:38:32.042121+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.6758138537406921,
+            "article": {
+              "title": "Eisenkot'a ABD'de soğuk duş! İsrail'de tepkiyle karşılandı: Diplomatik bir aşağılama",
+              "url": "https://www.milliyet.com.tr/dunya/eisenkota-abdde-soguk-dus-israilde-tepkiyle-karsilandi-diplomatik-bir-asagilama-7727251",
+              "source_id": "milliyet.com.tr",
+              "continent": "Middle East",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-22T23:38:30.584107+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.6701679229736328,
+            "article": {
+              "title": "Neue Politik unter Eisenkot Israel räumt Siedleraußenposten im Westjordanland",
+              "url": "https://www.spiegel.de/ausland/westjordanland-israel-raeumt-siedler-aussenposten-a-85f1307f-d9d8-444b-a7f1-1034ded4e7a7",
+              "source_id": "spiegel.de",
+              "continent": "Europe North",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-22T23:36:13.407561+00:00"
+            }
+          }
+        ]
+      },
+      {
+        "score": 125.07429057642382,
+        "size": 19,
+        "n_sources": 18,
+        "n_continents": 9,
+        "continents": [
+          "Africa",
+          "China",
+          "Europe East",
+          "Europe North",
+          "Europe South",
+          "Middle East",
+          "North America",
+          "South America",
+          "South Asia"
+        ],
+        "coherence": 0.8482623100280762,
+        "title": "Condenan a hasta 10 años de prisión a 6 miembros del equipo médico de Maradona por la muerte del astro argentino",
+        "central_article": {
+          "title": "Condenan a hasta 10 años de prisión a 6 miembros del equipo médico de Maradona por la muerte del astro argentino",
+          "url": "https://www.bbc.com/mundo/articles/cwzdd10431qdo",
+          "source_id": "bbc.com",
+          "continent": "Europe North",
+          "published_at": null,
+          "scraped_at_utc": "2026-12-22T23:37:11.245981+00:00"
+        },
+        "members": [
+          {
+            "sim_to_centroid": 0.9207327365875244,
+            "article": {
+              "title": "Condenan a hasta 10 años de prisión a 6 miembros del equipo médico de Maradona por la muerte del astro argentino",
+              "url": "https://www.bbc.com/mundo/articles/cwzdd10431qdo",
+              "source_id": "bbc.com",
+              "continent": "Europe North",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-22T23:37:11.245981+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.9026836156845093,
+            "article": {
+              "title": "Six members of Diego Maradona’s medical team convicted over footballer’s death",
+              "url": "https://www.irishtimes.com/sport/soccer/2026/12/22/six-members-of-diego-maradonas-medical-team-convicted-over-footballers-death/",
+              "source_id": "irishtimes.com",
+              "continent": "Europe North",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-22T23:38:15.716891+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.901287853717804,
+            "article": {
+              "title": "Six medics sentenced over Maradona’s death",
+              "url": "https://www.rt.com/news/650472-maradona-death-court-verdict/",
+              "source_id": "rt.com",
+              "continent": "Europe East",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-22T23:39:09.104297+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.8988578915596008,
+            "article": {
+              "title": "Maradona doctors get prison terms of up to 10 years over football star’s death",
+              "url": "https://www.scmp.com/news/world/americas/article/3379041/maradona-doctors-given-prison-terms-10-years-over-football-legends-death?module=top_story&pgtype=homepage",
+              "source_id": "scmp.com",
+              "continent": "China",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-22T23:40:48.934613+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.8962708711624146,
+            "article": {
+              "title": "Maradona doctors convicted of criminal responsibility for his death",
+              "url": "https://www.thehindu.com/news/international/maradona-doctors-convicted-of-criminal-responsibility-for-his-death/article71846502.ece",
+              "source_id": "thehindu.com",
+              "continent": "South Asia",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-22T23:41:15.750809+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.8937210440635681,
+            "article": {
+              "title": "Maradona’s medical team sentenced to jail over football legend’s death",
+              "url": "https://businessday.ng/sports/article/maradonas-medical-team-sentenced-to-jail-over-football-legends-death/",
+              "source_id": "businessday.ng",
+              "continent": "Africa",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-22T23:39:57.017911+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.8826266527175903,
+            "article": {
+              "title": "Décès de Diego Maradona : dix, neuf et huit ans de prison pour les trois principaux accusés de l'équipe soignante",
+              "url": "https://www.rtbf.be/article/deces-de-diego-maradona-dix-neuf-et-huit-ans-de-prison-pour-les-trois-principaux-accuses-de-l-equipe-soignante-11833902",
+              "source_id": "rtbf.be",
+              "continent": "Europe South",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-22T23:36:57.469634+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.855586588382721,
+            "article": {
+              "title": "Tod von Maradona: Lange Haftstrafen für Ärzte",
+              "url": "https://www.zdfheute.de/panorama/maradona-fussballer-tod-urteil-prozess-100.html",
+              "source_id": "zdfheute.de",
+              "continent": "Europe North",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-22T23:36:21.463471+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.8521602749824524,
+            "article": {
+              "title": "Zehn Jahre Haft für Maradonas Leibarzt",
+              "url": "https://www.diepresse.com/41573836/langjaehrige-haftstrafen-im-prozess-um-den-tod-von-fussballstar",
+              "source_id": "diepresse.com",
+              "continent": "Europe North",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-22T23:36:19.572485+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.850939154624939,
+            "article": {
+              "title": "Condenan a 10 años de prisión al médico de cabecera de Diego Maradona",
+              "url": "https://elcomercio.pe/mundo/latinoamerica/diego-maradona-condenan-a-10-anos-de-carcel-a-su-medico-leopoldo-luque-por-su-muerte-en-argentina-noticia/",
+              "source_id": "elcomercio.pe",
+              "continent": "South America",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-22T23:37:37.964865+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.8472864627838135,
+            "article": {
+              "title": "Condenan a los acusados por la muerte de Maradona",
+              "url": "https://www.reforma.com/justicia-condena-a-los-acusados-por-la-muerte-de-maradona/ar3337282?v=2",
+              "source_id": "reforma.com",
+              "continent": "North America",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-22T23:37:12.438479+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.8369371294975281,
+            "article": {
+              "title": "Maradona's personal doctor sentenced to 10 years in prison",
+              "url": "https://www.euronews.com/2026/12/22/maradonas-personal-doctor-sentenced-to-10-years-in-prison",
+              "source_id": "euronews.com",
+              "continent": "Europe North",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-22T23:36:00.939093+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.818231463432312,
+            "article": {
+              "title": "Main accused in Maradona death trial given prison terms of up to 10 years",
+              "url": "https://www.france24.com/en/americas/20261222-argentine-court-to-rule-if-maradona-killed-by-negligent-doctors",
+              "source_id": "france24.com",
+              "continent": "Europe South",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-22T23:36:51.586709+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.8152263164520264,
+            "article": {
+              "title": "Mundo Tribunal condena a médicos por muerte de Diego Maradona",
+              "url": "https://www.crhoy.com/mundo/tribunal-condena-a-medicos-por-muerte-de-diego-maradona/",
+              "source_id": "crhoy.com",
+              "continent": "North America",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-22T23:37:20.399543+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.8133725523948669,
+            "article": {
+              "title": "Суд в Аргентине признал шестерых врачей виновными в непредумышленном убийстве Диего Марадоны. Они получили от трех до десяти лет тюрьмы",
+              "url": "https://meduza.io/news/2026/12/22/sud-v-argentine-priznal-shesteryh-vrachey-vinovnymi-v-nepredumyshlennom-ubiystve-diego-maradony-oni-poluchili-ot-treh-do-desyati-let-tyurmy",
+              "source_id": "meduza.io",
+              "continent": "Europe East",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-22T23:39:03.234226+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.8068917989730835,
+            "article": {
+              "title": "Six membres de l’équipe médicale de Diego Maradona condamnés pour sa mort Légende du football hier à",
+              "url": "https://www.rts.ch/info/monde/2026/article/mort-de-diego-maradona-six-soignants-condamnes-en-argentine-29456984.html",
+              "source_id": "rts.ch",
+              "continent": "Europe South",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-22T23:36:53.320672+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.7984237670898438,
+            "article": {
+              "title": "Argentine court convicts six in Diego Maradona homicide trial",
+              "url": "https://www.thenationalnews.com/news/us/2026/12/22/argentine-court-convicts-six-in-diego-maradona-homicide-trial-and-gives-doctor-10-years/",
+              "source_id": "thenationalnews.com",
+              "continent": "Middle East",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-22T23:38:18.288343+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.7705962061882019,
+            "article": {
+              "title": "Juicio por muerte de Maradona: ¿quiénes son los acusados y qué responsabilidad tenía cada uno?",
+              "url": "https://elcomercio.pe/mundo/latinoamerica/juicio-por-la-muerte-de-diego-maradona-quienes-son-los-seis-acusados-y-que-responsabilidad-tenia-cada-uno-noticia/",
+              "source_id": "elcomercio.pe",
+              "continent": "South America",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-22T23:37:37.964865+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.7551514506340027,
+            "article": {
+              "title": "Rechtszaak Leden uit het medisch team van Argentijnse voetballegende Maradona veroordeeld tot celstraffen voor doodslag Diego Armando Maradona stierf in 2020 op 60-jarige leeftijd aan een hartaanval. Uit een onderzoek naar zijn doodsoorzaak bleek eerder al dat hij ontoereikende zorg had gekregen.",
+              "url": "https://www.nrc.nl/nieuws/2026/12/22/leden-uit-het-medisch-team-van-argentijnse-voetballegende-maradona-veroordeeld-tot-celstraffen-voor-doodslag-a4944470",
+              "source_id": "nrc.nl",
+              "continent": "Europe North",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-22T23:36:05.031663+00:00"
+            }
+          }
+        ]
+      },
+      {
+        "score": 108.97912312228713,
+        "size": 20,
+        "n_sources": 19,
+        "n_continents": 9,
+        "continents": [
+          "China",
+          "East Asia",
+          "Europe East",
+          "Europe North",
+          "Europe South",
+          "North America",
+          "Oceania",
+          "South America",
+          "South Asia"
+        ],
+        "coherence": 0.8098985552787781,
+        "title": "SpaceX completes historic Starship double-catch in major breakthrough",
+        "central_article": {
+          "title": "SpaceX completes historic Starship double-catch in major breakthrough",
+          "url": "https://www.france24.com/en/technology/20261222-spacex-completes-historic-starship-double-catch",
+          "source_id": "france24.com",
+          "continent": "Europe South",
+          "published_at": null,
+          "scraped_at_utc": "2026-12-22T23:36:51.586709+00:00"
+        },
+        "members": [
+          {
+            "sim_to_centroid": 0.8829679489135742,
+            "article": {
+              "title": "SpaceX completes historic Starship double-catch in major breakthrough",
+              "url": "https://www.france24.com/en/technology/20261222-spacex-completes-historic-starship-double-catch",
+              "source_id": "france24.com",
+              "continent": "Europe South",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-22T23:36:51.586709+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.8800920248031616,
+            "article": {
+              "title": "SpaceX makes rocket history with first-ever 'double catch' of Starship and",
+              "url": "https://timesofindia.indiatimes.com/world/us/spacex-makes-rocket-history-with-first-ever-double-catch-of-starship-and-booster/articleshow/136962717.cms",
+              "source_id": "timesofindia.indiatimes.com",
+              "continent": "South Asia",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-22T23:41:11.988828+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.86264967918396,
+            "article": {
+              "title": "Dvojni ulov: Spacex prvič v istem poletu ujel obe stopnji starshipa",
+              "url": "https://www.delo.si/novice/znanoteh/super-heavy-pristal-zdaj-cakajo-se-na-ship",
+              "source_id": "delo.si",
+              "continent": "Europe East",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-22T23:38:58.796279+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.8606980443000793,
+            "article": {
+              "title": "SpaceX scores historic Starship double catch in drive for rocket reusability",
+              "url": "https://www.scmp.com/news/world/united-states-canada/article/3379044/spacex-scores-historic-starship-double-catch-drive-full-rocket-reusability?module=top_story&pgtype=homepage",
+              "source_id": "scmp.com",
+              "continent": "China",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-22T23:40:48.934613+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.8518586754798889,
+            "article": {
+              "title": "SpaceX récupère le deuxième étage de sa mégafusée Starship, réussissant un doublé historique (vidéo et photos)",
+              "url": "https://www.lesoir.be/789923/article/2026-12-22/spacex-recupere-le-deuxieme-etage-de-sa-megafusee-starship-reussissant-un-double",
+              "source_id": "lesoir.be",
+              "continent": "Europe South",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-22T23:36:59.037721+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.8495994806289673,
+            "article": {
+              "title": "SpaceX franchit une étape majeure en rattrapant le 2e étage de sa fusée Starship",
+              "url": "https://www.rts.ch/info/sciences-tech/2026/article/spacex-le-2e-etage-de-starship-rattrape-avec-succes-29457219.html",
+              "source_id": "rts.ch",
+              "continent": "Europe South",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-22T23:36:53.320672+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.8368779420852661,
+            "article": {
+              "title": "SpaceX completes double catch of Starship upper stage and booster",
+              "url": "https://www.euronews.com/2026/12/22/spacex-completes-historic-double-catch-of-starship-upper-stage-and-booster",
+              "source_id": "euronews.com",
+              "continent": "Europe North",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-22T23:36:00.939093+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.8311919569969177,
+            "article": {
+              "title": "SpaceX fängt erstmals beide Stufen von Starship-Rakete ein",
+              "url": "https://www.zdfheute.de/wirtschaft/unternehmen/spacex-starship-rakete-102.html",
+              "source_id": "zdfheute.de",
+              "continent": "Europe North",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-22T23:36:21.463471+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.8283473253250122,
+            "article": {
+              "title": "SpaceX traz Starship de volta à Terra e consegue recuperar o foguete completo pela primeira vez",
+              "url": "https://oglobo.globo.com/economia/tecnologia/noticia/2026/12/22/spacex-traz-starship-de-volta-a-terra-e-recupera-foguete-completo-pela-1a-vez-video.ghtml",
+              "source_id": "oglobo.globo.com",
+              "continent": "South America",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-22T23:37:34.003250+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.8214725255966187,
+            "article": {
+              "title": "Erfolg für Starship: Beide Raketenstufen erstmals sicher aufgefangen",
+              "url": "https://www.nzz.ch/wissenschaft/erfolg-fuer-starship-beide-raketenstufen-erstmals-sicher-aufgefangen-ld.10099961",
+              "source_id": "nzz.ch",
+              "continent": "Europe South",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-22T23:36:24.451858+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.8080766797065735,
+            "article": {
+              "title": "SpaceX opnår historisk landing som led i ambition om genanvendelighed",
+              "url": "https://www.dr.dk/nyheder/udland/spacex-opnaar-historisk-landing-som-led-i-ambition-om-genanvendelighed",
+              "source_id": "dr.dk",
+              "continent": "Europe North",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-22T23:36:39.642049+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.7941159009933472,
+            "article": {
+              "title": "國際 星艦上節太空船順利著陸 SpaceX首次完整回收火箭",
+              "url": "https://www.cna.com.tw/news/aopl/202612230008.aspx",
+              "source_id": "cna.com.tw",
+              "continent": "East Asia",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-22T23:42:27.697190+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.7853617072105408,
+            "article": {
+              "title": "Ny lyckad landning för SpaceX",
+              "url": "https://www.dn.se/direkt/2026-12-22/ny-lyckad-landning-for-spacex/",
+              "source_id": "dn.se",
+              "continent": "Europe North",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-22T23:36:30.629861+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.7806793451309204,
+            "article": {
+              "title": "SpaceX lands first fully reusable rocket in Texas",
+              "url": "https://www.abc.net.au/news/2026-12-23/spacex-lands-historic-starship-double-catch-mission/107530442",
+              "source_id": "abc.net.au",
+              "continent": "Oceania",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-22T23:38:05.037688+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.7783163785934448,
+            "article": {
+              "title": "Recupera SpaceX nave de Starship tras vuelo orbital",
+              "url": "https://www.reforma.com/recupera-spacex-nave-de-starship-tras-vuelo-orbital/ar3337318?v=8",
+              "source_id": "reforma.com",
+              "continent": "North America",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-22T23:37:12.438479+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.7707427144050598,
+            "article": {
+              "title": "SpaceX launches world's largest rocket, successfully catches booster",
+              "url": "https://www.france24.com/en/americas/20261222-spacex-launches-starship-rocket-attempts-first-double-catch-of-booster-and-spacecraft",
+              "source_id": "france24.com",
+              "continent": "Europe South",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-22T23:36:51.586709+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.7639148235321045,
+            "article": {
+              "title": "Ruimtevaart Primeur in ruimtevaart: SpaceX vangt bovenste én onderste trap Starshipraket op na vlucht in ruimte",
+              "url": "https://www.vrt.be/vrtnws/nl/2026/12/22/space-x-orbitale-raket-volledige-terugkeer/",
+              "source_id": "vrt.be",
+              "continent": "Europe South",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-22T23:36:54.822697+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.7438904047012329,
+            "article": {
+              "title": "Technology Premium ‘Holy grail of rocketry’: SpaceX Starship makes historic landing",
+              "url": "https://thewest.com.au/technology/spacexs-starship-lands-orbital-rocket-fully-recovered-c-23333980",
+              "source_id": "thewest.com.au",
+              "continent": "Oceania",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-22T23:38:09.327540+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.7362502813339233,
+            "article": {
+              "title": "Starship hace historia: es el primer cohete orbital que regresa entero a la Tierra",
+              "url": "https://elpais.com/ciencia/2026-12-22/regreso-de-la-nave-starship-de-spacex-decimosexto-vuelo-de-prueba-de-elon-musk.html",
+              "source_id": "elpais.com",
+              "continent": "Europe South",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-22T23:37:00.345160+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.7308676838874817,
+            "article": {
+              "title": "Musk beendet die Ära der Wegwerfraketen – revolutionärer „Doppel-Catch“ erstmals geglückt",
+              "url": "https://www.welt.de/wirtschaft/article6b2ad4f95a25007e0a3682eb/spacex-musk-beendet-die-aera-der-wegwerfraketen-revolutionaerer-doppel-catch-erstmals-geglueckt.html",
+              "source_id": "welt.de",
+              "continent": "Europe North",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-22T23:36:16.870976+00:00"
+            }
+          }
+        ]
+      },
+      {
+        "score": 91.57843090852482,
+        "size": 20,
+        "n_sources": 18,
         "n_continents": 8,
         "continents": [
           "China",
@@ -16,168 +950,258 @@
           "Europe South",
           "Middle East",
           "North America",
-          "South America",
+          "Oceania",
           "South Asia"
         ],
-        "coherence": 0.8274278044700623,
-        "title": "Catherine Pollard als vorläufige UN-Generalsekretärin nominiert",
+        "coherence": 0.8094764947891235,
+        "title": "Trump announces sale of Red Cross headquarters to his library foundation for White House expansion project",
         "central_article": {
-          "title": "Catherine Pollard als vorläufige UN-Generalsekretärin nominiert",
-          "url": "https://www.zdfheute.de/politik/ausland/un-generalsekretaerin-kommissarisch-catherine-pollard-100.html",
-          "source_id": "zdfheute.de",
-          "continent": "Europe North",
+          "title": "Trump announces sale of Red Cross headquarters to his library foundation for White House expansion project",
+          "url": "https://www.theglobeandmail.com/world/us-politics/article-red-cross-headquarters-sale-trump-library-foundation/",
+          "source_id": "theglobeandmail.com",
+          "continent": "North America",
           "published_at": null,
-          "scraped_at_utc": "2026-12-22T14:40:24.907147+00:00"
+          "scraped_at_utc": "2026-12-22T23:38:03.704252+00:00"
         },
         "members": [
           {
-            "sim_to_centroid": 0.9036393165588379,
+            "sim_to_centroid": 0.908916711807251,
             "article": {
-              "title": "Catherine Pollard als vorläufige UN-Generalsekretärin nominiert",
-              "url": "https://www.zdfheute.de/politik/ausland/un-generalsekretaerin-kommissarisch-catherine-pollard-100.html",
-              "source_id": "zdfheute.de",
-              "continent": "Europe North",
-              "published_at": null,
-              "scraped_at_utc": "2026-12-22T14:40:24.907147+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.9014356136322021,
-            "article": {
-              "title": "Security Council picks top official Catherine Pollard as interim UN chief",
-              "url": "https://www.france24.com/en/americas/20261221-security-council-picks-top-official-catherine-pollard-as-interim-un-chief",
-              "source_id": "france24.com",
-              "continent": "Europe South",
-              "published_at": null,
-              "scraped_at_utc": "2026-12-22T14:40:56.970726+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.8830376267433167,
-            "article": {
-              "title": "Quién es Catherine Pollard, la elegida para ser secretaria general interina de la ONU",
-              "url": "https://www.emol.com/noticias/Internacional/2026/12/22/1220650/catherine-pollard-secretaria-general-onu.html",
-              "source_id": "emol.com",
-              "continent": "South America",
-              "published_at": null,
-              "scraped_at_utc": "2026-12-22T14:41:41.089071+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.8809648752212524,
-            "article": {
-              "title": "ONU propone a Catherine Pollard como secretaria interina ante el bloqueo de potencias",
-              "url": "https://www.eltiempo.com/mundo/la-onu-podria-elegir-este-lunes-a-un-secretario-general-interino-ante-el-bloqueo-de-las-grandes-potencias-por-que-no-logran-ponerse-de-acuerdo-3610918",
-              "source_id": "eltiempo.com",
-              "continent": "South America",
-              "published_at": null,
-              "scraped_at_utc": "2026-12-22T14:41:35.001050+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.860885500907898,
-            "article": {
-              "title": "La guyanesa Catherine Pollard será secretaria general interina de la ONU",
-              "url": "https://www.14ymedio.com/internacional/guyanesa-sera-catherine-pollard-secretaria_1_1134825.html",
-              "source_id": "14ymedio.com",
+              "title": "Trump announces sale of Red Cross headquarters to his library foundation for White House expansion project",
+              "url": "https://www.theglobeandmail.com/world/us-politics/article-red-cross-headquarters-sale-trump-library-foundation/",
+              "source_id": "theglobeandmail.com",
               "continent": "North America",
               "published_at": null,
-              "scraped_at_utc": "2026-12-22T14:41:20.693280+00:00"
+              "scraped_at_utc": "2026-12-22T23:38:03.704252+00:00"
             }
           },
           {
-            "sim_to_centroid": 0.8487531542778015,
+            "sim_to_centroid": 0.8921712040901184,
             "article": {
-              "title": "Suche nach Guterres-Nachfolge Pollard als Interims-Generalsekretärin der UN nominiert",
-              "url": "https://www.tagesschau.de/ausland/amerika/vorlaeufige-un-generalsekretaerin-nominiert-100.html",
-              "source_id": "tagesschau.de",
-              "continent": "Europe North",
-              "published_at": null,
-              "scraped_at_utc": "2026-12-22T14:40:08.992843+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.8459177613258362,
-            "article": {
-              "title": "Catherine Pollard : UNSC recommends Catherine Pollard as acting UN chief",
-              "url": "https://pajhwok.com/2026/12/22/unsc-recommends-catherine-pollard-as-acting-un-chief/",
-              "source_id": "pajhwok.com",
+              "title": "Trump announces sale of Red Cross HQ in Washington to his presidential library foundation",
+              "url": "https://www.dawn.com/news/2053065/trump-announces-sale-of-red-cross-hq-in-washington-to-his-presidential-library-foundation",
+              "source_id": "dawn.com",
               "continent": "South Asia",
               "published_at": null,
-              "scraped_at_utc": "2026-12-22T14:46:24.738277+00:00"
+              "scraped_at_utc": "2026-12-22T23:41:31.416073+00:00"
             }
           },
           {
-            "sim_to_centroid": 0.8243086338043213,
+            "sim_to_centroid": 0.8664645552635193,
             "article": {
-              "title": "World Security Council recommends Catherine Pollard as caretaker UN Secretary-General , 22 December",
-              "url": "https://armenpress.am/en/article/1268915",
-              "source_id": "armenpress.am",
+              "title": "Trump library foundation to buy Red Cross HQ for White House expansion",
+              "url": "https://www.abc.net.au/news/2026-12-23/trump-library-foundation-to-buy-red-cross-hq/107530636",
+              "source_id": "abc.net.au",
+              "continent": "Oceania",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-22T23:38:05.037688+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.8532410264015198,
+            "article": {
+              "title": "Trump says Red Cross building to become part of White House complex",
+              "url": "https://www.scmp.com/news/world/united-states-canada/article/3379042/trump-says-red-cross-building-become-part-white-house-complex?module=top_story&pgtype=homepage",
+              "source_id": "scmp.com",
+              "continent": "China",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-22T23:40:48.934613+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.832298994064331,
+            "article": {
+              "title": "Trump eyes historic Red Cross headquarters for White House expansion",
+              "url": "https://www.euronews.com/2026/12/22/trump-eyes-historic-red-cross-headquarters-for-white-house-expansion",
+              "source_id": "euronews.com",
+              "continent": "Europe North",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-22T23:36:00.939093+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.8274112939834595,
+            "article": {
+              "title": "औने-पौने दाम पर एक सदी पुराना रेड क्रॉस मुख्यालय बेचने जा रहे ट्रंप, बनाएंगे लाइब्रेरी",
+              "url": "https://www.jagran.com/world/america-trump-set-to-sell-century-old-red-cross-headquarters-at-a-bargain-price-40478018.html",
+              "source_id": "jagran.com",
+              "continent": "South Asia",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-22T23:41:14.611624+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.8271312713623047,
+            "article": {
+              "title": "Avis: Røde Kors-hovedkvarter ved at blive solgt til Trump-fond",
+              "url": "https://sermitsiaq.ag/samfund/avis-rode-kors-hovedkvarter-ved-at-blive-solgt-til-trump-fond/2461158",
+              "source_id": "sermitsiaq.ag",
+              "continent": "Europe North",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-22T23:36:43.911602+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.825016438961029,
+            "article": {
+              "title": "Red Cross blindsided by reported $25M sale of HQ to Trump’s library",
+              "url": "https://www.independent.co.uk/news/world/americas/us-politics/american-red-cross-trump-headquarters-b3106902.html",
+              "source_id": "independent.co.uk",
+              "continent": "Europe North",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-22T23:35:56.536719+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.8120369911193848,
+            "article": {
+              "title": "Trumpas sako, kad Raudonojo Kryžiaus pastatas taps Baltųjų rūmų komplekso dalimi",
+              "url": "https://www.lrt.lt/naujienos/pasaulyje/6/3152565/trumpas-sako-kad-raudonojo-kryziaus-pastatas-taps-baltuju-rumu-komplekso-dalimi",
+              "source_id": "lrt.lt",
               "continent": "Europe East",
               "published_at": null,
-              "scraped_at_utc": "2026-12-22T14:44:07.100123+00:00"
+              "scraped_at_utc": "2026-12-22T23:39:17.831770+00:00"
             }
           },
           {
-            "sim_to_centroid": 0.7825815081596375,
+            "sim_to_centroid": 0.8058779835700989,
             "article": {
-              "title": "Catherine Pollard, una jefa de paso para una ONU sin rumbo",
-              "url": "https://www.elespectador.com/mundo/mas-paises/catherine-pollard-jefa-onu/",
-              "source_id": "elespectador.com",
-              "continent": "South America",
-              "published_at": null,
-              "scraped_at_utc": "2026-12-22T14:41:53.018720+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.7460697889328003,
-            "article": {
-              "title": "联合国将选出首任女性代理秘书长 任期两个月为罕见过渡安排",
-              "url": "https://international.caixin.com/2026-12-22/102517788.html",
-              "source_id": "caixin.com",
-              "continent": "China",
-              "published_at": null,
-              "scraped_at_utc": "2026-12-22T14:45:46.302479+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.7402012348175049,
-            "article": {
-              "title": "联合国或迎史上首位女领导人中方“全力支持”，波拉德是谁？",
-              "url": "https://www.sohu.com/a/1118230150_121345914?edtsign=84C84EB41AEBC0B86B04BFC0DAC0F4B7DD7D5B9A&edtcode=2PBU%2BTiMwCHq%2FwmFSXvzFA%3D%3D&scm=10001.663_14-200000.0.0-0-0-0-0.&_f=index_cpc_1_0",
-              "source_id": "news.sohu.com",
-              "continent": "China",
-              "published_at": null,
-              "scraped_at_utc": "2026-12-22T14:45:52.191591+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.7113385796546936,
-            "article": {
-              "title": "UN Security Council picks interim chief after leadership deadlock",
-              "url": "https://www.thenationalnews.com/news/2026/12/21/catherine-pollard-un-secretary-general-interim/",
-              "source_id": "thenationalnews.com",
+              "title": "US Red Cross decries $25m sale of historic headquarters to Trump family org",
+              "url": "https://www.aljazeera.com/news/2026/12/22/us-red-cross-decries-25m-sale-of-historic-headquarters-to-trump-family-org",
+              "source_id": "aljazeera.com",
               "continent": "Middle East",
               "published_at": null,
-              "scraped_at_utc": "2026-12-22T14:42:31.048485+00:00"
+              "scraped_at_utc": "2026-12-22T23:38:16.958699+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.8037630319595337,
+            "article": {
+              "title": "Trump confirms deal to sell historic building near White House to his library foundation",
+              "url": "https://www.bbc.com/news/articles/ck5yy3p0py7qo",
+              "source_id": "bbc.com",
+              "continent": "Europe North",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-22T23:35:55.279069+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.8026180267333984,
+            "article": {
+              "title": "What Trump said about the Red Cross headquarters sale as Democrats dismiss it as unconstitutional",
+              "url": "https://www.bostonglobe.com/2026/12/22/nation/trump-red-cross-sale-library-foundation/",
+              "source_id": "bostonglobe.com",
+              "continent": "North America",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-22T23:40:41.693847+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.7908278703689575,
+            "article": {
+              "title": "El último pelotazo de Trump: compra la sede de la Cruz Roja al Gobierno que preside para su fundación personal",
+              "url": "https://elpais.com/us/2026-12-22/el-ultimo-pelotazo-de-donald-trump-compra-la-sede-de-la-cruz-roja-al-gobierno-que-preside-para-su-fundacion-personal.html",
+              "source_id": "elpais.com",
+              "continent": "Europe South",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-22T23:37:00.345160+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.7852174043655396,
+            "article": {
+              "title": "Zum Spottpreis Trump-Regierung verkauft Rotes-Kreuz-Hauptsitz offenbar an Trump-Stiftung",
+              "url": "https://www.spiegel.de/ausland/rotes-kreuz-hauptsitz-in-washington-wird-wohl-fuer-spottpreis-an-stiftung-von-donald-trump-verkauft-a-0f2e16a9-19b1-460f-9ab4-9a6387b1c3ba",
+              "source_id": "spiegel.de",
+              "continent": "Europe North",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-22T23:36:13.407561+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.7761780023574829,
+            "article": {
+              "title": "4 uur geleden • Buitenland Trump koopt Rode Kruis-hoofdkantoor op steenworp afstand van Witte Huis",
+              "url": "https://nos.nl/artikel/2645055-trump-koopt-rode-kruis-hoofdkantoor-op-steenworp-afstand-van-witte-huis",
+              "source_id": "nos.nl",
+              "continent": "Europe North",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-22T23:36:03.162837+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.772790789604187,
+            "article": {
+              "title": "Trump vill ta över byggnad vid Vita huset",
+              "url": "https://www.dn.se/direkt/2026-12-22/trump-vill-ta-over-byggnad-vid-vita-huset/",
+              "source_id": "dn.se",
+              "continent": "Europe North",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-22T23:36:30.629861+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.7713008522987366,
+            "article": {
+              "title": "America loses it over ‘corrupt’ $25M deal that gives Trump control of Red Cross building land",
+              "url": "https://www.independent.co.uk/news/world/americas/us-politics/trump-red-cross-headquarters-corrupt-b3107036.html",
+              "source_id": "independent.co.uk",
+              "continent": "Europe North",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-22T23:35:56.536719+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.7691667079925537,
+            "article": {
+              "title": "Trump breaks silence over $25M Red Cross sale to himself",
+              "url": "https://www.independent.co.uk/news/world/americas/us-politics/trump-red-cross-presidential-library-sale-b3107235.html",
+              "source_id": "independent.co.uk",
+              "continent": "Europe North",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-22T23:35:56.536719+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.744789719581604,
+            "article": {
+              "title": "Verden Trump bekrefter salg av Røde Kors-hovedkvarter",
+              "url": "https://www.aftenposten.no/verden/i/lMzWzA/trump-bekrefter-salg-av-roede-kors-hovedkvarter",
+              "source_id": "aftenposten.no",
+              "continent": "Europe North",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-22T23:36:32.378766+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.7223098874092102,
+            "article": {
+              "title": "US-Präsident Trump will Gelände des Weißen Hauses erweitern",
+              "url": "https://www.diepresse.com/41574019/us-praesident-trump-will-gelaende-des-weissen-hauses-erweitern",
+              "source_id": "diepresse.com",
+              "continent": "Europe North",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-22T23:36:19.572485+00:00"
             }
           }
         ]
       },
       {
-        "score": 66.57959852060779,
+        "score": 79.37969375949274,
         "size": 14,
         "n_sources": 14,
-        "n_continents": 6,
+        "n_continents": 8,
         "continents": [
           "China",
+          "East Asia",
           "Europe East",
           "Europe North",
-          "Europe South",
           "North America",
-          "South America"
+          "Oceania",
+          "South America",
+          "South Asia"
         ],
-        "coherence": 0.8535162806510925,
+        "coherence": 0.8311487436294556,
         "title": "Ukraine scores first successful strike on Russian target using homemade ballistic missile, Zelensky says",
         "central_article": {
           "title": "Ukraine scores first successful strike on Russian target using homemade ballistic missile, Zelensky says",
@@ -185,1162 +1209,682 @@
           "source_id": "theglobeandmail.com",
           "continent": "North America",
           "published_at": null,
-          "scraped_at_utc": "2026-12-22T14:42:15.421245+00:00"
+          "scraped_at_utc": "2026-12-22T23:38:03.704252+00:00"
         },
         "members": [
           {
-            "sim_to_centroid": 0.935316264629364,
+            "sim_to_centroid": 0.9396792054176331,
             "article": {
               "title": "Ukraine scores first successful strike on Russian target using homemade ballistic missile, Zelensky says",
               "url": "https://www.theglobeandmail.com/world/article-zelensky-first-successful-strike-russia-using-ukrainian-made-ballistic/",
               "source_id": "theglobeandmail.com",
               "continent": "North America",
               "published_at": null,
-              "scraped_at_utc": "2026-12-22T14:42:15.421245+00:00"
+              "scraped_at_utc": "2026-12-22T23:38:03.704252+00:00"
             }
           },
           {
-            "sim_to_centroid": 0.9046089053153992,
+            "sim_to_centroid": 0.9137454032897949,
             "article": {
-              "title": "Ukraine successfully uses domestically produced ballistic missile against Russian military target for 1st time, Zelensky says.",
-              "url": "https://kyivindependent.com/ukraine-successfully-uses-domestically-produced-ballistic-missile-against-russia-for-1st-time-zelensky-says/",
-              "source_id": "kyivindependent.com",
-              "continent": "Europe East",
+              "title": "Zelensky claims first successful strike on Russia using Ukrainian-made missile",
+              "url": "https://www.scmp.com/news/world/europe/article/3379040/zelensky-claims-first-successful-strike-russia-using-ukrainian-made-missile?module=top_story&pgtype=homepage",
+              "source_id": "scmp.com",
+              "continent": "China",
               "published_at": null,
-              "scraped_at_utc": "2026-12-22T14:43:36.110060+00:00"
+              "scraped_at_utc": "2026-12-22T23:40:48.934613+00:00"
             }
           },
           {
-            "sim_to_centroid": 0.9018964171409607,
+            "sim_to_centroid": 0.9077438116073608,
             "article": {
               "title": "Ukraine hit first Russian target with homegrown ballistic missile, Zelenskyy says",
               "url": "https://www.politico.eu/article/ukraine-hit-first-russian-target-with-homegrown-ballistic-missile-zelenskyy-says/",
               "source_id": "politico.eu",
               "continent": "Europe North",
               "published_at": null,
-              "scraped_at_utc": "2026-12-22T14:40:00.072132+00:00"
+              "scraped_at_utc": "2026-12-22T23:36:02.080284+00:00"
             }
           },
           {
-            "sim_to_centroid": 0.8969188928604126,
+            "sim_to_centroid": 0.9076755046844482,
             "article": {
-              "title": "Ucraina a lovit în premieră o țintă rusă cu racheta balistică FP-7, produsă pe plan intern, anunță Zelenski",
-              "url": "https://www.g4media.ro/ucraina-a-lovit-in-premiera-o-tinta-rusa-cu-racheta-balistica-fp-7-produsa-pe-plan-intern-anunta-zelenski.html",
-              "source_id": "g4media.ro",
+              "title": "Ukraine successfully uses domestically produced ballistic missile against Russian military target for 1st time, Zelensky says.",
+              "url": "https://kyivindependent.com/ukraine-successfully-uses-domestically-produced-ballistic-missile-against-russia-for-1st-time-zelensky-says/",
+              "source_id": "kyivindependent.com",
               "continent": "Europe East",
               "published_at": null,
-              "scraped_at_utc": "2026-12-22T14:43:29.029384+00:00"
+              "scraped_at_utc": "2026-12-22T23:39:02.141536+00:00"
             }
           },
           {
-            "sim_to_centroid": 0.8858291506767273,
+            "sim_to_centroid": 0.8642120361328125,
             "article": {
               "title": "Zelensky anuncia el primer ataque exitoso de su misil balístico FP-7 contra un objetivo ruso",
               "url": "https://elcomercio.pe/mundo/europa/ucrania-zelensky-anuncia-el-primer-ataque-exitoso-de-su-misil-balistico-fp-7-contra-un-objetivo-de-rusia-vladimir-putin-guerra-video-noticia/",
               "source_id": "elcomercio.pe",
               "continent": "South America",
               "published_at": null,
-              "scraped_at_utc": "2026-12-22T14:41:50.321806+00:00"
+              "scraped_at_utc": "2026-12-22T23:37:37.964865+00:00"
             }
           },
           {
-            "sim_to_centroid": 0.8751717805862427,
-            "article": {
-              "title": "Ukraine’s FP-7 Missile Scores First Clean Hit on Russian Forces, Zelensky Says",
-              "url": "https://www.kyivpost.com/post/93644",
-              "source_id": "kyivpost.com",
-              "continent": "Europe East",
-              "published_at": null,
-              "scraped_at_utc": "2026-12-22T14:43:34.609616+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.873499870300293,
+            "sim_to_centroid": 0.8636571168899536,
             "article": {
               "title": "Zelenskyy claims first strike on Russian target using own FP-7 missile",
               "url": "https://www.euronews.com/2026/12/22/zelenskyy-claims-first-strike-on-russian-target-using-domestically-produced-missile",
               "source_id": "euronews.com",
               "continent": "Europe North",
               "published_at": null,
-              "scraped_at_utc": "2026-12-22T14:39:58.793064+00:00"
+              "scraped_at_utc": "2026-12-22T23:36:00.939093+00:00"
             }
           },
           {
-            "sim_to_centroid": 0.8506801724433899,
+            "sim_to_centroid": 0.8300409317016602,
             "article": {
-              "title": "Zelensky: “Abbiamo colpito il primo obiettivo militare con un nostro missile balistico”",
-              "url": "https://www.repubblica.it/esteri/2026/12/22/diretta/guerra_ucraina_russia_news_oggi-425816814/",
-              "source_id": "repubblica.it",
-              "continent": "Europe South",
+              "title": "First Ukrainian-made missile used to strike Russian target",
+              "url": "https://www.abc.net.au/news/2026-12-23/first-ukrainian-ballistic-missile-used-to-strike-russian-target/107530634",
+              "source_id": "abc.net.au",
+              "continent": "Oceania",
               "published_at": null,
-              "scraped_at_utc": "2026-12-22T14:41:12.370300+00:00"
+              "scraped_at_utc": "2026-12-22T23:38:05.037688+00:00"
             }
           },
           {
-            "sim_to_centroid": 0.8472379446029663,
-            "article": {
-              "title": "Ukraine reports first successful strike with FP-7 ballistic missile [VIDEO]",
-              "url": "https://www.azernews.az/region/269704.html",
-              "source_id": "azernews.az",
-              "continent": "Europe East",
-              "published_at": null,
-              "scraped_at_utc": "2026-12-22T14:44:08.701362+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.8238167762756348,
-            "article": {
-              "title": "Oekraïne voert eerste succesvolle aanval uit met zelfgeproduceerde raket",
-              "url": "https://www.rtl.nl/nieuws/buitenland/artikel/5671959/oekraine-voert-eerste-succesvolle-aanval-uit-met-nieuwe-raket",
-              "source_id": "rtl.nl",
-              "continent": "Europe North",
-              "published_at": null,
-              "scraped_at_utc": "2026-12-22T14:40:04.863331+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.8173511028289795,
-            "article": {
-              "title": "Зеленский заявил, что Украина впервые успешно поразила цель собственной баллистической ракетой FP-7. Ее разрабатывают с 2025 года",
-              "url": "https://meduza.io/news/2026/12/22/zelenskiy-zayavil-chto-ukraina-vpervye-uspeshno-porazila-tsel-sobstvennoy-ballisticheskoy-raketoy-fp-7",
-              "source_id": "meduza.io",
-              "continent": "Europe East",
-              "published_at": null,
-              "scraped_at_utc": "2026-12-22T14:43:37.318936+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.8126944303512573,
+            "sim_to_centroid": 0.8164951205253601,
             "article": {
               "title": "Ukraine’s own ballistic missile scores first combat hit",
               "url": "https://www.thetimes.com/world/russia-ukraine-war/article/ukraine-domestic-fp7-ballistic-missile-russia-strike-rn073f0xb",
               "source_id": "thetimes.com",
               "continent": "Europe North",
               "published_at": null,
-              "scraped_at_utc": "2026-12-22T14:39:55.609203+00:00"
+              "scraped_at_utc": "2026-12-22T23:35:58.164795+00:00"
             }
           },
           {
-            "sim_to_centroid": 0.8076324462890625,
+            "sim_to_centroid": 0.8044003248214722,
             "article": {
-              "title": "泽连斯基称乌国产弹道导弹首次成功打击俄军事目标",
-              "url": "https://www.xinhuanet.com/20261222/f74ace1d40a24331a345f4bad47ebb4e/c.html",
-              "source_id": "xinhuanet.com",
+              "title": "स्वदेशी मिसाइल से यूक्रेन ने रूस पर बोला हमला, जेलेंस्की ने जारी किया वीडियो; बोले- सफल हुआ प्रहार",
+              "url": "https://www.jagran.com/world/other-ukraine-claims-successful-attack-on-russia-using-its-domestically-produced-fp-7-ballistic-missile-40478027.html",
+              "source_id": "jagran.com",
+              "continent": "South Asia",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-22T23:41:14.611624+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.8005810976028442,
+            "article": {
+              "title": "澤連斯基稱首次以烏克蘭自製彈道導彈成功打擊俄羅斯目標",
+              "url": "https://www.singtaousa.com/2026/12/22/news/world/zelenskyy-claims-first-successful-strike-on-a-russian-target-using-a-ukrainian-ballistic-missile/",
+              "source_id": "singtaousa.com",
               "continent": "China",
               "published_at": null,
-              "scraped_at_utc": "2026-12-22T14:45:42.018579+00:00"
+              "scraped_at_utc": "2026-12-22T23:41:02.903519+00:00"
             }
           },
           {
-            "sim_to_centroid": 0.7165741324424744,
+            "sim_to_centroid": 0.7846726775169373,
             "article": {
-              "title": "1 uur geleden • Buitenland Zelensky: 'Nieuwe Oekraïense gronddoelraket treft doel in Rusland'",
-              "url": "https://nos.nl/artikel/2645001-zelensky-nieuwe-oekraiense-gronddoelraket-treft-doel-in-rusland",
-              "source_id": "nos.nl",
-              "continent": "Europe North",
+              "title": "國際 烏克蘭：FP-7彈道飛彈首度成功打擊俄羅斯目標",
+              "url": "https://www.cna.com.tw/news/aopl/202612230004.aspx",
+              "source_id": "cna.com.tw",
+              "continent": "East Asia",
               "published_at": null,
-              "scraped_at_utc": "2026-12-22T14:40:01.242174+00:00"
-            }
-          }
-        ]
-      },
-      {
-        "score": 54.552718508194324,
-        "size": 20,
-        "n_sources": 17,
-        "n_continents": 5,
-        "continents": [
-          "Europe North",
-          "Europe South",
-          "Middle East",
-          "North America",
-          "Oceania"
-        ],
-        "coherence": 0.8113032579421997,
-        "title": "Trump and Israel’s Eisenkot set to meet for their first face-to-face talks",
-        "central_article": {
-          "title": "Trump and Israel’s Eisenkot set to meet for their first face-to-face talks",
-          "url": "https://www.theglobeandmail.com/world/us-politics/article-trump-israel-eisenkot-meeting-discuss-iran-gaza/",
-          "source_id": "theglobeandmail.com",
-          "continent": "North America",
-          "published_at": null,
-          "scraped_at_utc": "2026-12-22T14:42:15.421245+00:00"
-        },
-        "members": [
-          {
-            "sim_to_centroid": 0.9150349497795105,
-            "article": {
-              "title": "Trump and Israel’s Eisenkot set to meet for their first face-to-face talks",
-              "url": "https://www.theglobeandmail.com/world/us-politics/article-trump-israel-eisenkot-meeting-discuss-iran-gaza/",
-              "source_id": "theglobeandmail.com",
-              "continent": "North America",
-              "published_at": null,
-              "scraped_at_utc": "2026-12-22T14:42:15.421245+00:00"
+              "scraped_at_utc": "2026-12-22T23:42:27.697190+00:00"
             }
           },
           {
-            "sim_to_centroid": 0.9053929448127747,
+            "sim_to_centroid": 0.7845583558082581,
             "article": {
-              "title": "Trump to meet Israel’s Eisenkot in Florida: What to expect",
-              "url": "https://www.aljazeera.com/news/2026/12/22/trump-to-meet-israels-eisenkot-in-florida-what-to-expect",
-              "source_id": "aljazeera.com",
-              "continent": "Middle East",
+              "title": "Зеленский заявил, что Украина впервые успешно поразила цель собственной баллистической ракетой FP-7. Ее разрабатывают с 2025 года",
+              "url": "https://meduza.io/news/2026/12/22/zelenskiy-zayavil-chto-ukraina-vpervye-uspeshno-porazila-tsel-sobstvennoy-ballisticheskoy-raketoy-fp-7",
+              "source_id": "meduza.io",
+              "continent": "Europe East",
               "published_at": null,
-              "scraped_at_utc": "2026-12-22T14:42:29.553168+00:00"
+              "scraped_at_utc": "2026-12-22T23:39:03.234226+00:00"
             }
           },
           {
-            "sim_to_centroid": 0.9002147912979126,
+            "sim_to_centroid": 0.7305752038955688,
             "article": {
-              "title": "Israel's Eisenkot to meet Trump for first time, seeking reset in ties after Netanyahu",
-              "url": "https://www.france24.com/en/middle-east/20261222-israel-s-eisenkot-to-meet-trump-for-first-time-seeking-reset-in-ties-after-netanyahu",
-              "source_id": "france24.com",
-              "continent": "Europe South",
+              "title": "Zelensky: Working to build medium-range missile",
+              "url": "https://www.azernews.az/region/269709.html",
+              "source_id": "azernews.az",
+              "continent": "Europe East",
               "published_at": null,
-              "scraped_at_utc": "2026-12-22T14:40:56.970726+00:00"
+              "scraped_at_utc": "2026-12-22T23:39:30.109507+00:00"
             }
           },
           {
-            "sim_to_centroid": 0.8820849061012268,
+            "sim_to_centroid": 0.68804532289505,
             "article": {
-              "title": "Besuch in Mar-a-Lago: Israels neuer Premier Eisenkot trifft Trump",
-              "url": "https://www.tagesschau.de/ausland/amerika/eisenkot-antrittsbesuch-bei-trump-100.html",
-              "source_id": "tagesschau.de",
-              "continent": "Europe North",
-              "published_at": null,
-              "scraped_at_utc": "2026-12-22T14:40:08.992843+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.870191752910614,
-            "article": {
-              "title": "Trump to meet Israel's Eisenkot as Iran war and rebuild of Gaza hang in balance",
-              "url": "https://www.thenationalnews.com/news/us/2026/12/22/trump-to-meet-israels-new-prime-minister-eisenkot-as-iran-war-and-gaza-reconstruction-hang-in-balance/",
-              "source_id": "thenationalnews.com",
-              "continent": "Middle East",
-              "published_at": null,
-              "scraped_at_utc": "2026-12-22T14:42:31.048485+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.8644728660583496,
-            "article": {
-              "title": "Midden-Oosten Nieuwe Israëlische premier Eisenkot straks voor het eerst op bezoek bij Trump: Iran staat bovenaan de agenda",
-              "url": "https://www.vrt.be/vrtnws/nl/2026/12/22/nieuwe-israelische-premier-gadi-eisenkot-brengt-bezoek-aan-trump/",
-              "source_id": "vrt.be",
-              "continent": "Europe South",
-              "published_at": null,
-              "scraped_at_utc": "2026-12-22T14:41:00.262815+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.8558242321014404,
-            "article": {
-              "title": "Pro Artikel Ein Neustart? Was vom Treffen zwischen US-Präsident Trump und Israels Ministerpräsident Eisenkot zu erwarten ist",
-              "url": "https://www.nzz.ch/international/ein-neustart-was-vom-treffen-zwischen-us-praesident-trump-und-israels-premier-eisenkot-zu-erwarten-ist-ld.10098730",
-              "source_id": "nzz.ch",
-              "continent": "Europe South",
-              "published_at": null,
-              "scraped_at_utc": "2026-12-22T14:40:28.749350+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.821226954460144,
-            "article": {
-              "title": "Deadly Israeli attacks on Gaza surge as Eisenkot set to meet Trump in US",
-              "url": "https://www.aljazeera.com/news/2026/12/22/deadly-israeli-attacks-on-gaza-surge-as-eisenkot-set-to-meet-trump-in-us",
-              "source_id": "aljazeera.com",
-              "continent": "Middle East",
-              "published_at": null,
-              "scraped_at_utc": "2026-12-22T14:42:29.553168+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.81967693567276,
-            "article": {
-              "title": "What to Expect From Trump’s First Meeting With Israel’s New Prime Minister",
-              "url": "https://time.com/article/2026/12/21/what-to-expect-from-trump-s-first-meeting-with-israel-s-new-prime-minister/",
-              "source_id": "time.com",
-              "continent": "North America",
-              "published_at": null,
-              "scraped_at_utc": "2026-12-22T14:45:32.254670+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.7972012758255005,
-            "article": {
-              "title": "President Donald Trump due to meet with new Israeli leader in Florida, and other Mideast news",
-              "url": "https://www.chicagotribune.com/2026/12/22/donald-trump-gadi-eisenkot-mideast-news/",
-              "source_id": "chicagotribune.com",
-              "continent": "North America",
-              "published_at": null,
-              "scraped_at_utc": "2026-12-22T14:45:30.608760+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.7932381629943848,
-            "article": {
-              "title": "Last-minute meeting for Israel's new leader and Donald Trump",
-              "url": "https://www.abc.net.au/news/2026-12-22/eisenkot-trump-meeting-explainer/107525590",
-              "source_id": "abc.net.au",
-              "continent": "Oceania",
-              "published_at": null,
-              "scraped_at_utc": "2026-12-22T14:42:16.685475+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.7907521724700928,
-            "article": {
-              "title": "Efter et 'problematisk forhold'. Nu skal Trump stå ansigt til ansigt med Israels nye leder",
-              "url": "https://www.dr.dk/nyheder/udland/efter-et-problematisk-forhold-nu-skal-trump-staa-ansigt-til-ansigt-israels-nye-leder",
+              "title": "Russiske missilangreb rammer boliger i Kyiv og dræber mindst én",
+              "url": "https://www.dr.dk/nyheder/seneste/russiske-missilangreb-rammer-boliger-i-kyiv-og-draeber-mindst-en",
               "source_id": "dr.dk",
               "continent": "Europe North",
               "published_at": null,
-              "scraped_at_utc": "2026-12-22T14:40:42.633609+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.7781758904457092,
-            "article": {
-              "title": "Trump empfängt Eisenkot: Stimmt die Chemie?",
-              "url": "https://www.zdfheute.de/politik/ausland/trump-eisenkot-treffen-chemie-100.html",
-              "source_id": "zdfheute.de",
-              "continent": "Europe North",
-              "published_at": null,
-              "scraped_at_utc": "2026-12-22T14:40:24.907147+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.7719709873199463,
-            "article": {
-              "title": "Funke Mediengruppe Viele heikle Fragen Trump trifft Eisenkot in Florida: Worum geht es beim ersten Treffen?",
-              "url": "https://www.abendblatt.de/politik/article414010988/trump-trifft-eisenkot-in-florida-worum-geht-es-beim-ersten-treffen.html",
-              "source_id": "abendblatt.de",
-              "continent": "Europe North",
-              "published_at": null,
-              "scraped_at_utc": "2026-12-22T14:40:26.664074+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.7647335529327393,
-            "article": {
-              "title": "Six issues set to dominate the first Trump-Eisenkot meeting",
-              "url": "https://www.newarab.com/analysis/six-issues-set-dominate-first-trump-eisenkot-meeting",
-              "source_id": "newarab.com",
-              "continent": "Middle East",
-              "published_at": null,
-              "scraped_at_utc": "2026-12-22T14:42:47.358824+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.7606644630432129,
-            "article": {
-              "title": "Eisenkot lands in Florida, Netanyahu says 'critical window' to stop Iran regime is closing",
-              "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919021",
-              "source_id": "jpost.com",
-              "continent": "Middle East",
-              "published_at": null,
-              "scraped_at_utc": "2026-12-22T14:42:32.507727+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.747829794883728,
-            "article": {
-              "title": "غزة على طاولة ترامب وآيزنكوت... انسحاب إسرائيلي أم حدود جديدة؟",
-              "url": "https://www.annahar.com/arab-world/north-africa/377130/يزينكوت-يهاتف-السيسي-تحركات-مكثقة-وملات-غير-مؤكدة-بشأن-غزة",
-              "source_id": "annahar.com",
-              "continent": "Middle East",
-              "published_at": null,
-              "scraped_at_utc": "2026-12-22T14:42:53.154862+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.7448712587356567,
-            "article": {
-              "title": "Reporter's Notebook: En route to Mar-a-Lago, Eisenkot faces a test Netanyahu knows all too well",
-              "url": "https://www.jpost.com/israel-news/article-918989",
-              "source_id": "jpost.com",
-              "continent": "Middle East",
-              "published_at": null,
-              "scraped_at_utc": "2026-12-22T14:42:32.507727+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.7232460975646973,
-            "article": {
-              "title": "Die neuesten Entwicklungen : Machtwechsel in Israel: Eisenkot und die Polizei warnen vor weiterer Eskalation",
-              "url": "https://www.nzz.ch/international/machtwechsel-in-israel-die-neuesten-entwicklungen-ld.10098411",
-              "source_id": "nzz.ch",
-              "continent": "Europe South",
-              "published_at": null,
-              "scraped_at_utc": "2026-12-22T14:40:28.749350+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.7192615270614624,
-            "article": {
-              "title": "Israeli PM vows ‘no compromise’ on Iran before Trump meeting",
-              "url": "https://www.thetimes.com/world/middle-east/article/gadi-eisenkot-trump-meeting-iran-netanyahu-s89pczp0q",
-              "source_id": "thetimes.com",
-              "continent": "Europe North",
-              "published_at": null,
-              "scraped_at_utc": "2026-12-22T14:39:55.609203+00:00"
+              "scraped_at_utc": "2026-12-22T23:36:39.642049+00:00"
             }
           }
         ]
       },
       {
-        "score": 39.146013443193134,
-        "size": 14,
-        "n_sources": 11,
-        "n_continents": 6,
-        "continents": [
-          "China",
-          "East Asia",
-          "Europe North",
-          "Oceania",
-          "South America",
-          "South Asia"
-        ],
-        "coherence": 0.795528769493103,
-        "title": "China threatens ‘countermeasures’ over US chip export restrictions",
-        "central_article": {
-          "title": "China threatens ‘countermeasures’ over US chip export restrictions",
-          "url": "https://www.smh.com.au/world/north-america/china-threatens-countermeasures-over-us-chip-export-restrictions-20261223-p61ocs.html",
-          "source_id": "smh.com.au",
-          "continent": "Oceania",
-          "published_at": null,
-          "scraped_at_utc": "2026-12-22T14:42:19.810278+00:00"
-        },
-        "members": [
-          {
-            "sim_to_centroid": 0.8787565231323242,
-            "article": {
-              "title": "China threatens ‘countermeasures’ over US chip export restrictions",
-              "url": "https://www.smh.com.au/world/north-america/china-threatens-countermeasures-over-us-chip-export-restrictions-20261223-p61ocs.html",
-              "source_id": "smh.com.au",
-              "continent": "Oceania",
-              "published_at": null,
-              "scraped_at_utc": "2026-12-22T14:42:19.810278+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.8658927083015442,
-            "article": {
-              "title": "China vows measures against US laws to restrict AI chip exports",
-              "url": "https://www.bbc.com/news/articles/cqp88nw0nxyyo",
-              "source_id": "bbc.com",
-              "continent": "Europe North",
-              "published_at": null,
-              "scraped_at_utc": "2026-12-22T14:39:52.780738+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.8177146315574646,
-            "article": {
-              "title": "US Congress passes sweeping controls on chip exports to China",
-              "url": "https://asia.nikkei.com/politics/international-relations/us-congress-passes-sweeping-controls-on-chip-exports-to-china",
-              "source_id": "asia.nikkei.com",
-              "continent": "East Asia",
-              "published_at": null,
-              "scraped_at_utc": "2026-12-22T14:46:27.704419+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.8153471946716309,
-            "article": {
-              "title": "Escándalo de Nvidia: el Congreso de EE.UU. aprueba restricciones a la exportación de chips de IA y China amenaza con represalias",
-              "url": "https://www.bbc.com/mundo/articles/cjn55zxkegr9o",
-              "source_id": "bbc.com",
-              "continent": "Europe North",
-              "published_at": null,
-              "scraped_at_utc": "2026-12-22T14:41:17.614319+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.810779333114624,
-            "article": {
-              "title": "China threatens countermeasures over US chip Bill, but analysts say Beijing may bide its time",
-              "url": "https://www.straitstimes.com/asia/china-threatens-countermeasures-over-us-chip-bill-but-analysts-say-beijing-may-bide-its-time?ref=top-stories",
-              "source_id": "straitstimes.com",
-              "continent": "East Asia",
-              "published_at": null,
-              "scraped_at_utc": "2026-12-22T14:47:13.775771+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.793725311756134,
-            "article": {
-              "title": "China acusa a EE. UU. de socavar el comercio mundial con nuevas restricciones a los chips",
-              "url": "https://www.elespectador.com/mundo/mas-paises/china-acusa-a-ee-uu-de-socavar-el-comercio-mundial-con-nuevas-restricciones-a-los-chips/",
-              "source_id": "elespectador.com",
-              "continent": "South America",
-              "published_at": null,
-              "scraped_at_utc": "2026-12-22T14:41:53.018720+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.7894120216369629,
-            "article": {
-              "title": "China vows countermeasures after U.S. Congress passes export control legislation",
-              "url": "https://en.people.cn/n3/2026/1222/c90000-20531854.html",
-              "source_id": "en.people.cn",
-              "continent": "China",
-              "published_at": null,
-              "scraped_at_utc": "2026-12-22T14:45:36.705603+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.7855950593948364,
-            "article": {
-              "title": "Câmara dos EUA aprova restrição de venda de chips a China, e país reage: 'frenesi de obstáculos'",
-              "url": "https://oglobo.globo.com/economia/tecnologia/noticia/2026/12/22/camara-dos-eua-aprova-restricao-de-venda-de-chips-a-china-e-pais-reage-frenesi-de-obstaculos.ghtml",
-              "source_id": "oglobo.globo.com",
-              "continent": "South America",
-              "published_at": null,
-              "scraped_at_utc": "2026-12-22T14:41:45.775600+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.7761342525482178,
-            "article": {
-              "title": "In emphatic rebuke to Trump, House votes 331-0 to stop advanced US AI chips from reaching China",
-              "url": "https://www.independent.co.uk/news/world/americas/us-politics/house-nvidia-chip-export-china-b3106845.html",
-              "source_id": "independent.co.uk",
-              "continent": "Europe North",
-              "published_at": null,
-              "scraped_at_utc": "2026-12-22T14:39:54.128087+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.7734617590904236,
-            "article": {
-              "title": "Exportbeperkingen China dreigt met tegenmaatregelen na aannemen Match Act China zint op tegenmaatregelen als nieuwe Amerikaanse regels voor de uitvoer van chiptechnologie naar China van kracht worden. Beijing heeft verschillende instrumenten om terug te slaan.",
-              "url": "https://www.nrc.nl/nieuws/2026/12/22/china-dreigt-met-tegenmaatregelen-na-aannemen-match-act-a4944434",
-              "source_id": "nrc.nl",
-              "continent": "Europe North",
-              "published_at": null,
-              "scraped_at_utc": "2026-12-22T14:40:02.924317+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.765311598777771,
-            "article": {
-              "title": "China y la UE cuestionan nuevos controles de EE.UU. a los chips de IA: \"Introduciría medidas extraterritoriales\"",
-              "url": "https://www.emol.com/noticias/Internacional/2026/12/22/1220649/china-ue-eeuu-chips-ia.html",
-              "source_id": "emol.com",
-              "continent": "South America",
-              "published_at": null,
-              "scraped_at_utc": "2026-12-22T14:41:41.089071+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.7596608996391296,
-            "article": {
-              "title": "US China AI Chip",
-              "url": "https://www.bhaskar.com/g/international/news/us-senate-bill-ai-chips-export-control-china-tracking-policy-140051274.html",
-              "source_id": "bhaskar.com",
-              "continent": "South Asia",
-              "published_at": null,
-              "scraped_at_utc": "2026-12-22T14:46:01.449065+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.7549449801445007,
-            "article": {
-              "title": "Asian tech stocks slump as US passes AI chip export control bill",
-              "url": "https://asia.nikkei.com/business/markets/asian-tech-stocks-slump-as-us-passes-ai-chip-export-control-bill",
-              "source_id": "asia.nikkei.com",
-              "continent": "East Asia",
-              "published_at": null,
-              "scraped_at_utc": "2026-12-22T14:46:27.704419+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.7506651878356934,
-            "article": {
-              "title": "US chip crackdown tests China trade truce ahead of Jan. 10 deadline",
-              "url": "https://asia.nikkei.com/politics/international-relations/us-china-tensions/us-chip-crackdown-tests-china-trade-truce-ahead-of-jan.-10-deadline",
-              "source_id": "asia.nikkei.com",
-              "continent": "East Asia",
-              "published_at": null,
-              "scraped_at_utc": "2026-12-22T14:46:27.704419+00:00"
-            }
-          }
-        ]
-      },
-      {
-        "score": 35.80112495059222,
+        "score": 31.93768471191724,
         "size": 9,
         "n_sources": 9,
         "n_continents": 5,
         "continents": [
           "Europe East",
           "Europe North",
-          "Europe South",
           "Middle East",
-          "Oceania"
+          "North America",
+          "South America"
         ],
-        "coherence": 0.8542633652687073,
-        "title": "Death toll in Serbia blasts rises to 20 as Russia denies involvement",
+        "coherence": 0.8314248323440552,
+        "title": "Estados Unidos realizam exercícios militares perto de Cuba em meio à tensão crescente com Havana",
         "central_article": {
-          "title": "Death toll in Serbia blasts rises to 20 as Russia denies involvement",
-          "url": "https://www.aljazeera.com/news/2026/12/22/death-toll-in-serbia-blasts-rises-to-20-as-russia-denies-involvement",
-          "source_id": "aljazeera.com",
-          "continent": "Middle East",
+          "title": "Estados Unidos realizam exercícios militares perto de Cuba em meio à tensão crescente com Havana",
+          "url": "https://oglobo.globo.com/mundo/noticia/2026/12/22/eua-realizam-exercicios-militares-perto-de-cuba-em-meio-a-escalada-de-tensoes-com-havana.ghtml",
+          "source_id": "oglobo.globo.com",
+          "continent": "South America",
           "published_at": null,
-          "scraped_at_utc": "2026-12-22T14:42:29.553168+00:00"
+          "scraped_at_utc": "2026-12-22T23:37:34.003250+00:00"
         },
         "members": [
           {
-            "sim_to_centroid": 0.9282464981079102,
+            "sim_to_centroid": 0.9253312349319458,
             "article": {
-              "title": "Death toll in Serbia blasts rises to 20 as Russia denies involvement",
-              "url": "https://www.aljazeera.com/news/2026/12/22/death-toll-in-serbia-blasts-rises-to-20-as-russia-denies-involvement",
+              "title": "Estados Unidos realizam exercícios militares perto de Cuba em meio à tensão crescente com Havana",
+              "url": "https://oglobo.globo.com/mundo/noticia/2026/12/22/eua-realizam-exercicios-militares-perto-de-cuba-em-meio-a-escalada-de-tensoes-com-havana.ghtml",
+              "source_id": "oglobo.globo.com",
+              "continent": "South America",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-22T23:37:34.003250+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.9167290329933167,
+            "article": {
+              "title": "EE.UU. realiza ejercicios militares cerca de Cuba en medio de tensiones",
+              "url": "https://www.emol.com/noticias/Internacional/2026/12/22/1220737/eeuu-ejercicios-militares-cuba-tensiones.html",
+              "source_id": "emol.com",
+              "continent": "South America",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-22T23:37:28.466382+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.893332839012146,
+            "article": {
+              "title": "US holds military drills near Cuba as Trump heaps pressure on Havana",
+              "url": "https://www.euronews.com/2026/12/22/us-holds-military-drills-near-cuba-as-trump-continues-to-heap-pressure-on-havana",
+              "source_id": "euronews.com",
+              "continent": "Europe North",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-22T23:36:00.939093+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.8527325391769409,
+            "article": {
+              "title": "واشنطن تجري مناورات قرب كوبا وسط تهديدات بالتدخل العسكري",
+              "url": "https://www.aljazeera.net/news/2026/12/22/%d9%88%d8%a7%d8%b4%d9%86%d8%b7%d9%86-%d8%aa%d8%ac%d8%b1%d9%8a-%d9%85%d9%86%d8%a7%d9%88%d8%b1%d8%a7%d8%aa-%d9%82%d8%b1%d8%a8-%d9%83%d9%88%d8%a8%d8%a7-%d9%88%d8%b3%d8%b7",
+              "source_id": "aljazeera.net",
+              "continent": "Middle East",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-22T23:38:21.849803+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.8393201231956482,
+            "article": {
+              "title": "“На Кубе может произойти нечто очень драматичное“: США начали военные учения у острова",
+              "url": "https://tengrinews.kz/world_news/na-kube-proyzoyti-nechto-ochen-dramatichnoe-ssha-nachali-615831/",
+              "source_id": "tengrinews.kz",
+              "continent": "Europe East",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-22T23:39:25.019475+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.7946434020996094,
+            "article": {
+              "title": "Mundo EE. UU. realiza ejercicios militares cerca de Cuba",
+              "url": "https://www.crhoy.com/mundo/ee-uu-realiza-ejercicios-militares-cerca-de-cuba/",
+              "source_id": "crhoy.com",
+              "continent": "North America",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-22T23:37:20.399543+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.777141273021698,
+            "article": {
+              "title": "US-Manöver vor Kuba: Gibt Trump grünes Licht für Invasion?",
+              "url": "https://www.diepresse.com/41571187/us-manoever-vor-kuba-gibt-trump-gruenes-licht-fuer-invasion",
+              "source_id": "diepresse.com",
+              "continent": "Europe North",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-22T23:36:19.572485+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.7569805979728699,
+            "article": {
+              "title": "The New York Times: USA tager konkrete skridt i retning af en militæraktion",
+              "url": "https://politiken.dk/internationalt/art10679188/USA-tager-konkrete-skridt-i-retning-af-en-milit%C3%A6raktion",
+              "source_id": "politiken.dk",
+              "continent": "Europe North",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-22T23:36:28.815928+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.7266126871109009,
+            "article": {
+              "title": "Rubio promete un cambio \"inevitable\" en Cuba en plena escalada militar de EE UU en el Caribe",
+              "url": "https://www.14ymedio.com/cuba/rubio-promete-cambio-inevitable-cuba-escalada-militar-ee-uu-caribe_1_1134861.html",
+              "source_id": "14ymedio.com",
+              "continent": "North America",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-22T23:37:13.551348+00:00"
+            }
+          }
+        ]
+      },
+      {
+        "score": 22.647829298681035,
+        "size": 8,
+        "n_sources": 8,
+        "n_continents": 4,
+        "continents": [
+          "Europe East",
+          "Europe North",
+          "Europe South",
+          "Middle East"
+        ],
+        "coherence": 0.8308656215667725,
+        "title": "Merz rejects joint review of possible AfD ban",
+        "central_article": {
+          "title": "Merz rejects joint review of possible AfD ban",
+          "url": "https://www.azernews.az/region/269710.html",
+          "source_id": "azernews.az",
+          "continent": "Europe East",
+          "published_at": null,
+          "scraped_at_utc": "2026-12-22T23:39:30.109507+00:00"
+        },
+        "members": [
+          {
+            "sim_to_centroid": 0.9079769849777222,
+            "article": {
+              "title": "Merz rejects joint review of possible AfD ban",
+              "url": "https://www.azernews.az/region/269710.html",
+              "source_id": "azernews.az",
+              "continent": "Europe East",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-22T23:39:30.109507+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.8811488747596741,
+            "article": {
+              "title": "Merz refuses to join German states’ push for AfD ban",
+              "url": "https://www.rt.com/news/650468-merz-refuse-push-ban-afd/",
+              "source_id": "rt.com",
+              "continent": "Europe East",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-22T23:39:09.104297+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.8684947490692139,
+            "article": {
+              "title": "Merz keert zich tegen onderzoek naar verbod van extreemrechtse AfD",
+              "url": "https://fd.nl/politiek/1623463/merz-keert-zich-tegen-onderzoek-naar-verbod-van-extreemrechtse-afd",
+              "source_id": "fd.nl",
+              "continent": "Europe North",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-22T23:36:08.956572+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.8578034043312073,
+            "article": {
+              "title": "Absage an Prüfung von AfD-Verbotsverfahren: Kritik an Kanzler Merz",
+              "url": "https://www.tagesschau.de/inland/innenpolitik/afd-verbotsverfahren-merz-kritik-100.html",
+              "source_id": "tagesschau.de",
+              "continent": "Europe North",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-22T23:36:11.195438+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.8156163096427917,
+            "article": {
+              "title": "Duitsland \"Compleet onbegrijpelijk\": bondskanselier Merz blokkeert werkgroep over mogelijk verbod op AfD in Duitsland",
+              "url": "https://www.vrt.be/vrtnws/nl/2026/12/22/merz-blokkeert-onderzoek-naar-mogelijk-afd-verbod-in-duitsland/",
+              "source_id": "vrt.be",
+              "continent": "Europe South",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-22T23:36:54.822697+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.7967610359191895,
+            "article": {
+              "title": "Funke Mediengruppe AfD-Verbotsverfahren Merz schließt Bund-Länder-Arbeitsgruppe zur Prüfung von AfD-Verbot aus",
+              "url": "https://www.abendblatt.de/politik/article414010662/merz-schliesst-bund-laender-arbeitsgruppe-zur-pruefung-von-afd-verbot-aus.html",
+              "source_id": "abendblatt.de",
+              "continent": "Europe North",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-22T23:36:23.033980+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.7690402269363403,
+            "article": {
+              "title": "Мерц отклонил предложение земель Германии создать рабочую группу по вопросу о запрете АдГ 22 декабря",
+              "url": "https://novayagazeta.eu/articles/2026/12/22/merts-otklonil-predlozhenie-zemel-germanii-sozdat-rabochuiu-gruppu-po-voprosu-o-zaprete-adg-news",
+              "source_id": "novayagazeta.eu",
+              "continent": "Europe East",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-22T23:39:04.863008+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.7500830888748169,
+            "article": {
+              "title": "Germany's Merz slams AfD remigration plans as 'ethnic cleansing'",
+              "url": "https://www.newarab.com/news/germanys-merz-slams-afd-remigration-plans-ethnic-cleansing",
+              "source_id": "newarab.com",
+              "continent": "Middle East",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-22T23:38:32.042121+00:00"
+            }
+          }
+        ]
+      },
+      {
+        "score": 19.650564309383473,
+        "size": 6,
+        "n_sources": 6,
+        "n_continents": 4,
+        "continents": [
+          "China",
+          "Europe North",
+          "Middle East",
+          "South America"
+        ],
+        "coherence": 0.8600104451179504,
+        "title": "At least 23 killed in new El Nino-fuelled landslide in Peru",
+        "central_article": {
+          "title": "At least 23 killed in new El Nino-fuelled landslide in Peru",
+          "url": "https://www.scmp.com/news/world/americas/article/3379043/least-23-killed-new-el-nino-fuelled-landslide-peru?module=top_story&pgtype=homepage",
+          "source_id": "scmp.com",
+          "continent": "China",
+          "published_at": null,
+          "scraped_at_utc": "2026-12-22T23:40:48.934613+00:00"
+        },
+        "members": [
+          {
+            "sim_to_centroid": 0.9312667846679688,
+            "article": {
+              "title": "At least 23 killed in new El Nino-fuelled landslide in Peru",
+              "url": "https://www.scmp.com/news/world/americas/article/3379043/least-23-killed-new-el-nino-fuelled-landslide-peru?module=top_story&pgtype=homepage",
+              "source_id": "scmp.com",
+              "continent": "China",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-22T23:40:48.934613+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.9234057664871216,
+            "article": {
+              "title": "New Peru mudslide linked to El Niño leaves at least 23 dead",
+              "url": "https://www.euronews.com/2026/12/22/new-peru-mudslide-linked-to-el-nino-leaves-at-least-23-dead",
+              "source_id": "euronews.com",
+              "continent": "Europe North",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-22T23:36:00.939093+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.890833854675293,
+            "article": {
+              "title": "At least 23 killed after a landslide in Peru sweeps vehicles into a river",
+              "url": "https://www.aljazeera.com/news/2026/12/22/at-least-23-killed-after-a-landslide-in-peru-sweeps-vehicles-into-a-river",
               "source_id": "aljazeera.com",
               "continent": "Middle East",
               "published_at": null,
-              "scraped_at_utc": "2026-12-22T14:42:29.553168+00:00"
+              "scraped_at_utc": "2026-12-22T23:38:16.958699+00:00"
             }
           },
           {
-            "sim_to_centroid": 0.9163175821304321,
+            "sim_to_centroid": 0.8763654232025146,
             "article": {
-              "title": "Serbia blast death toll climbs to 20, as Russia continues to deny involvement",
-              "url": "https://www.abc.net.au/news/2026-12-23/serbia-blast-russian-involvement/107530198",
-              "source_id": "abc.net.au",
-              "continent": "Oceania",
+              "title": "Novo deslizamento no Peru mata pelo menos 23, cinco dias depois de tragédia semelhante",
+              "url": "https://www1.folha.uol.com.br/mundo/2026/12/novo-deslizamento-no-peru-mata-ao-menos-23-cinco-dias-apos-tragedia-semelhante.shtml",
+              "source_id": "folha.uol.com.br",
+              "continent": "South America",
               "published_at": null,
-              "scraped_at_utc": "2026-12-22T14:42:16.685475+00:00"
+              "scraped_at_utc": "2026-12-22T23:37:31.101858+00:00"
             }
           },
           {
-            "sim_to_centroid": 0.9125908613204956,
+            "sim_to_centroid": 0.7755850553512573,
+            "article": {
+              "title": "Huaico en Puno de gran magnitud arrastra vehículos y deja al menos 23 fallecidos y desaparecidos",
+              "url": "https://elcomercio.pe/peru/puno/puno-huaico-de-gran-magnitud-en-san-gaban-arrastra-buses-y-combis-y-deja-muertos-y-desaparecidos-ultimas-noticia/",
+              "source_id": "elcomercio.pe",
+              "continent": "South America",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-22T23:37:37.964865+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.762605607509613,
+            "article": {
+              "title": "Al menos 48 muertos en Perú por dos deslizamientos de tierra en 5 días tras fuertes lluvias vinculadas con El Niño",
+              "url": "https://www.bbc.com/mundo/articles/c9e88vzlk72go",
+              "source_id": "bbc.com",
+              "continent": "Europe North",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-22T23:37:11.245981+00:00"
+            }
+          }
+        ]
+      },
+      {
+        "score": 17.817173749937634,
+        "size": 8,
+        "n_sources": 8,
+        "n_continents": 3,
+        "continents": [
+          "East Asia",
+          "Europe East",
+          "Europe North"
+        ],
+        "coherence": 0.8404217958450317,
+        "title": "Serbia blast death toll rises to 20 as Russia continues to deny involvement",
+        "central_article": {
+          "title": "Serbia blast death toll rises to 20 as Russia continues to deny involvement",
+          "url": "https://www.bbc.com/news/articles/cm5yy961lk41o",
+          "source_id": "bbc.com",
+          "continent": "Europe North",
+          "published_at": null,
+          "scraped_at_utc": "2026-12-22T23:35:55.279069+00:00"
+        },
+        "members": [
+          {
+            "sim_to_centroid": 0.9015913605690002,
+            "article": {
+              "title": "Serbia blast death toll rises to 20 as Russia continues to deny involvement",
+              "url": "https://www.bbc.com/news/articles/cm5yy961lk41o",
+              "source_id": "bbc.com",
+              "continent": "Europe North",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-22T23:35:55.279069+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.8911457061767578,
             "article": {
               "title": "Kremlin Denies Role in Serbia Explosives Blast as Death Toll Rises to 20",
               "url": "https://www.themoscowtimes.com/2026/12/22/kremlin-denies-role-in-serbia-explosives-blast-as-death-toll-rises-to-20-a812595",
               "source_id": "themoscowtimes.com",
               "continent": "Europe East",
               "published_at": null,
-              "scraped_at_utc": "2026-12-22T14:43:40.319952+00:00"
+              "scraped_at_utc": "2026-12-22T23:39:06.117774+00:00"
             }
           },
           {
-            "sim_to_centroid": 0.8816518187522888,
+            "sim_to_centroid": 0.8798516988754272,
             "article": {
               "title": "Eksplozija v srbski tovarni terjala že 20 življenj, Rusija zanika krivdo",
               "url": "https://www.delo.si/novice/svet/v-eksploziji-v-srbski-tovarni-streliva-umrlo-ze-20-ljudi-rusija-zanika-krivdo",
               "source_id": "delo.si",
               "continent": "Europe East",
               "published_at": null,
-              "scraped_at_utc": "2026-12-22T14:43:32.634051+00:00"
+              "scraped_at_utc": "2026-12-22T23:38:58.796279+00:00"
             }
           },
           {
-            "sim_to_centroid": 0.8636866807937622,
+            "sim_to_centroid": 0.8605336546897888,
             "article": {
               "title": "Death toll from Serbian explosives factory blasts climbs to 20",
               "url": "https://www.euronews.com/2026/12/22/death-toll-from-serbian-explosives-factory-blasts-climbs-to-20-interior-minister-says",
               "source_id": "euronews.com",
               "continent": "Europe North",
               "published_at": null,
-              "scraped_at_utc": "2026-12-22T14:39:58.793064+00:00"
+              "scraped_at_utc": "2026-12-22T23:36:00.939093+00:00"
             }
           },
           {
-            "sim_to_centroid": 0.8566263914108276,
-            "article": {
-              "title": "Le bilan de l’explosion d’une usine de produits explosifs en Serbie passe à 20 morts",
-              "url": "https://www.lemonde.fr/international/article/2026/12/22/le-bilan-de-l-explosion-d-une-usine-de-produits-explosifs-en-serbie-passe-a-20-morts_6824511_3210.html",
-              "source_id": "lemonde.fr",
-              "continent": "Europe South",
-              "published_at": null,
-              "scraped_at_utc": "2026-12-22T14:40:52.211263+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.7877886891365051,
+            "sim_to_centroid": 0.8177543878555298,
             "article": {
               "title": "US believes Russia behind blast of Serbian explosives factory",
               "url": "https://www.channel4.com/news/us-believes-russia-behind-blast-of-serbian-explosives-factory",
               "source_id": "channel4.com",
               "continent": "Europe North",
               "published_at": null,
-              "scraped_at_utc": "2026-12-22T14:39:57.463436+00:00"
+              "scraped_at_utc": "2026-12-22T23:35:59.719925+00:00"
             }
           },
           {
-            "sim_to_centroid": 0.771357536315918,
+            "sim_to_centroid": 0.800865650177002,
             "article": {
-              "title": "Die neuesten Entwicklungen : Explosion in Munitionsfabrik bei Belgrad: Russland dementiert Beteiligung",
-              "url": "https://www.nzz.ch/international/explosion-in-sprengstofffabrik-bei-belgrad-keine-neuen-offenen-flammen-auf-dem-gelaende-dreitaegige-staatstrauer-verhaengt-ld.10091682",
-              "source_id": "nzz.ch",
-              "continent": "Europe South",
-              "published_at": null,
-              "scraped_at_utc": "2026-12-22T14:40:28.749350+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.770103931427002,
-            "article": {
-              "title": "Accusations of Russia’s involvement in explosion at Serbian plant are absolute nonsense",
-              "url": "https://tass.com/politics/2239107",
-              "source_id": "tass.com",
-              "continent": "Europe East",
-              "published_at": null,
-              "scraped_at_utc": "2026-12-22T14:43:50.385132+00:00"
-            }
-          }
-        ]
-      },
-      {
-        "score": 23.832910178852654,
-        "size": 7,
-        "n_sources": 7,
-        "n_continents": 4,
-        "continents": [
-          "Africa",
-          "Europe South",
-          "North America",
-          "South America"
-        ],
-        "coherence": 0.8677725791931152,
-        "title": "Tribunal Supremo español confirma condena a Luis Rubiales por beso no consentido a Jenni Hermoso",
-        "central_article": {
-          "title": "Tribunal Supremo español confirma condena a Luis Rubiales por beso no consentido a Jenni Hermoso",
-          "url": "https://www.emol.com/noticias/Tendencias/2026/12/22/1220665/supremo-espanol-confirma-condena-rubiales.html",
-          "source_id": "emol.com",
-          "continent": "South America",
-          "published_at": null,
-          "scraped_at_utc": "2026-12-22T14:41:41.089071+00:00"
-        },
-        "members": [
-          {
-            "sim_to_centroid": 0.9190746545791626,
-            "article": {
-              "title": "Tribunal Supremo español confirma condena a Luis Rubiales por beso no consentido a Jenni Hermoso",
-              "url": "https://www.emol.com/noticias/Tendencias/2026/12/22/1220665/supremo-espanol-confirma-condena-rubiales.html",
-              "source_id": "emol.com",
-              "continent": "South America",
-              "published_at": null,
-              "scraped_at_utc": "2026-12-22T14:41:41.089071+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.9137256145477295,
-            "article": {
-              "title": "Deportes Tribunal español confirma condena a Luis Rubiales por beso no consentido",
-              "url": "https://www.crhoy.com/deportes/tribunal-espanol-confirma-condena-a-luis-rubiales-por-beso-no-consentido/",
-              "source_id": "crhoy.com",
-              "continent": "North America",
-              "published_at": null,
-              "scraped_at_utc": "2026-12-22T14:41:28.177820+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.8948053121566772,
-            "article": {
-              "title": "10.800 euros d'amende pour son baiser forcé : condamnation confirmée pour l'ex-président de la Fédération de foot Luis Rubiales",
-              "url": "https://www.rtbf.be/article/10-800-euros-d-amende-pour-son-baiser-force-condamnation-confirmee-pour-l-ex-president-de-la-federation-de-foot-luis-rubiales-11833782",
-              "source_id": "rtbf.be",
-              "continent": "Europe South",
-              "published_at": null,
-              "scraped_at_utc": "2026-12-22T14:41:02.569878+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.8934081792831421,
-            "article": {
-              "title": "Affaire du baiser forcé : Luis Rubiales définitivement condamné",
-              "url": "https://www.lesoir.be/789837/article/2026-12-22/affaire-du-baiser-force-luis-rubiales-definitivement-condamne",
-              "source_id": "lesoir.be",
-              "continent": "Europe South",
-              "published_at": null,
-              "scraped_at_utc": "2026-12-22T14:41:04.195942+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.8899233341217041,
-            "article": {
-              "title": "El Supremo confirma la condena a Luis Rubiales por el beso no consentido a Jenni Hermoso",
-              "url": "https://elpais.com/deportes/2026-12-22/el-supremo-confirma-la-condena-a-luis-rubiales-por-el-beso-no-consentido-a-jenni-hermoso.html",
-              "source_id": "elpais.com",
-              "continent": "Europe South",
-              "published_at": null,
-              "scraped_at_utc": "2026-12-22T14:41:05.578146+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.7924437522888184,
-            "article": {
-              "title": "Escándalo mundial. Condenaron a Luis Rubiales por el beso forzado a una jugadora de la selección española Leído",
-              "url": "https://www.lanacion.com.ar/deportes/condenaron-a-luis-rubiales-por-el-beso-forzado-a-una-jugadora-de-la-seleccion-espanola-nid22122026/",
-              "source_id": "lanacion.com.ar",
-              "continent": "South America",
-              "published_at": null,
-              "scraped_at_utc": "2026-12-22T14:41:33.789639+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.7710273861885071,
-            "article": {
-              "title": "المحكمة العليا الإسبانية تؤكد إدانة رئيس اتحاد الكرة السابق بالاعتداء الجنسي",
-              "url": "https://www.hespress.com/%d8%a7%d9%84%d9%85%d8%ad%d9%83%d9%85%d8%a9-%d8%a7%d9%84%d8%b9%d9%84%d9%8a%d8%a7-%d8%a7%d9%84%d8%a5%d8%b3%d8%a8%d8%a7%d9%86%d9%8a%d8%a9-%d8%aa%d8%a4%d9%83%d8%af-%d8%a5%d8%af%d8%a7%d9%86%d8%a9-%d8%b1-1859824.html",
-              "source_id": "hespress.com",
-              "continent": "Africa",
-              "published_at": null,
-              "scraped_at_utc": "2026-12-22T14:44:46.310901+00:00"
-            }
-          }
-        ]
-      },
-      {
-        "score": 14.282203256857034,
-        "size": 5,
-        "n_sources": 5,
-        "n_continents": 3,
-        "continents": [
-          "Europe East",
-          "Middle East",
-          "South America"
-        ],
-        "coherence": 0.8901928067207336,
-        "title": "EUA realizam exercícios militares perto de Cuba em meio à escalada de tensões com Havana",
-        "central_article": {
-          "title": "EUA realizam exercícios militares perto de Cuba em meio à escalada de tensões com Havana",
-          "url": "https://oglobo.globo.com/mundo/noticia/2026/12/22/eua-realizam-exercicios-militares-perto-de-cuba-em-meio-a-escalada-de-tensoes-com-havana.ghtml",
-          "source_id": "oglobo.globo.com",
-          "continent": "South America",
-          "published_at": null,
-          "scraped_at_utc": "2026-12-22T14:41:45.775600+00:00"
-        },
-        "members": [
-          {
-            "sim_to_centroid": 0.9528998136520386,
-            "article": {
-              "title": "EUA realizam exercícios militares perto de Cuba em meio à escalada de tensões com Havana",
-              "url": "https://oglobo.globo.com/mundo/noticia/2026/12/22/eua-realizam-exercicios-militares-perto-de-cuba-em-meio-a-escalada-de-tensoes-com-havana.ghtml",
-              "source_id": "oglobo.globo.com",
-              "continent": "South America",
-              "published_at": null,
-              "scraped_at_utc": "2026-12-22T14:41:45.775600+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.9497703909873962,
-            "article": {
-              "title": "US military holds exercises near Cuba amid rising tensions with Havana",
-              "url": "https://www.azernews.az/region/269716.html",
-              "source_id": "azernews.az",
-              "continent": "Europe East",
-              "published_at": null,
-              "scraped_at_utc": "2026-12-22T14:44:08.701362+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.9493975639343262,
-            "article": {
-              "title": "Estados Unidos fazem exercícios militares perto de Cuba em meio a escalada de tensões com ilha",
-              "url": "https://www1.folha.uol.com.br/mundo/2026/12/eua-realizam-exercicios-militares-perto-de-cuba-em-meio-a-escalada-de-tensoes.shtml",
-              "source_id": "folha.uol.com.br",
-              "continent": "South America",
-              "published_at": null,
-              "scraped_at_utc": "2026-12-22T14:41:43.045025+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.837608814239502,
-            "article": {
-              "title": "Tensión en Cuba: marines de los Estados Unidos serán enviados a Guantánamo para realizar ejercicios militares",
-              "url": "https://www.semana.com/mundo/articulo/tension-en-cuba-marines-de-los-estados-unidos-seran-enviados-a-guantanamo-para-realizar-ejercicios-militares/202632/",
-              "source_id": "semana.com",
-              "continent": "South America",
-              "published_at": null,
-              "scraped_at_utc": "2026-12-22T14:41:36.593967+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.7612873911857605,
-            "article": {
-              "title": "China warns the US over threats to Cuba. What can it do?",
-              "url": "https://www.aljazeera.com/news/2026/12/22/china-warns-the-us-over-threats-to-cuba-what-can-it-do",
-              "source_id": "aljazeera.com",
-              "continent": "Middle East",
-              "published_at": null,
-              "scraped_at_utc": "2026-12-22T14:42:29.553168+00:00"
-            }
-          }
-        ]
-      },
-      {
-        "score": 14.07390159231434,
-        "size": 8,
-        "n_sources": 8,
-        "n_continents": 3,
-        "continents": [
-          "Europe East",
-          "Europe North",
-          "Europe South"
-        ],
-        "coherence": 0.7932536602020264,
-        "title": "US tells Europe: Make a security deal with Putin or we won’t protect Ukraine",
-        "central_article": {
-          "title": "US tells Europe: Make a security deal with Putin or we won’t protect Ukraine",
-          "url": "https://www.politico.eu/article/europe-eu-donald-trump-russia-vladimir-putin-rewrite-security-order/",
-          "source_id": "politico.eu",
-          "continent": "Europe North",
-          "published_at": null,
-          "scraped_at_utc": "2026-12-22T14:40:00.072132+00:00"
-        },
-        "members": [
-          {
-            "sim_to_centroid": 0.888897180557251,
-            "article": {
-              "title": "US tells Europe: Make a security deal with Putin or we won’t protect Ukraine",
-              "url": "https://www.politico.eu/article/europe-eu-donald-trump-russia-vladimir-putin-rewrite-security-order/",
-              "source_id": "politico.eu",
+              "title": "Serbien undersøger dødelig fabrikseksplosion, mens Rusland-spor fortsat vækker bekymring",
+              "url": "https://www.dr.dk/nyheder/udland/serbien-undersoeger-doedelig-fabrikseksplosion-mens-rusland-spor-fortsat-vaekker-bekymring",
+              "source_id": "dr.dk",
               "continent": "Europe North",
               "published_at": null,
-              "scraped_at_utc": "2026-12-22T14:40:00.072132+00:00"
+              "scraped_at_utc": "2026-12-22T23:36:39.642049+00:00"
             }
           },
           {
-            "sim_to_centroid": 0.8831636905670166,
+            "sim_to_centroid": 0.797097384929657,
             "article": {
-              "title": "США потребовали от Европы договориться с Россией о безопасности — иначе Вашингтон не предоставит Украине послевоенных гарантий",
-              "url": "https://meduza.io/news/2026/12/22/ssha-potrebovali-ot-evropy-dogovoritsya-s-rossiey-o-bezopasnosti-inache-vashington-ne-predostavit-ukraine-poslevoennyh-garantiy",
-              "source_id": "meduza.io",
-              "continent": "Europe East",
+              "title": "國際 塞爾維亞大爆炸增至20死 俄羅斯駁涉案指控",
+              "url": "https://www.cna.com.tw/news/aopl/202612220321.aspx",
+              "source_id": "cna.com.tw",
+              "continent": "East Asia",
               "published_at": null,
-              "scraped_at_utc": "2026-12-22T14:43:37.318936+00:00"
+              "scraped_at_utc": "2026-12-22T23:42:27.697190+00:00"
             }
           },
           {
-            "sim_to_centroid": 0.8005317449569702,
+            "sim_to_centroid": 0.7745347023010254,
             "article": {
-              "title": "СМИ: США поставили Европе ультиматум, касающийся России",
-              "url": "https://ria.ru/20261222/ultimatum-2140255650.html",
-              "source_id": "ria.ru",
-              "continent": "Europe East",
+              "title": "Blast at Serbian arms factory ‘caused by Russian drone’",
+              "url": "https://www.thetimes.com/world/europe/article/prva-iskra-serbia-factory-explosion-russian-drone-zp5lw7xnr",
+              "source_id": "thetimes.com",
+              "continent": "Europe North",
               "published_at": null,
-              "scraped_at_utc": "2026-12-22T14:43:52.784865+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.7994080185890198,
-            "article": {
-              "title": "Kushner: No US Guarantee for Ukraine Without New Europe-Russia Deal",
-              "url": "https://www.kyivpost.com/post/93637",
-              "source_id": "kyivpost.com",
-              "continent": "Europe East",
-              "published_at": null,
-              "scraped_at_utc": "2026-12-22T14:43:34.609616+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.7515231966972351,
-            "article": {
-              "title": "Prima reacție la „ultimatumul” SUA pentru Europa vine de pe flancul de est și conține un avertisment rece privind intențiile lui Putin",
-              "url": "https://hotnews.ro/prima-reactie-la-ultimatumul-sua-pentru-europa-vine-de-pe-flancul-de-est-si-contine-un-avertisment-rece-privind-intentiile-lui-putin-2439945",
-              "source_id": "hotnews.ro",
-              "continent": "Europe East",
-              "published_at": null,
-              "scraped_at_utc": "2026-12-22T14:43:05.101239+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.7445827722549438,
-            "article": {
-              "title": "US rejects EU+ Ukraine ceasefire demand – media",
-              "url": "https://www.rt.com/news/650447-kushner-european-security-framework/",
-              "source_id": "rt.com",
-              "continent": "Europe East",
-              "published_at": null,
-              "scraped_at_utc": "2026-12-22T14:43:45.255363+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.7419191002845764,
-            "article": {
-              "title": "L’Ukraine doit gagner la guerre avec le soutien de l’Europe",
-              "url": "https://www.lemonde.fr/idees/article/2026/12/22/l-ukraine-doit-gagner-la-guerre-avec-le-soutien-de-l-europe_6824483_3232.html",
-              "source_id": "lemonde.fr",
-              "continent": "Europe South",
-              "published_at": null,
-              "scraped_at_utc": "2026-12-22T14:40:52.211263+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.7360037565231323,
-            "article": {
-              "title": "Ukraine crisis US special envoy links security guarantees for Ukraine with European security system",
-              "url": "https://tass.com/world/2239067",
-              "source_id": "tass.com",
-              "continent": "Europe East",
-              "published_at": null,
-              "scraped_at_utc": "2026-12-22T14:43:50.385132+00:00"
+              "scraped_at_utc": "2026-12-22T23:35:58.164795+00:00"
             }
           }
         ]
       },
       {
-        "score": 13.025248884282657,
+        "score": 17.690286922162066,
         "size": 5,
-        "n_sources": 4,
+        "n_sources": 5,
         "n_continents": 4,
         "continents": [
           "East Asia",
           "Europe North",
-          "Europe South",
+          "North America",
           "Oceania"
         ],
-        "coherence": 0.858860194683075,
-        "title": "OpenAI investigating how agents built a virtual ⁠world for a group 'wedding'",
+        "coherence": 0.875456690788269,
+        "title": "Nvidia-Chef Huang plant Nachfolge und bildet Übergangsteam",
         "central_article": {
-          "title": "OpenAI investigating how agents built a virtual ⁠world for a group 'wedding'",
-          "url": "https://www.sbs.com.au/news/article/openai-investigating-how-agents-built-a-virtual-world-for-a-group-wedding/1gras5oe4",
-          "source_id": "sbs.com.au",
-          "continent": "Oceania",
-          "published_at": null,
-          "scraped_at_utc": "2026-12-22T14:42:18.575285+00:00"
-        },
-        "members": [
-          {
-            "sim_to_centroid": 0.8798874020576477,
-            "article": {
-              "title": "OpenAI investigating how agents built a virtual ⁠world for a group 'wedding'",
-              "url": "https://www.sbs.com.au/news/article/openai-investigating-how-agents-built-a-virtual-world-for-a-group-wedding/1gras5oe4",
-              "source_id": "sbs.com.au",
-              "continent": "Oceania",
-              "published_at": null,
-              "scraped_at_utc": "2026-12-22T14:42:18.575285+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.8760076761245728,
-            "article": {
-              "title": "OpenAI desactiva un modelo de IA que debía optimizar chips y acabó organizando una boda virtual",
-              "url": "https://www.bbc.com/mundo/articles/cxlyynepjvmlo",
-              "source_id": "bbc.com",
-              "continent": "Europe North",
-              "published_at": null,
-              "scraped_at_utc": "2026-12-22T14:41:17.614319+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.8753272294998169,
-            "article": {
-              "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
-              "url": "https://www.bbc.com/news/articles/ckqxxjdl92l7o",
-              "source_id": "bbc.com",
-              "continent": "Europe North",
-              "published_at": null,
-              "scraped_at_utc": "2026-12-22T14:39:52.780738+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.849268913269043,
-            "article": {
-              "title": "KI-Modell ausser Rand und Band: Experimentelle Agenten von Open AI trainieren Tochter-KI und organisieren virtuelle Hochzeit",
-              "url": "https://www.nzz.ch/wirtschaft/ki-modell-ausser-kontrolle-experimentelle-agenten-von-open-ai-trainieren-tochter-ki-und-organisieren-eine-hochzeit-ld.10098438",
-              "source_id": "nzz.ch",
-              "continent": "Europe South",
-              "published_at": null,
-              "scraped_at_utc": "2026-12-22T14:40:28.749350+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.8138101100921631,
-            "article": {
-              "title": "AIが勝手に「集団結婚式」開催、「娘」も開発 自己保存図る動き？",
-              "url": "https://www.asahi.com/articles/ASVDQ13K9VDQUHBI00CM.html?iref=comtop_7_06",
-              "source_id": "asahi.com",
-              "continent": "East Asia",
-              "published_at": null,
-              "scraped_at_utc": "2026-12-22T14:46:56.180450+00:00"
-            }
-          }
-        ]
-      },
-      {
-        "score": 12.60368611476639,
-        "size": 5,
-        "n_sources": 5,
-        "n_continents": 3,
-        "continents": [
-          "Europe East",
-          "Europe North",
-          "Europe South"
-        ],
-        "coherence": 0.8651878237724304,
-        "title": "EZB-Aufseherin warnt vor IT-Angriffen: „Menschen sollten für den Notfall genügend Bargeld haben“",
-        "central_article": {
-          "title": "EZB-Aufseherin warnt vor IT-Angriffen: „Menschen sollten für den Notfall genügend Bargeld haben“",
-          "url": "https://www.handelsblatt.com/finanzen/banken-versicherungen/banken/banken-die-zahl-der-cyberattacken-nimmt-zu/100274131.html",
-          "source_id": "handelsblatt.com",
+          "title": "Nvidia-Chef Huang plant Nachfolge und bildet Übergangsteam",
+          "url": "https://www.diepresse.com/41574155/nvidia-chef-huang-plant-nachfolge-und-bildet-uebergangsteam",
+          "source_id": "diepresse.com",
           "continent": "Europe North",
           "published_at": null,
-          "scraped_at_utc": "2026-12-22T14:40:13.420619+00:00"
+          "scraped_at_utc": "2026-12-22T23:36:19.572485+00:00"
         },
         "members": [
           {
-            "sim_to_centroid": 0.8950999975204468,
+            "sim_to_centroid": 0.9051412343978882,
             "article": {
-              "title": "EZB-Aufseherin warnt vor IT-Angriffen: „Menschen sollten für den Notfall genügend Bargeld haben“",
-              "url": "https://www.handelsblatt.com/finanzen/banken-versicherungen/banken/banken-die-zahl-der-cyberattacken-nimmt-zu/100274131.html",
+              "title": "Nvidia-Chef Huang plant Nachfolge und bildet Übergangsteam",
+              "url": "https://www.diepresse.com/41574155/nvidia-chef-huang-plant-nachfolge-und-bildet-uebergangsteam",
+              "source_id": "diepresse.com",
+              "continent": "Europe North",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-22T23:36:19.572485+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.8964637517929077,
+            "article": {
+              "title": "Nachfolge Nvidia-Chef Huang legt Plan für plötzlichen Ausfall vor",
+              "url": "https://www.handelsblatt.com/unternehmen/handel-konsumgueter/nachfolge-nvidia-chef-huang-legt-plan-fuer-ploetzlichen-ausfall-vor/100279834.html",
               "source_id": "handelsblatt.com",
               "continent": "Europe North",
               "published_at": null,
-              "scraped_at_utc": "2026-12-22T14:40:13.420619+00:00"
+              "scraped_at_utc": "2026-12-22T23:36:15.336326+00:00"
             }
           },
           {
-            "sim_to_centroid": 0.8908635377883911,
+            "sim_to_centroid": 0.8832590579986572,
             "article": {
-              "title": "Hackerangriffe auf Banken EZB-Aufseherin rät zu Bargeld für den Notfall",
-              "url": "https://www.tagesschau.de/wirtschaft/finanzen/bargeld-cyberangriffe-banken-100.html",
-              "source_id": "tagesschau.de",
-              "continent": "Europe North",
+              "title": "Nvidia forms interim team to keep firm running in a crisis, CEO Huang says",
+              "url": "https://www.channelnewsasia.com/world/nvidia-jensen-huang-interim-team-crisis-6732626",
+              "source_id": "channelnewsasia.com",
+              "continent": "East Asia",
               "published_at": null,
-              "scraped_at_utc": "2026-12-22T14:40:08.992843+00:00"
+              "scraped_at_utc": "2026-12-22T23:42:03.664850+00:00"
             }
           },
           {
-            "sim_to_centroid": 0.8830493092536926,
+            "sim_to_centroid": 0.8787153959274292,
             "article": {
-              "title": "Face aux cyberattaques, la BCE conseille de garder un peu d'argent liquide chez soi Economie",
-              "url": "https://www.rts.ch/info/economie/2026/article/cybersecurite-la-bce-conseille-de-garder-de-l-argent-liquide-29455926.html",
-              "source_id": "rts.ch",
-              "continent": "Europe South",
+              "title": "Jensen Huang promises changes at Nvidia will help it keep better track of where its chips go",
+              "url": "https://www.chicagotribune.com/2026/12/22/jensen-huang-nvidia/",
+              "source_id": "chicagotribune.com",
+              "continent": "North America",
               "published_at": null,
-              "scraped_at_utc": "2026-12-22T14:40:58.656960+00:00"
+              "scraped_at_utc": "2026-12-22T23:40:44.663890+00:00"
             }
           },
           {
-            "sim_to_centroid": 0.8509366512298584,
+            "sim_to_centroid": 0.8137040138244629,
             "article": {
-              "title": "Bce: in caso di cyberattacchi meglio tenere i soldi sotto il materasso",
-              "url": "https://www.repubblica.it/economia/2026/12/22/news/bce_in_caso_di_cyberattacchi_meglio_tenere_i_soldi_sotto_il_materasso-425817580/",
-              "source_id": "repubblica.it",
-              "continent": "Europe South",
+              "title": "Business Premium Nvidia says changes will help it track where chips go",
+              "url": "https://thewest.com.au/business/nvidia-says-changes-will-help-it-track-where-chips-go-c-23333841",
+              "source_id": "thewest.com.au",
+              "continent": "Oceania",
               "published_at": null,
-              "scraped_at_utc": "2026-12-22T14:41:12.370300+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.8059899806976318,
-            "article": {
-              "title": "Kvůli riziku kyberútoků odborníci doporučují mít doma hotovost a zásoby na tři dny",
-              "url": "https://ct24.ceskatelevize.cz/clanek/svet/kvuli-riziku-kyberutoku-odbornici-doporucuji-mit-doma-hotovost-a-zasoby-na-tri-dny-380571",
-              "source_id": "ct24.ceskatelevize.cz",
-              "continent": "Europe East",
-              "published_at": null,
-              "scraped_at_utc": "2026-12-22T14:43:24.789366+00:00"
+              "scraped_at_utc": "2026-12-22T23:38:09.327540+00:00"
             }
           }
         ]
       }
     ],
-    "created_at_utc": "2026-12-22T15:13:15Z"
+    "created_at_utc": "2026-12-22T23:59:41Z"
   }
 ]
