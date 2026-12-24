@@ -1,13 +1,807 @@
 [
   {
-    "input_path": "https://raw.githubusercontent.com/rubenlier/rubenlier.github.io/master/headlines_latest.jsonl?nocache=1798123900",
-    "n_items": 2416,
-    "n_clusters": 1980,
+    "input_path": "https://raw.githubusercontent.com/rubenlier/rubenlier.github.io/master/headlines_latest.jsonl?nocache=1798154827",
+    "n_items": 2380,
+    "n_clusters": 1968,
     "clusters": [
       {
-        "score": 187.81162880886453,
-        "size": 42,
+        "score": 212.972179490169,
+        "size": 43,
         "n_sources": 37,
+        "n_continents": 10,
+        "continents": [
+          "China",
+          "East Asia",
+          "Europe East",
+          "Europe North",
+          "Europe South",
+          "Middle East",
+          "North America",
+          "Oceania",
+          "South America",
+          "South Asia"
+        ],
+        "coherence": 0.7895317077636719,
+        "title": "As Christmas Truce Begins, Russia and Ukraine Trade Blame Over Ceasefire Violations",
+        "central_article": {
+          "title": "As Christmas Truce Begins, Russia and Ukraine Trade Blame Over Ceasefire Violations",
+          "url": "https://www.themoscowtimes.com/2026/12/24/as-christmas-truce-begins-russia-and-ukraine-trade-blame-over-ceasefire-a812609",
+          "source_id": "themoscowtimes.com",
+          "continent": "Europe East",
+          "published_at": null,
+          "scraped_at_utc": "2026-12-24T23:20:24.611040+00:00"
+        },
+        "members": [
+          {
+            "sim_to_centroid": 0.8918507099151611,
+            "article": {
+              "title": "As Christmas Truce Begins, Russia and Ukraine Trade Blame Over Ceasefire Violations",
+              "url": "https://www.themoscowtimes.com/2026/12/24/as-christmas-truce-begins-russia-and-ukraine-trade-blame-over-ceasefire-a812609",
+              "source_id": "themoscowtimes.com",
+              "continent": "Europe East",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-24T23:20:24.611040+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.8873436450958252,
+            "article": {
+              "title": "Christmas truce holds despite Russia and Ukraine accusing each other of violations",
+              "url": "https://www.sbs.com.au/news/article/christmas-truce-holds-despite-russia-and-ukraine-accusing-each-other-of-violations/j1gf86oe8",
+              "source_id": "sbs.com.au",
+              "continent": "Oceania",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-24T23:19:14.226204+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.8858515024185181,
+            "article": {
+              "title": "Ukraine and Russia trade blame over violations as Christmas truce begins",
+              "url": "https://www.scmp.com/news/world/russia-central-asia/article/3379294/ukraine-and-russia-trade-blame-over-violations-christmas-truce-begins?module=top_story&pgtype=homepage",
+              "source_id": "scmp.com",
+              "continent": "China",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-24T23:22:11.422904+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.8847390413284302,
+            "article": {
+              "title": "Ukraine and Russia accuse each other of breaching holiday ceasefire",
+              "url": "https://www.abc.net.au/news/2026-12-25/russia-ukraine-accuse-each-other-of-ceasefire-breach/107536120",
+              "source_id": "abc.net.au",
+              "continent": "Oceania",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-24T23:19:12.566331+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.8735595941543579,
+            "article": {
+              "title": "Russia bombards Ukraine ahead of Christmas ceasefire",
+              "url": "https://www.pbs.org/newshour/show/russia-bombards-ukraine-ahead-of-christmas-ceasefire",
+              "source_id": "pbs.org",
+              "continent": "North America",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-24T23:22:10.159785+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.8719188570976257,
+            "article": {
+              "title": "Ukraine, Russia say Christmas truce largely holding despite violations reported by both sides",
+              "url": "https://www.france24.com/en/europe/20261224-ukraine-russia-christmas-truce-largely-holding-despite-violations-reported-both-sides",
+              "source_id": "france24.com",
+              "continent": "Europe South",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-24T23:17:54.057589+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.8713443279266357,
+            "article": {
+              "title": "Ukraine and Russia say Christmas ceasefire largely holding",
+              "url": "https://www.thetimes.com/world/europe/article/russia-ukraine-ceasefire-christmas-2026-76nl56nlt",
+              "source_id": "thetimes.com",
+              "continent": "Europe North",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-24T23:16:45.479505+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.8635919690132141,
+            "article": {
+              "title": "Ukraine Russia Christmas ceasefire appears to hold as Europe calls for extension",
+              "url": "https://www.channel4.com/news/ukraine-russia-christmas-ceasefire-appears-to-hold-as-europe-calls-for-extension",
+              "source_id": "channel4.com",
+              "continent": "Europe North",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-24T23:16:47.801719+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.8632687330245972,
+            "article": {
+              "title": "Russia rains missiles on Ukraine ahead of ‘Christmas ceasefire’",
+              "url": "https://www.channel4.com/news/russia-rains-missiles-on-ukraine-ahead-of-christmas-ceasefire",
+              "source_id": "channel4.com",
+              "continent": "Europe North",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-24T23:16:47.801719+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.8598194718360901,
+            "article": {
+              "title": "Oroszország és Ukrajna egymást vádolja a karácsonyi tűzszünet megsértésével",
+              "url": "https://telex.hu/kulfold/2026/12/24/karacsonyi-tuzszunet-orosz-ukran-haboru-fegyvernyugvas-megsertese-front-tuzerseg-fpv-dronok",
+              "source_id": "telex.hu",
+              "continent": "Europe East",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-24T23:20:01.942199+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.8559747934341431,
+            "article": {
+              "title": "Trump's Christmas ceasefire faces 1st-day violations as Ukraine reports Russian attacks.",
+              "url": "https://kyivindependent.com/trumps-christmas-ceasefire-faces-1st-day-violations-as-ukraine-reports-russian-attacks/",
+              "source_id": "kyivindependent.com",
+              "continent": "Europe East",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-24T23:20:20.315665+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.8449450731277466,
+            "article": {
+              "title": "Ukraine and allies call on Russia to extend Christmas truce",
+              "url": "https://www.euronews.com/2026/12/24/ukraine-and-allies-call-on-russia-to-extend-christmas-truce-into-january",
+              "source_id": "euronews.com",
+              "continent": "Europe North",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-24T23:16:49.376596+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.8432045578956604,
+            "article": {
+              "title": "Russia Ukraine Christmas Ceasefire",
+              "url": "https://www.bhaskar.com/g/international/news/russia-ukraine-war-christmas-ceasefire-trump-missile-attack-kiev-140082224.html",
+              "source_id": "bhaskar.com",
+              "continent": "South Asia",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-24T23:22:42.350742+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.8347814083099365,
+            "article": {
+              "title": "Russia Hits 2 Ukrainian Cities During Christmas Truce, Accuses Kyiv of Violations",
+              "url": "https://www.kyivpost.com/post/93854",
+              "source_id": "kyivpost.com",
+              "continent": "Europe East",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-24T23:20:18.746685+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.8345499038696289,
+            "article": {
+              "title": "Guerre Ukraine : début de la trêve de Noël après une journée de frappes russes massives",
+              "url": "https://www.lorientlejour.com/article/1558795/ukraine-debut-de-la-treve-de-noel-apres-une-journee-de-frappes-russes-massives.html",
+              "source_id": "lorientlejour.com",
+              "continent": "Middle East",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-24T23:19:40.685417+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.8309424519538879,
+            "article": {
+              "title": "Christmas truce takes effect in war-weary Ukraine",
+              "url": "https://kathmandupost.com/world/2026/12/24/christmas-truce-takes-effect-in-war-weary-ukraine",
+              "source_id": "kathmandupost.com",
+              "continent": "South Asia",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-24T23:22:58.164925+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.8301339745521545,
+            "article": {
+              "title": "First Russia-Ukraine Christmas Ceasefire Comes Into Force",
+              "url": "https://time.com/article/2026/12/23/deadly-strikes-russia-ukraine-cease-fire/",
+              "source_id": "time.com",
+              "continent": "North America",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-24T23:22:08.505133+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.8301048278808594,
+            "article": {
+              "title": "Ucrania y Rusia aseguran que la primera tregua navideña se está cumpliendo salvo incidentes menores",
+              "url": "https://www.rtve.es/noticias/20261224/rusia-acusa-ucrania-violar-tregua-navidena-limita-compromiso-tres-altos-fuego/17373440.shtml",
+              "source_id": "rtve.es",
+              "continent": "Europe South",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-24T23:18:05.996411+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.829012393951416,
+            "article": {
+              "title": "US launches Christmas ceasefire monitoring mechanism as Ukraine fears Russian violations.",
+              "url": "https://kyivindependent.com/us-launches-christmas-ceasefire-monitoring-mechanism-as-ukraine-fears-russian-violations/",
+              "source_id": "kyivindependent.com",
+              "continent": "Europe East",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-24T23:20:20.315665+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.8239554762840271,
+            "article": {
+              "title": "Military operation in Ukraine Russian forces strictly observe Christmas ceasefire — top brass",
+              "url": "https://tass.com/politics/2240593",
+              "source_id": "tass.com",
+              "continent": "Europe East",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-24T23:20:33.601355+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.8103938102722168,
+            "article": {
+              "title": "Julevåbenhvile: Rusland og Ukraine melder om mere ro på fronten trods beskyldninger",
+              "url": "https://sermitsiaq.ag/samfund/julevabenhvile-rusland-og-ukraine-melder-om-mere-ro-pa-fronten-trods-beskyldninger/2461850",
+              "source_id": "sermitsiaq.ag",
+              "continent": "Europe North",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-24T23:17:43.022039+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.7948393821716309,
+            "article": {
+              "title": "Ukraine's allies call for ceasefire with Russia to extend over holiday period",
+              "url": "https://www.thenationalnews.com/news/europe/2026/12/24/russia-and-ukraine-begin-ceasefire-as-starlink-admits-limiting-drone-speeds/",
+              "source_id": "thenationalnews.com",
+              "continent": "Middle East",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-24T23:19:31.520814+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.7815931439399719,
+            "article": {
+              "title": "SERGEI SUPINSKY / AFP,NTB Trump forventer at Russland og Ukraina overholder julevåpenhvilen Krigen i Ukraina Følg saken",
+              "url": "https://www.nrk.no/nyheter/krigen-i-ukraina-1.11480927",
+              "source_id": "nrk.no",
+              "continent": "Europe North",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-24T23:17:35.763657+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.776546835899353,
+            "article": {
+              "title": "Ukraine: Rusland har også brudt våbenhvilen",
+              "url": "https://www.dr.dk/nyheder/udland/live-krigen-i-ukraine?focusId=13097214",
+              "source_id": "dr.dk",
+              "continent": "Europe North",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-24T23:17:37.442425+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.7697795629501343,
+            "article": {
+              "title": "Tregua navideña: Las acusaciones cruzadas entre Rusia y Ucrania y el rol de EE.UU. como \"guardián\" del acuerdo",
+              "url": "https://www.emol.com/noticias/Internacional/2026/12/24/1220937/rusia-ucrania-ataques-tregua-navidad.html",
+              "source_id": "emol.com",
+              "continent": "South America",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-24T23:18:35.944081+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.7658191323280334,
+            "article": {
+              "title": "國際 烏克蘭與俄羅斯實施耶誕停火 雙方互控違規",
+              "url": "https://www.cna.com.tw/news/aopl/202612250005.aspx",
+              "source_id": "cna.com.tw",
+              "continent": "East Asia",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-24T23:23:57.167916+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.7550989985466003,
+            "article": {
+              "title": "Россия и Украина начали первую из трех праздничных пауз в боевых действиях",
+              "url": "https://www.kommersant.ru/doc/9208327",
+              "source_id": "kommersant.ru",
+              "continent": "Europe East",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-24T23:20:31.195060+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.7468924522399902,
+            "article": {
+              "title": "Military operation in Ukraine Kremlin highlights Russia’s responsible approach to observing holiday ceasefires",
+              "url": "https://tass.com/politics/2240493",
+              "source_id": "tass.com",
+              "continent": "Europe East",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-24T23:20:33.601355+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.7417570948600769,
+            "article": {
+              "title": "США начали следить за соблюдением рождественского перемирия, заявили в Киеве. Москва утверждает, что ей об этом ничего не известно",
+              "url": "https://meduza.io/news/2026/12/24/ssha-nachali-sledit-za-soblyudeniem-rozhdestvenskogo-peremiriya-mezhdu-rossiey-i-ukrainoy-minoborony-rf-uzhe-zayavilo-o-346-narusheniyah-so-storony-vsu",
+              "source_id": "meduza.io",
+              "continent": "Europe East",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-24T23:20:21.574809+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.741344690322876,
+            "article": {
+              "title": "Trump espera que ni Rusia ni Ucrania rompan el alto el fuego de Navidad",
+              "url": "https://elcomercio.pe/mundo/eeuu/guerra-rusia-ucrania-donald-trump-espera-que-ni-moscu-ni-kiev-rompan-el-alto-el-fuego-de-navidad-vladimir-putin-volodymyr-zelensky-ultimas-noticia/",
+              "source_id": "elcomercio.pe",
+              "continent": "South America",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-24T23:18:46.483285+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.7408804297447205,
+            "article": {
+              "title": "European leaders call for full Ukraine ceasefire over holiday period",
+              "url": "https://www.politico.eu/article/european-leaders-call-for-full-ukraine-ceasefire-over-holiday-period/",
+              "source_id": "politico.eu",
+              "continent": "Europe North",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-24T23:16:50.952715+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.7321923971176147,
+            "article": {
+              "title": "Russian attacks kill 14, injure 93 across Ukraine over past day, leaving thousands without power on Christmas Eve.",
+              "url": "https://kyivindependent.com/russian-attacks-kill-14-injure-93-across-ukraine-over-past-day-leaving-thousands-without-power-on-christmas-eve/",
+              "source_id": "kyivindependent.com",
+              "continent": "Europe East",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-24T23:20:20.315665+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.7259839773178101,
+            "article": {
+              "title": "A la veille de Noël, la ville ukrainienne de Zaporijia cible de violents bombardements russes",
+              "url": "https://www.lemonde.fr/international/article/2026/12/24/en-ukraine-sous-couvert-de-treve-de-noel-la-russie-intensifie-son-pilonnage-de-zaporijia_6825036_3210.html",
+              "source_id": "lemonde.fr",
+              "continent": "Europe South",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-24T23:17:48.188346+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.7135905623435974,
+            "article": {
+              "title": "俄乌互指对方违反停火；乌称美国启动停火监督机制 俄称不知情",
+              "url": "https://www.sohu.com/a/1119406884_121019331?edtsign=B29829B88230A08E7496A0391BF8E236B5DDDD47&edtcode=7l1qGClIU%2Fep9oAfqs2zVA%3D%3D&scm=10001.663_14-200000.0.0-0-0-0-0.&_f=index_cpc_1_0",
+              "source_id": "news.sohu.com",
+              "continent": "China",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-24T23:22:32.198346+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.7135035991668701,
+            "article": {
+              "title": "Ce înseamnă de fapt oferta lui Putin de încetare a focului de sărbători",
+              "url": "https://hotnews.ro/ce-inseamna-de-fapt-oferta-lui-putin-de-incetare-a-focului-de-sarbatori-2437762",
+              "source_id": "hotnews.ro",
+              "continent": "Europe East",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-24T23:20:03.625289+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.7102878093719482,
+            "article": {
+              "title": "Ruští vojáci s vlajkami předstírají obsazení obcí, uvádí ukrajinské síly",
+              "url": "https://ct24.ceskatelevize.cz/clanek/svet/rusti-vojaci-s-vlajkami-predstiraji-obsazeni-obci-uvadi-ukrajinske-sily-380651",
+              "source_id": "ct24.ceskatelevize.cz",
+              "continent": "Europe East",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-24T23:20:08.650275+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.7066659331321716,
+            "article": {
+              "title": "Χριστούγεννα με εύθραυστη εκεχειρία στην Ουκρανία: Το στοίχημα των 48 ωρών",
+              "url": "https://www.tovima.gr/2026/12/24/world/xristougenna-me-eythraysti-ekexeiria-stin-oukrania-to-stoixima-ton-48-oron/",
+              "source_id": "tovima.gr",
+              "continent": "Europe South",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-24T23:18:13.911877+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.6959063410758972,
+            "article": {
+              "title": "Kiev’s truce violations, search for new UN chief: new Kremlin briefing",
+              "url": "https://tass.com/politics/2240537",
+              "source_id": "tass.com",
+              "continent": "Europe East",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-24T23:20:33.601355+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.6924440860748291,
+            "article": {
+              "title": "Новости Война в Украине В первый день рождественского перемирия РФ ударила по Краматорску В Киеве заявили о более 100 нарушениях, в Москве — о 346 24 декабря",
+              "url": "https://novayagazeta.eu/articles/2026/12/24/v-pervyi-den-rozhdestvenskogo-peremiriia-v-ukraine-soobshchili-ob-udare-po-kramatorsku-v-rossii-o-346-narusheniiakh-so-storony-vsu-news",
+              "source_id": "novayagazeta.eu",
+              "continent": "Europe East",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-24T23:20:23.321707+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.6880667209625244,
+            "article": {
+              "title": "Russian missiles flew over Belarus during attack on Ukraine, Kyiv says.",
+              "url": "https://kyivindependent.com/russian-missiles-flew-over-belarus-during-attack-on-ukraine-kyiv-says/",
+              "source_id": "kyivindependent.com",
+              "continent": "Europe East",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-24T23:20:20.315665+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.6850811243057251,
+            "article": {
+              "title": "Zakharova calls Kyiv government a “junta”, accuses Ukraine of attacks ahead of holiday ceasefire",
+              "url": "https://www.azernews.az/region/269853.html",
+              "source_id": "azernews.az",
+              "continent": "Europe East",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-24T23:20:53.246602+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.6797140836715698,
+            "article": {
+              "title": "Angriffe vor Weihnachten: Russland will Städte \"entvölkern\"",
+              "url": "https://www.zdfheute.de/politik/ausland/ukraine-angriffe-zivilisten-weihnachten-100.html",
+              "source_id": "zdfheute.de",
+              "continent": "Europe North",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-24T23:17:18.175279+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.6705862283706665,
+            "article": {
+              "title": "Karas Ukrainoje. Kyjivas: Rusija paliaubas pažeidė jau daugiau kaip 100 kartų",
+              "url": "https://www.lrt.lt/naujienos/pasaulyje/6/3154010/karas-ukrainoje-kyjivas-rusija-paliaubas-pazeide-jau-daugiau-kaip-100-kartu",
+              "source_id": "lrt.lt",
+              "continent": "Europe East",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-24T23:20:39.438447+00:00"
+            }
+          }
+        ]
+      },
+      {
+        "score": 117.44563804076112,
+        "size": 24,
+        "n_sources": 23,
+        "n_continents": 7,
+        "continents": [
+          "China",
+          "East Asia",
+          "Europe East",
+          "Europe North",
+          "Europe South",
+          "North America",
+          "South America"
+        ],
+        "coherence": 0.8369142413139343,
+        "title": "Trump dit qu’il décidera « dans les prochaines semaines » d’une éventuelle intervention militaire contre Cuba",
+        "central_article": {
+          "title": "Trump dit qu’il décidera « dans les prochaines semaines » d’une éventuelle intervention militaire contre Cuba",
+          "url": "https://www.lesoir.be/790225/article/2026-12-24/trump-dit-quil-decidera-dans-les-prochaines-semaines-dune-eventuelle",
+          "source_id": "lesoir.be",
+          "continent": "Europe South",
+          "published_at": null,
+          "scraped_at_utc": "2026-12-24T23:18:01.739033+00:00"
+        },
+        "members": [
+          {
+            "sim_to_centroid": 0.9428763389587402,
+            "article": {
+              "title": "Trump dit qu’il décidera « dans les prochaines semaines » d’une éventuelle intervention militaire contre Cuba",
+              "url": "https://www.lesoir.be/790225/article/2026-12-24/trump-dit-quil-decidera-dans-les-prochaines-semaines-dune-eventuelle",
+              "source_id": "lesoir.be",
+              "continent": "Europe South",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-24T23:18:01.739033+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.9387694597244263,
+            "article": {
+              "title": "Trump diz que decidirá ‘nas próximas semanas’ sobre possível ação militar em Cuba",
+              "url": "https://oglobo.globo.com/mundo/noticia/2026/12/24/trump-diz-que-decidira-nas-proximas-semanas-sobre-possivel-acao-militar-em-cuba.ghtml",
+              "source_id": "oglobo.globo.com",
+              "continent": "South America",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-24T23:18:41.908016+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.9376978874206543,
+            "article": {
+              "title": "Donald Trump dit qu’il décidera dans les « prochaines semaines » d’une éventuelle intervention militaire des Etats-Unis contre Cuba",
+              "url": "https://www.lemonde.fr/international/article/2026/12/24/donald-trump-dit-qu-il-decidera-dans-les-prochaines-semaines-d-une-eventuelle-intervention-militaire-des-etats-unis-contre-cuba_6825126_3210.html",
+              "source_id": "lemonde.fr",
+              "continent": "Europe South",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-24T23:17:48.188346+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.9051134586334229,
+            "article": {
+              "title": "Trump vorbește despre scenariul unei intervenții militare în Cuba. Când va decide dacă declanșează operațiunea",
+              "url": "https://hotnews.ro/trump-vorbeste-despre-scenariul-unei-interventii-militare-in-cuba-cand-va-decide-daca-declanseaza-operatiunea-2441737",
+              "source_id": "hotnews.ro",
+              "continent": "Europe East",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-24T23:20:03.625289+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.9017244577407837,
+            "article": {
+              "title": "Trump spune că va decide în „următoarele săptămâni” dacă SUA vor interveni militar împotriva Cubei",
+              "url": "https://www.g4media.ro/trump-spune-ca-va-decide-in-urmatoarele-saptamani-daca-sua-vor-interveni-militar-impotriva-cubei.html",
+              "source_id": "g4media.ro",
+              "continent": "Europe East",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-24T23:20:12.865181+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.9016273617744446,
+            "article": {
+              "title": "Donald Trump décidera dans les prochaines semaines d'une éventuelle attaque contre Cuba",
+              "url": "https://www.rts.ch/info/monde/2026/article/cuba-donald-trump-tranchera-sous-peu-sur-une-eventuelle-attaque-29458846.html",
+              "source_id": "rts.ch",
+              "continent": "Europe South",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-24T23:17:55.641447+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.8785607814788818,
+            "article": {
+              "title": "Trump to Decide on Possible Military Action Against Cuba",
+              "url": "https://www.kyivpost.com/post/93897",
+              "source_id": "kyivpost.com",
+              "continent": "Europe East",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-24T23:20:18.746685+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.8749327063560486,
+            "article": {
+              "title": "Trump kijelentette, hogy a következő hetekben dönt a Kuba...",
+              "url": "https://telex.hu/kulfold/2026/12/24/donald-trump-amerikai-elnok-usa-egyesult-allamok-kuba-katonai-beavatkozas-lehetoseg",
+              "source_id": "telex.hu",
+              "continent": "Europe East",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-24T23:20:01.942199+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.8742578029632568,
+            "article": {
+              "title": "Trump om Kuba: Bestämmer kommande veckor",
+              "url": "https://www.dn.se/direkt/2026-12-24/trump-om-kuba-bestammer-kommande-veckor/",
+              "source_id": "dn.se",
+              "continent": "Europe North",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-24T23:17:28.125146+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.8716158866882324,
+            "article": {
+              "title": "特朗普称将在几周内决定是否对古巴采取军事行动",
+              "url": "https://www.xinhuanet.com/20261225/dfa9f60e348a400a9f3654f32554b563/c.html",
+              "source_id": "xinhuanet.com",
+              "continent": "China",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-24T23:22:21.818189+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.8665469288825989,
+            "article": {
+              "title": "Trump says weighing whether Cuba military action necessary",
+              "url": "https://www.france24.com/en/americas/20261224-trump-says-weighing-whether-cuba-military-action-necessary",
+              "source_id": "france24.com",
+              "continent": "Europe South",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-24T23:17:54.057589+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.8659487962722778,
+            "article": {
+              "title": "Verenigde Staten Trump beslist \"komende weken\" over militaire interventie in Cuba, stelt hij op kerstavond",
+              "url": "https://www.vrt.be/vrtnws/nl/2026/12/24/trump-cuba-komende-weken/",
+              "source_id": "vrt.be",
+              "continent": "Europe South",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-24T23:17:57.436200+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.8432042002677917,
+            "article": {
+              "title": "2 t Verden Trump sier han vil ta Cuba-avgjørelse i løpet av noen uker",
+              "url": "https://www.aftenposten.no/verden/i/aGWE7d/trump-sier-han-vil-ta-cuba-avgjoerelse-i-loepet-av-noen-uker",
+              "source_id": "aftenposten.no",
+              "continent": "Europe North",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-24T23:17:29.656410+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.8257409930229187,
+            "article": {
+              "title": "Трамп анонсировал решение о военной операции на Кубе в ближайшие несколько недель В мире",
+              "url": "http://belta.by/world/view/tramp-anonsiroval-reshenie-o-voennoj-operatsii-na-kube-v-blizhajshie-neskolko-nedel-817250-2026/",
+              "source_id": "belta.by",
+              "continent": "Europe East",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-24T23:21:06.015365+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.8232474327087402,
+            "article": {
+              "title": "Trump afirma que decidirá nas próximas semanas sobre uma possível ação militar em Cuba Para o americano, ninguém sabe se operação poderia gerar mudança na liderança da ilha",
+              "url": "https://www1.folha.uol.com.br/mundo/2026/12/trump-diz-que-decidira-nas-proximas-semanas-sobre-possivel-acao-militar-em-cuba.shtml",
+              "source_id": "folha.uol.com.br",
+              "continent": "South America",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-24T23:18:38.525129+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.8086725473403931,
+            "article": {
+              "title": "Trump dice que Cuba no tiene petróleo y analiza el alcance de una posible operación militar",
+              "url": "https://www.laestrella.com.pa/mundo/america/trump-dice-que-cuba-no-tiene-petroleo-y-analiza-el-alcance-de-una-posible-operacion-militar-NN28168731",
+              "source_id": "laestrella.com.pa",
+              "continent": "North America",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-24T23:18:28.605969+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.7772219181060791,
+            "article": {
+              "title": "Donald Trump puso fecha para la posible operación militar contra Cuba: “Podría ocurrir antes”",
+              "url": "https://www.semana.com/mundo/articulo/donald-trump-puso-fecha-para-la-posible-operacion-militar-contra-cuba-podria-ocurrir-antes/202601/",
+              "source_id": "semana.com",
+              "continent": "South America",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-24T23:18:33.594238+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.7764427661895752,
+            "article": {
+              "title": "國際 川普接受NBC訪問 稱數週內決定是否對古巴動武",
+              "url": "https://www.cna.com.tw/news/aopl/202612250009.aspx",
+              "source_id": "cna.com.tw",
+              "continent": "East Asia",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-24T23:23:57.167916+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.7556385397911072,
+            "article": {
+              "title": "Trump: valuteremo un intervento",
+              "url": "https://www.corriere.it/esteri/26_dicembre_24/trump-cuba-azione-prossime-settimane-f9077f73-0d6b-4a54-bf29-037acb030xlk.shtml",
+              "source_id": "corriere.it",
+              "continent": "Europe South",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-24T23:18:11.564627+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.7528573870658875,
+            "article": {
+              "title": "Trump enfría la opción militar en Cuba ante la falta de petróleo de la isla",
+              "url": "https://www.lavanguardia.com/internacional/20261224/11716739/trump-enfria-opcion-militar-cuba-falta-petroleo-isla.html",
+              "source_id": "lavanguardia.com",
+              "continent": "Europe South",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-24T23:18:03.361246+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.7471939325332642,
+            "article": {
+              "title": "Varsler Cuba-avgjørelse i løpet av få uker",
+              "url": "https://www.dagbladet.no/studio/72720-nyhetsstudio/13097942-trump-sier-han-vil-ta-cuba-avgjørelse-i-løpet-av-noen-uker",
+              "source_id": "dagbladet.no",
+              "continent": "Europe North",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-24T23:17:32.030280+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.7427916526794434,
+            "article": {
+              "title": "Tot mai multe semne că SUA iau în calcul o lovitură împotriva Cubei. Problema majoră despre care vorbește un membru al administrației Trump",
+              "url": "https://hotnews.ro/tot-mai-multe-semne-ca-sua-iau-in-calcul-o-lovitura-impotriva-cubei-problema-majora-despre-care-vorbeste-un-membru-al-administratiei-trump-2441502",
+              "source_id": "hotnews.ro",
+              "continent": "Europe East",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-24T23:20:03.625289+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.7367897033691406,
+            "article": {
+              "title": "Ο Τραμπ εξετάζει στρατιωτικά πλήγματα στην Κούβα - Ενστάσεις από Ρούμπιο",
+              "url": "https://www.tovima.gr/2026/12/24/the-wall-street-journal/o-tramp-eksetazei-stratiotika-pligmata-stin-kouva-enstaseis-apo-roumpio/",
+              "source_id": "tovima.gr",
+              "continent": "Europe South",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-24T23:18:13.911877+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.7364681363105774,
+            "article": {
+              "title": "Trump rebaja expectativas sobre posible intervención en Cuba: \"No tiene petróleo\"",
+              "url": "https://www.emol.com/noticias/Internacional/2026/12/24/1220932/trump-intervencion-cuba-petroleo.html",
+              "source_id": "emol.com",
+              "continent": "South America",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-24T23:18:35.944081+00:00"
+            }
+          }
+        ]
+      },
+      {
+        "score": 96.51013246719361,
+        "size": 17,
+        "n_sources": 17,
         "n_continents": 9,
         "continents": [
           "China",
@@ -17,1118 +811,1190 @@
           "Europe South",
           "Middle East",
           "North America",
-          "South America",
+          "Oceania",
           "South Asia"
         ],
-        "coherence": 0.7854593992233276,
-        "title": "Russia and Ukraine accuse each other of violating Christmas ceasefire",
+        "coherence": 0.8078420162200928,
+        "title": "A stormy Christmas Eve and more travel disruption ahead for millions of Americans",
         "central_article": {
-          "title": "Russia and Ukraine accuse each other of violating Christmas ceasefire",
-          "url": "https://www.theglobeandmail.com/world/article-russia-ukraine-christmas-ceasefire/",
-          "source_id": "theglobeandmail.com",
-          "continent": "North America",
+          "title": "A stormy Christmas Eve and more travel disruption ahead for millions of Americans",
+          "url": "https://www.bbc.com/news/articles/ckgjj77x61neo",
+          "source_id": "bbc.com",
+          "continent": "Europe North",
           "published_at": null,
-          "scraped_at_utc": "2026-12-24T14:29:49.390522+00:00"
+          "scraped_at_utc": "2026-12-24T23:16:42.640296+00:00"
         },
         "members": [
           {
-            "sim_to_centroid": 0.8878430724143982,
+            "sim_to_centroid": 0.897331714630127,
             "article": {
-              "title": "Russia and Ukraine accuse each other of violating Christmas ceasefire",
-              "url": "https://www.theglobeandmail.com/world/article-russia-ukraine-christmas-ceasefire/",
-              "source_id": "theglobeandmail.com",
-              "continent": "North America",
-              "published_at": null,
-              "scraped_at_utc": "2026-12-24T14:29:49.390522+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.8778572678565979,
-            "article": {
-              "title": "Russia bombards Ukraine ahead of Christmas ceasefire",
-              "url": "https://www.pbs.org/newshour/show/russia-bombards-ukraine-ahead-of-christmas-ceasefire",
-              "source_id": "pbs.org",
-              "continent": "North America",
-              "published_at": null,
-              "scraped_at_utc": "2026-12-24T14:32:45.951295+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.8684753179550171,
-            "article": {
-              "title": "Guerre Ukraine : début de la trêve de Noël après une journée de frappes russes massives",
-              "url": "https://www.lorientlejour.com/article/1558795/ukraine-debut-de-la-treve-de-noel-apres-une-journee-de-frappes-russes-massives.html",
-              "source_id": "lorientlejour.com",
-              "continent": "Middle East",
-              "published_at": null,
-              "scraped_at_utc": "2026-12-24T14:30:16.491538+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.8644250631332397,
-            "article": {
-              "title": "Russia rains missiles on Ukraine ahead of ‘Christmas ceasefire’",
-              "url": "https://www.channel4.com/news/russia-rains-missiles-on-ukraine-ahead-of-christmas-ceasefire",
-              "source_id": "channel4.com",
-              "continent": "Europe North",
-              "published_at": null,
-              "scraped_at_utc": "2026-12-24T14:27:31.280985+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.8622317314147949,
-            "article": {
-              "title": "Se inicia la tregua navideña tras una andanada de bombardeos de Rusia contra Ucrania",
-              "url": "https://www.elespectador.com/mundo/europa/se-inicia-la-tregua-navidena-tras-una-andanada-de-bombardeos-de-rusia-contra-ucrania/",
-              "source_id": "elespectador.com",
-              "continent": "South America",
-              "published_at": null,
-              "scraped_at_utc": "2026-12-24T14:29:27.540072+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.8592343330383301,
-            "article": {
-              "title": "Christmas truce takes effect in war-weary Ukraine",
-              "url": "https://kathmandupost.com/world/2026/12/24/christmas-truce-takes-effect-in-war-weary-ukraine",
-              "source_id": "kathmandupost.com",
-              "continent": "South Asia",
-              "published_at": null,
-              "scraped_at_utc": "2026-12-24T14:33:34.433712+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.8592044115066528,
-            "article": {
-              "title": "Fragile Christmas truce begins in Ukraine after a day of deadly Russian strikes",
-              "url": "https://www.france24.com/en/europe/20261223-fragile-christmas-truce-begins-in-ukraine-after-deadly-russian-strikes",
-              "source_id": "france24.com",
-              "continent": "Europe South",
-              "published_at": null,
-              "scraped_at_utc": "2026-12-24T14:28:31.418777+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.8562905788421631,
-            "article": {
-              "title": "Russia Ukraine Christmas Ceasefire",
-              "url": "https://www.bhaskar.com/g/international/news/russia-ukraine-war-christmas-ceasefire-trump-missile-attack-kiev-140082224.html",
-              "source_id": "bhaskar.com",
-              "continent": "South Asia",
-              "published_at": null,
-              "scraped_at_utc": "2026-12-24T14:33:18.525277+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.8543437719345093,
-            "article": {
-              "title": "Ukraine and allies call on Russia to extend Christmas truce",
-              "url": "https://www.euronews.com/2026/12/24/ukraine-and-allies-call-on-russia-to-extend-christmas-truce-into-january",
-              "source_id": "euronews.com",
-              "continent": "Europe North",
-              "published_at": null,
-              "scraped_at_utc": "2026-12-24T14:27:32.692699+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.8456652760505676,
-            "article": {
-              "title": "First Russia-Ukraine Christmas Ceasefire Comes Into Force",
-              "url": "https://time.com/article/2026/12/23/deadly-strikes-russia-ukraine-cease-fire/",
-              "source_id": "time.com",
-              "continent": "North America",
-              "published_at": null,
-              "scraped_at_utc": "2026-12-24T14:32:43.777739+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.8363876342773438,
-            "article": {
-              "title": "Trêve de Noël : la Russie et l’Ukraine s’accusent mutuellement de violations",
-              "url": "https://www.lesoir.be/790183/article/2026-12-24/treve-de-noel-la-russie-et-lukraine-saccusent-mutuellement-de-violations",
-              "source_id": "lesoir.be",
-              "continent": "Europe South",
-              "published_at": null,
-              "scraped_at_utc": "2026-12-24T14:28:39.339316+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.8323084712028503,
-            "article": {
-              "title": "Trump's Christmas ceasefire faces 1st-day violations as Ukraine reports Russian attacks.",
-              "url": "https://kyivindependent.com/trumps-christmas-ceasefire-faces-1st-day-violations-as-ukraine-reports-russian-attacks/",
-              "source_id": "kyivindependent.com",
-              "continent": "Europe East",
-              "published_at": null,
-              "scraped_at_utc": "2026-12-24T14:30:58.887639+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.8179730176925659,
-            "article": {
-              "title": "US launches Christmas ceasefire monitoring mechanism as Ukraine fears Russian violations.",
-              "url": "https://kyivindependent.com/us-launches-christmas-ceasefire-monitoring-mechanism-as-ukraine-fears-russian-violations/",
-              "source_id": "kyivindependent.com",
-              "continent": "Europe East",
-              "published_at": null,
-              "scraped_at_utc": "2026-12-24T14:30:58.887639+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.8113435506820679,
-            "article": {
-              "title": "Ucrânia e Rússia iniciam trégua de Natal, e Zelensky propõe extensão da pausa nos combates até 7 de janeiro",
-              "url": "https://oglobo.globo.com/mundo/noticia/2026/12/24/ucrania-e-russia-iniciam-tregua-de-natal-e-zelensky-propoe-extensao-da-pausa-nos-combates-ate-7-de-janeiro.ghtml",
-              "source_id": "oglobo.globo.com",
-              "continent": "South America",
-              "published_at": null,
-              "scraped_at_utc": "2026-12-24T14:29:19.958346+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.8102862238883972,
-            "article": {
-              "title": "Russia Sends 52 Drones at Ukraine Before Christmas Ceasefire Takes Hold",
-              "url": "https://www.kyivpost.com/post/93832",
-              "source_id": "kyivpost.com",
-              "continent": "Europe East",
-              "published_at": null,
-              "scraped_at_utc": "2026-12-24T14:30:57.309422+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.8096209168434143,
-            "article": {
-              "title": "Russia Hits 2 Ukrainian Cities During Christmas Truce, Accuses Kyiv of Violations",
-              "url": "https://www.kyivpost.com/post/93854",
-              "source_id": "kyivpost.com",
-              "continent": "Europe East",
-              "published_at": null,
-              "scraped_at_utc": "2026-12-24T14:30:57.309422+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.8092460632324219,
-            "article": {
-              "title": "Weihnachten in der Ukraine Feuerpause ohne Bedeutung?",
-              "url": "https://www.tagesschau.de/ausland/ukraine-waffenruhe-saporischschja-100.html",
-              "source_id": "tagesschau.de",
-              "continent": "Europe North",
-              "published_at": null,
-              "scraped_at_utc": "2026-12-24T14:27:44.580349+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.8089913129806519,
-            "article": {
-              "title": "Ukraine's allies call for ceasefire with Russia to extend over holiday period",
-              "url": "https://www.thenationalnews.com/news/europe/2026/12/24/russia-and-ukraine-begin-ceasefire-as-starlink-admits-limiting-drone-speeds/",
-              "source_id": "thenationalnews.com",
-              "continent": "Middle East",
-              "published_at": null,
-              "scraped_at_utc": "2026-12-24T14:30:07.823280+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.802794337272644,
-            "article": {
-              "title": "Rusia acusa a Ucrania de violar la tregua navideña y limita su compromiso a tres alto el fuego",
-              "url": "https://www.rtve.es/noticias/20261224/rusia-acusa-ucrania-violar-tregua-navidena-limita-compromiso-tres-altos-fuego/17373440.shtml",
-              "source_id": "rtve.es",
-              "continent": "Europe South",
-              "published_at": null,
-              "scraped_at_utc": "2026-12-24T14:28:43.535485+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.7988981008529663,
-            "article": {
-              "title": "Ukraine am Heiligen Abend: Die Waffenruhe hält vorerst",
-              "url": "https://www.diepresse.com/41576895/ukraine-am-heiligen-abend-die-waffenruhe-haelt-vorerst",
-              "source_id": "diepresse.com",
-              "continent": "Europe North",
-              "published_at": null,
-              "scraped_at_utc": "2026-12-24T14:27:54.069103+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.7807224988937378,
-            "article": {
-              "title": "Kyiv accuses Moscow of violating Christmas ceasefire ‘more than 100 times’ on first day",
-              "url": "https://www.independent.co.uk/news/world/europe/ukraine-russia-war-live-christmas-truce-ceasefire-strikes-trump-putin-zelensky-b3107939.html",
-              "source_id": "independent.co.uk",
-              "continent": "Europe North",
-              "published_at": null,
-              "scraped_at_utc": "2026-12-24T14:27:27.691781+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.7768401503562927,
-            "article": {
-              "title": "DR i Ukraine: Våbenhvile giver et tiltrængt pusterum i julen",
-              "url": "https://www.dr.dk/nyheder/udland/dr-i-ukraine-vaabenhvile-giver-et-tiltraengt-pusterum-i-julen",
-              "source_id": "dr.dk",
-              "continent": "Europe North",
-              "published_at": null,
-              "scraped_at_utc": "2026-12-24T14:28:15.851007+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.7722039222717285,
-            "article": {
-              "title": "Russian forces strictly observe Christmas ceasefire — top brass",
-              "url": "https://tass.com/politics/2240593",
-              "source_id": "tass.com",
-              "continent": "Europe East",
-              "published_at": null,
-              "scraped_at_utc": "2026-12-24T14:31:12.348794+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.771141529083252,
-            "article": {
-              "title": "Military operation in Ukraine Russia registers 346 Christmas ceasefire breaches by Ukrainian army",
-              "url": "https://tass.com/politics/2240457",
-              "source_id": "tass.com",
-              "continent": "Europe East",
-              "published_at": null,
-              "scraped_at_utc": "2026-12-24T14:31:12.348794+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.7664963006973267,
-            "article": {
-              "title": "Two Dead in Ukrainian Drone Strikes on Russia as Christmas Truce Takes Effect",
-              "url": "https://www.themoscowtimes.com/2026/12/24/two-dead-in-ukrainian-drone-strikes-on-russia-as-christmas-truce-takes-effect-a812609",
-              "source_id": "themoscowtimes.com",
-              "continent": "Europe East",
-              "published_at": null,
-              "scraped_at_utc": "2026-12-24T14:31:02.969059+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.7610220909118652,
-            "article": {
-              "title": "La UE respalda a Zelenski y pide extender dos semanas la tregua de Navidad entre Ucrania y Rusia",
-              "url": "https://www.lavanguardia.com/internacional/20261224/11716394/la-ue-respalda-a-zelenski-y-pide-extender-dos-semanas-la-tregua-de-navidad-entre-ucrania-y-rusia.html",
-              "source_id": "lavanguardia.com",
-              "continent": "Europe South",
-              "published_at": null,
-              "scraped_at_utc": "2026-12-24T14:28:40.915883+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.760200023651123,
-            "article": {
-              "title": "European leaders call for full Ukraine ceasefire over holiday period",
-              "url": "https://www.politico.eu/article/european-leaders-call-for-full-ukraine-ceasefire-over-holiday-period/",
-              "source_id": "politico.eu",
-              "continent": "Europe North",
-              "published_at": null,
-              "scraped_at_utc": "2026-12-24T14:27:33.888914+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.750592052936554,
-            "article": {
-              "title": "Erklärt : Waffenruhen im Ukraine-Krieg: Was von den Feuerpausen über die Festtage zu erwarten ist",
-              "url": "https://www.nzz.ch/international/waffenruhen-im-ukraine-krieg-was-von-den-feuerpausen-ueber-die-festtage-zu-erwarten-ist-ld.10101095",
-              "source_id": "nzz.ch",
-              "continent": "Europe South",
-              "published_at": null,
-              "scraped_at_utc": "2026-12-24T14:28:00.047400+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.7438122630119324,
-            "article": {
-              "title": "Moscou accuse Kiev de violer la trêve de 48 heures pour Noël Guerre russo-ukrainienne aujourd'hui à",
-              "url": "https://www.rts.ch/info/monde/2026/article/guerre-en-ukraine-moscou-accuse-kiev-de-violer-la-treve-de-noel-29458508.html",
-              "source_id": "rts.ch",
-              "continent": "Europe South",
-              "published_at": null,
-              "scraped_at_utc": "2026-12-24T14:28:33.341785+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.7417409420013428,
-            "article": {
-              "title": "Russian attacks kill 14, injure 93 across Ukraine over past day, leaving thousands without power on Christmas Eve.",
-              "url": "https://kyivindependent.com/russian-attacks-kill-14-injure-93-across-ukraine-over-past-day-leaving-thousands-without-power-on-christmas-eve/",
-              "source_id": "kyivindependent.com",
-              "continent": "Europe East",
-              "published_at": null,
-              "scraped_at_utc": "2026-12-24T14:30:58.887639+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.7351504564285278,
-            "article": {
-              "title": "Россия весь день била по Украине — прямо перед рождественским перемирием. Только в Киеве — семь погибших",
-              "url": "https://meduza.io/feature/2026/12/23/rossiya-ves-den-biet-po-ukraine-pryamo-pered-rozhdestvenskim-peremiriem-tolko-v-kieve-sem-pogibshih",
-              "source_id": "meduza.io",
-              "continent": "Europe East",
-              "published_at": null,
-              "scraped_at_utc": "2026-12-24T14:31:00.108564+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.734110951423645,
-            "article": {
-              "title": "Kremlinul respinge ideea prelungirii armistițiului de Crăciun din Ucraina",
-              "url": "https://www.g4media.ro/kremlinul-respinge-ideea-prelungirii-armistitiului-de-craciun-din-ucraina.html",
-              "source_id": "g4media.ro",
-              "continent": "Europe East",
-              "published_at": null,
-              "scraped_at_utc": "2026-12-24T14:30:52.022106+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.7332645654678345,
-            "article": {
-              "title": "Russia, Ukraine Hold Truce as Kremlin Downplays Longer Pause",
-              "url": "https://www.bloomberg.com/news/articles/2026-12-23/russia-and-ukraine-begin-rare-holiday-truce-as-peace-remains-elusive",
-              "source_id": "bloomberg.com",
-              "continent": "North America",
-              "published_at": null,
-              "scraped_at_utc": "2026-12-24T14:32:42.243468+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.7316527962684631,
-            "article": {
-              "title": "Ce înseamnă de fapt oferta lui Putin de încetare a focului de sărbători",
-              "url": "https://hotnews.ro/ce-inseamna-de-fapt-oferta-lui-putin-de-incetare-a-focului-de-sarbatori-2437762",
-              "source_id": "hotnews.ro",
-              "continent": "Europe East",
-              "published_at": null,
-              "scraped_at_utc": "2026-12-24T14:30:41.906641+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.723164439201355,
-            "article": {
-              "title": "Ukraine and European allies call for 48-hour truce to extend into January",
-              "url": "https://www.bbc.com/news/articles/cmvggevxrdzno",
+              "title": "A stormy Christmas Eve and more travel disruption ahead for millions of Americans",
+              "url": "https://www.bbc.com/news/articles/ckgjj77x61neo",
               "source_id": "bbc.com",
               "continent": "Europe North",
               "published_at": null,
-              "scraped_at_utc": "2026-12-24T14:27:26.414929+00:00"
+              "scraped_at_utc": "2026-12-24T23:16:42.640296+00:00"
             }
           },
           {
-            "sim_to_centroid": 0.7223520278930664,
+            "sim_to_centroid": 0.8893284797668457,
             "article": {
-              "title": "A la veille de Noël, la ville ukrainienne de Zaporijia cible de violents bombardements russes",
-              "url": "https://www.lemonde.fr/international/article/2026/12/24/en-ukraine-sous-couvert-de-treve-de-noel-la-russie-intensifie-son-pilonnage-de-zaporijia_6825036_3210.html",
-              "source_id": "lemonde.fr",
+              "title": "Neige, pluies torrentielles et des milliers de vols annulés : le ciel se déchaîne sur les Américains avant Noël",
+              "url": "https://www.lesoir.be/790231/article/2026-12-24/neige-pluies-torrentielles-et-des-milliers-de-vols-annules-le-ciel-se-dechaine",
+              "source_id": "lesoir.be",
               "continent": "Europe South",
               "published_at": null,
-              "scraped_at_utc": "2026-12-24T14:28:26.743248+00:00"
+              "scraped_at_utc": "2026-12-24T23:18:01.739033+00:00"
             }
           },
           {
-            "sim_to_centroid": 0.7169479131698608,
+            "sim_to_centroid": 0.8879776000976562,
             "article": {
-              "title": "США начали следить за соблюдением рождественского перемирия, заявили в Киеве. Москва утверждает, что ей об этом ничего не известно",
-              "url": "https://meduza.io/news/2026/12/24/ssha-nachali-sledit-za-soblyudeniem-rozhdestvenskogo-peremiriya-mezhdu-rossiey-i-ukrainoy-minoborony-rf-uzhe-zayavilo-o-346-narusheniyah-so-storony-vsu",
-              "source_id": "meduza.io",
+              "title": "USA: Schneestürme durchkreuzen an Weihnachten die Reisepläne",
+              "url": "https://www.diepresse.com/41576890/usa-schneestuerme-durchkreuzen-an-weihnachten-die-reiseplaene",
+              "source_id": "diepresse.com",
+              "continent": "Europe North",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-24T23:17:15.902748+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.8818402290344238,
+            "article": {
+              "title": "Schneestürme und Unwetter erschweren Reisen zu Weihnachten in den USA",
+              "url": "https://www.tagesschau.de/ausland/amerika/usa-wetter-chaos-100.html",
+              "source_id": "tagesschau.de",
+              "continent": "Europe North",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-24T23:17:01.123446+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.8409963250160217,
+            "article": {
+              "title": "Wretched weather in US prompts holiday travel chaos",
+              "url": "https://www.scmp.com/news/world/united-states-canada/article/3379292/wretched-weather-us-prompts-holiday-travel-chaos?module=top_story&pgtype=homepage",
+              "source_id": "scmp.com",
+              "continent": "China",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-24T23:22:11.422904+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.8143082857131958,
+            "article": {
+              "title": "Neige, vent et pluies torrentielles: le ciel se déchaîne sur les Américains avant Noël Transports paralysés hier à",
+              "url": "https://www.rts.ch/info/monde/2026/article/etats-unis-une-tempete-hivernale-paralyse-les-transports-29458368.html",
+              "source_id": "rts.ch",
+              "continent": "Europe South",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-24T23:17:55.641447+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.8103917241096497,
+            "article": {
+              "title": "In den USA werden an Heiligabend Überschwemmungen und Sturm befürchtet",
+              "url": "https://www.nzz.ch/panorama/kurz-vor-weihnachten-wintersturm-gefaehrdet-reiseverkehr-in-den-usa-ld.10100224",
+              "source_id": "nzz.ch",
+              "continent": "Europe South",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-24T23:17:21.999316+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.8048800230026245,
+            "article": {
+              "title": "Delta plane slides off runway in Minnesota as severe weather across US causes Christmas travel chaos",
+              "url": "https://www.independent.co.uk/news/world/americas/ground-stops-us-airports-weather-delays-updates-b3108228.html",
+              "source_id": "independent.co.uk",
+              "continent": "Europe North",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-24T23:16:44.005320+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.8043452501296997,
+            "article": {
+              "title": "Storms lead to cancelled flights, dangerous roads for U.S. travellers",
+              "url": "https://www.theglobeandmail.com/world/article-us-weather-christmas-travel-flight-delays-rain-snow/",
+              "source_id": "theglobeandmail.com",
+              "continent": "North America",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-24T23:19:11.131006+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.8026160001754761,
+            "article": {
+              "title": "Sturmböen und heftiger Regen: Weihnachten wird ungemütlich",
+              "url": "https://www.zdfheute.de/panorama/wetter-weihnachten-102.html",
+              "source_id": "zdfheute.de",
+              "continent": "Europe North",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-24T23:17:18.175279+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.7921799421310425,
+            "article": {
+              "title": "平安夜大風雨襲美東 紐約紐瓦克機場一度停飛 逾千航班延誤",
+              "url": "https://www.singtaousa.com/2026/12/24/news/usa/weather-outside-is-frightful-christmas-eve-travelers-face-delayed-flights/",
+              "source_id": "singtaousa.com",
+              "continent": "China",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-24T23:22:29.976132+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.7767311334609985,
+            "article": {
+              "title": "US winter storm triggers flash flood warnings, disrupts 5,000 flights on",
+              "url": "https://timesofindia.indiatimes.com/world/us/christmas-eve-chaos-in-us-flooding-power-cuts-and-thousands-of-flight-delays/articleshow/137029658.cms",
+              "source_id": "timesofindia.indiatimes.com",
+              "continent": "South Asia",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-24T23:22:40.562413+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.7733793258666992,
+            "article": {
+              "title": "В США в канун Рождества отменили из-за непогоды более 550 авиарейсов, задержали свыше 4,2 тыс. В мире",
+              "url": "http://belta.by/world/view/v-ssha-v-kanun-rozhdestva-otmenili-iz-za-nepogody-bolee-550-aviarejsov-zaderzhali-svyshe-42-tys-817248-2026/",
+              "source_id": "belta.by",
               "continent": "Europe East",
               "published_at": null,
-              "scraped_at_utc": "2026-12-24T14:31:00.108564+00:00"
+              "scraped_at_utc": "2026-12-24T23:21:06.015365+00:00"
             }
           },
           {
-            "sim_to_centroid": 0.703399658203125,
+            "sim_to_centroid": 0.7733421325683594,
             "article": {
-              "title": "Russia-Ukraine ceasefire begins: History suggests these deals rarely hold",
-              "url": "https://www.aljazeera.com/news/2026/12/24/russia-ukraine-ceasefire-begins-history-suggests-these-deals-rarely-hold",
+              "title": "Raging storm leaves more than 250,000 US homes powerless before Christmas",
+              "url": "https://www.aljazeera.com/news/2026/12/24/raging-storm-leaves-more-than-250000-us-homes-powerless-before-christmas",
               "source_id": "aljazeera.com",
               "continent": "Middle East",
               "published_at": null,
-              "scraped_at_utc": "2026-12-24T14:30:06.425481+00:00"
+              "scraped_at_utc": "2026-12-24T23:19:29.951545+00:00"
             }
           },
           {
-            "sim_to_centroid": 0.7025662660598755,
+            "sim_to_centroid": 0.7720000743865967,
             "article": {
-              "title": "俄方宣布24日至26日临时停火",
-              "url": "https://track.sohu.com/promotion?link=CAIoV%252BEl5%252BJBKY%252B%252Bn67ux4qiit2RHJMk0LRKhdz3N9vjDg%252BbZP%252FV9HTL2icBNtaHMP8F3rasA6AnBTlxehZ%252F8rAH74vV8DapyASMXdm9weBivBctkaES9wbZRg3P6aRY4IQp6tvScv%252FFd%252BYpwfGMcw9F7Ug%252BLk6yS8yodr5lLr8%253D&pcm=202.533_3_0.300062626_5301.0&scm=10001.533_14-200000.0.0-0-0-0-0.0",
-              "source_id": "news.sohu.com",
-              "continent": "China",
+              "title": "Wild weather puts a dampener on Christmas as dangerous surf and rain lashes east coast",
+              "url": "https://www.sbs.com.au/news/article/wild-weather-puts-a-dampener-on-christmas-as-dangerous-surf-and-rain-lashes-east-coast/fc8gelfkr",
+              "source_id": "sbs.com.au",
+              "continent": "Oceania",
               "published_at": null,
-              "scraped_at_utc": "2026-12-24T14:33:06.963534+00:00"
+              "scraped_at_utc": "2026-12-24T23:19:14.226204+00:00"
             }
           },
           {
-            "sim_to_centroid": 0.701214075088501,
+            "sim_to_centroid": 0.7136725187301636,
             "article": {
-              "title": "Myanmar Regime Leader Declares 36-Hour Christmas Ceasefire",
-              "url": "https://www.irrawaddy.com/news/burma/myanmar-regime-leader-declares-36-hour-christmas-ceasefire.html",
-              "source_id": "irrawaddy.com",
+              "title": "Christmas Eve traffic on highways expected to increase ahead of midnight",
+              "url": "https://www.thestar.com.my/news/nation/2026/12/24/christmas-eve-traffic-on-highways-expected-to-increase-ahead-of-midnight",
+              "source_id": "thestar.com.my",
               "continent": "East Asia",
               "published_at": null,
-              "scraped_at_utc": "2026-12-24T14:34:33.700274+00:00"
+              "scraped_at_utc": "2026-12-24T23:23:53.710911+00:00"
             }
           },
           {
-            "sim_to_centroid": 0.6994352340698242,
+            "sim_to_centroid": 0.6979928612709045,
             "article": {
-              "title": "Burnham backs call for Ukraine-Russia ceasefire to continue after Christmas",
-              "url": "https://www.thetimes.com/world/europe/article/zelensky-ukraine-russia-ceasefire-continue-christmas-76nl56nlt",
-              "source_id": "thetimes.com",
-              "continent": "Europe North",
+              "title": "ICY ROADS, AVALANCHES Year-end holiday travel at risk as heavy snow expected after Christmas December 24, 2026",
+              "url": "https://www.asahi.com/ajw/articles/17161606",
+              "source_id": "asahi.com",
+              "continent": "East Asia",
               "published_at": null,
-              "scraped_at_utc": "2026-12-24T14:27:29.187356+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.6878457069396973,
-            "article": {
-              "title": "Oekraïne kan kort ademhalen, maar daarna barst oorlog weer los",
-              "url": "https://www.rtl.nl/nieuws/buitenland/artikel/5672216/oorlog-oekraine-wapenstilstand-rusland-kerst",
-              "source_id": "rtl.nl",
-              "continent": "Europe North",
-              "published_at": null,
-              "scraped_at_utc": "2026-12-24T14:27:40.057157+00:00"
+              "scraped_at_utc": "2026-12-24T23:23:41.047758+00:00"
             }
           }
         ]
       },
       {
-        "score": 133.85007608780091,
-        "size": 22,
-        "n_sources": 22,
+        "score": 86.84712095881477,
+        "size": 19,
+        "n_sources": 16,
         "n_continents": 8,
         "continents": [
+          "China",
           "East Asia",
+          "Europe East",
+          "Europe North",
+          "Middle East",
+          "North America",
+          "South America",
+          "South Asia"
+        ],
+        "coherence": 0.8224238157272339,
+        "title": "Trump says he will sign law restricting China’s AI chip access despite doubts",
+        "central_article": {
+          "title": "Trump says he will sign law restricting China’s AI chip access despite doubts",
+          "url": "https://www.independent.co.uk/news/world/americas/us-politics/trump-restricting-china-ai-chip-access-b3108260.html",
+          "source_id": "independent.co.uk",
+          "continent": "Europe North",
+          "published_at": null,
+          "scraped_at_utc": "2026-12-24T23:16:44.005320+00:00"
+        },
+        "members": [
+          {
+            "sim_to_centroid": 0.9020202159881592,
+            "article": {
+              "title": "Trump says he will sign law restricting China’s AI chip access despite doubts",
+              "url": "https://www.independent.co.uk/news/world/americas/us-politics/trump-restricting-china-ai-chip-access-b3108260.html",
+              "source_id": "independent.co.uk",
+              "continent": "Europe North",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-24T23:16:44.005320+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.9005308747291565,
+            "article": {
+              "title": "Trump to sign AI chip crackdown bill despite retaliation threats from China",
+              "url": "https://www.theglobeandmail.com/world/article-trump-to-sign-ai-chip-crackdown-bill/",
+              "source_id": "theglobeandmail.com",
+              "continent": "North America",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-24T23:19:11.131006+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.893372654914856,
+            "article": {
+              "title": "Trump dice que firmará ley que limita venta de chips a China a pesar que no le gusta",
+              "url": "https://www.elespectador.com/mundo/america/trump-dice-que-firmara-ley-que-limita-venta-de-chips-a-china-a-pesar-que-no-le-gusta/",
+              "source_id": "elespectador.com",
+              "continent": "South America",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-24T23:18:49.298391+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.8903974890708923,
+            "article": {
+              "title": "Trump to sign Bill restricting China's access to AI chips; Beijing warns of countermeasures",
+              "url": "https://www.channelnewsasia.com/world/trump-sign-bill-restricting-chinas-access-ai-chips-beijing-warns-countermeasures-6736406",
+              "source_id": "channelnewsasia.com",
+              "continent": "East Asia",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-24T23:23:30.076697+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.8893829584121704,
+            "article": {
+              "title": "Trump to sign Bill restricting China’s access to AI chips; Beijing warns of countermeasures",
+              "url": "https://www.straitstimes.com/world/united-states/trump-says-will-not-veto-us-chip-export-control-bill-reports-nbc-news?ref=top-stories",
+              "source_id": "straitstimes.com",
+              "continent": "East Asia",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-24T23:23:51.000938+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.8789302110671997,
+            "article": {
+              "title": "Trump dice que firmará el proyecto de ley que restringe la exportación de chips avanzados",
+              "url": "https://www.latercera.com/mundo/noticia/trump-dice-que-firmara-el-proyecto-de-ley-que-restringe-la-exportacion-de-chips-avanzados/",
+              "source_id": "latercera.com",
+              "continent": "South America",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-24T23:18:47.854408+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.8541685342788696,
+            "article": {
+              "title": "Trump vil underskrive omdiskuteret chiplov",
+              "url": "https://politiken.dk/internationalt/art11112379/Trump-vil-underskrive-omdiskuteret-chiplov",
+              "source_id": "politiken.dk",
+              "continent": "Europe North",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-24T23:17:26.158426+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.8518000841140747,
+            "article": {
+              "title": "Trump says he’ll sign sweeping chip bills as China vows ‘resolute countermeasures’",
+              "url": "https://www.scmp.com/news/china/diplomacy/article/3379293/trump-says-hell-sign-sweeping-chip-bills-china-vows-resolute-countermeasures?module=top_story&pgtype=homepage",
+              "source_id": "scmp.com",
+              "continent": "China",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-24T23:22:11.422904+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.8517054319381714,
+            "article": {
+              "title": "‘Lots of problems’: Trump to sign AI chip bill despite warning of trade",
+              "url": "https://timesofindia.indiatimes.com/world/us/lots-of-problems-trump-to-sign-ai-chip-bill-despite-warning-of-trade-fallout-with-china/articleshow/137027268.cms",
+              "source_id": "timesofindia.indiatimes.com",
+              "continent": "South Asia",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-24T23:22:40.562413+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.8369153738021851,
+            "article": {
+              "title": "Trump says he'll sign chips export bill after announcing extension of trade truce with China",
+              "url": "https://www.pbs.org/newshour/politics/trump-says-hell-sign-chips-export-bill-after-announcing-extension-of-trade-truce-with-china",
+              "source_id": "pbs.org",
+              "continent": "North America",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-24T23:22:10.159785+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.8268517851829529,
+            "article": {
+              "title": "Trump vil underskrive chiplov trods frygt for handelskrig",
+              "url": "https://www.dr.dk/nyheder/udland/trump-vil-underskrive-chiplov-trods-frygt-handelskrig",
+              "source_id": "dr.dk",
+              "continent": "Europe North",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-24T23:17:37.442425+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.7939966320991516,
+            "article": {
+              "title": "Трамп намерен подписать закон об ужесточении контроля за экспортом чипов для ИИ В мире",
+              "url": "http://belta.by/world/view/tramp-nameren-podpisat-zakon-ob-uzhestochenii-kontrolja-za-eksportom-chipov-dlja-ii-817237-2026/",
+              "source_id": "belta.by",
+              "continent": "Europe East",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-24T23:21:06.015365+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.7831918001174927,
+            "article": {
+              "title": "國際 川普：很快會簽署晶片出口管制法案",
+              "url": "https://www.cna.com.tw/news/aopl/202612250004.aspx",
+              "source_id": "cna.com.tw",
+              "continent": "East Asia",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-24T23:23:57.167916+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.7817007303237915,
+            "article": {
+              "title": "國際 川普將簽晶片出口管制法案、北京揚言反制 美中貿易恐掀波瀾",
+              "url": "https://www.cna.com.tw/news/aopl/202612250011.aspx",
+              "source_id": "cna.com.tw",
+              "continent": "East Asia",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-24T23:23:57.167916+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.7731060981750488,
+            "article": {
+              "title": "Trump gaat ondanks eerdere kritiek wetten ondertekenen die ASML kunnen raken",
+              "url": "https://nos.nl/artikel/2645280-trump-gaat-ondanks-eerdere-kritiek-wetten-ondertekenen-die-asml-kunnen-raken",
+              "source_id": "nos.nl",
+              "continent": "Europe North",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-24T23:16:52.292742+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.7665871977806091,
+            "article": {
+              "title": "Trump gaat wet ondertekenen die ASML hard kan raken",
+              "url": "https://www.rtl.nl/nieuws/buitenland/artikel/5672475/trump-gaat-chipwetten-die-asml-kunnen-raken-ondertekenen",
+              "source_id": "rtl.nl",
+              "continent": "Europe North",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-24T23:16:56.486023+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.7536524534225464,
+            "article": {
+              "title": "國際 川普稱將簽署晶片出口管制法案 稀土股止跌反彈",
+              "url": "https://www.cna.com.tw/news/aopl/202612253001.aspx",
+              "source_id": "cna.com.tw",
+              "continent": "East Asia",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-24T23:23:57.167916+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.7175132036209106,
+            "article": {
+              "title": "ترامب يوقع قيود الرقائق ويهدد إيران ويتحدث عن كوبا وأوكرانيا",
+              "url": "https://www.annahar.com/international/united-states/378142/ترامب-يوقع-قيود-الرقائق-ويهدد-إيران-ويتحدث-عن-كوبا-وأوكرانيا",
+              "source_id": "annahar.com",
+              "continent": "Middle East",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-24T23:19:53.689141+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.6802286505699158,
+            "article": {
+              "title": "China y Estados Unidos vuelven a chocar, esta vez por los chips de inteligencia artificial",
+              "url": "https://www.elespectador.com/economia/macroeconomia/china-y-estados-unidos-vuelven-a-chocar-esta-vez-por-los-chips-de-inteligencia-artificial/",
+              "source_id": "elespectador.com",
+              "continent": "South America",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-24T23:18:49.298391+00:00"
+            }
+          }
+        ]
+      },
+      {
+        "score": 48.69480350339584,
+        "size": 12,
+        "n_sources": 12,
+        "n_continents": 5,
+        "continents": [
           "Europe East",
           "Europe North",
           "Europe South",
           "Middle East",
-          "Oceania",
-          "South America",
           "South Asia"
         ],
-        "coherence": 0.8452472686767578,
-        "title": "Suicide bomber kills at least 27 at funeral in northwest Pakistan",
+        "coherence": 0.8582455515861511,
+        "title": "Suicide Bombing at Funeral in Pakistan Kills 27, Injures Dozens",
         "central_article": {
-          "title": "Suicide bomber kills at least 27 at funeral in northwest Pakistan",
-          "url": "https://www.euronews.com/2026/12/24/suicide-bomber-kills-at-least-27-wounds-dozens-at-funeral-in-northwestern-pakistan",
-          "source_id": "euronews.com",
-          "continent": "Europe North",
+          "title": "Suicide Bombing at Funeral in Pakistan Kills 27, Injures Dozens",
+          "url": "https://www.kyivpost.com/post/93886",
+          "source_id": "kyivpost.com",
+          "continent": "Europe East",
           "published_at": null,
-          "scraped_at_utc": "2026-12-24T14:27:32.692699+00:00"
+          "scraped_at_utc": "2026-12-24T23:20:18.746685+00:00"
         },
         "members": [
           {
-            "sim_to_centroid": 0.9341405630111694,
+            "sim_to_centroid": 0.9298673868179321,
+            "article": {
+              "title": "Suicide Bombing at Funeral in Pakistan Kills 27, Injures Dozens",
+              "url": "https://www.kyivpost.com/post/93886",
+              "source_id": "kyivpost.com",
+              "continent": "Europe East",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-24T23:20:18.746685+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.9227465391159058,
+            "article": {
+              "title": "Al menos 27 muertos en una explosión suicida durante un funeral en Pakistán",
+              "url": "https://www.lavanguardia.com/internacional/20261224/11716582/muertos-explosion-suicida-funeral-pakistan.html",
+              "source_id": "lavanguardia.com",
+              "continent": "Europe South",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-24T23:18:03.361246+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.9189793467521667,
             "article": {
               "title": "Suicide bomber kills at least 27 at funeral in northwest Pakistan",
               "url": "https://www.euronews.com/2026/12/24/suicide-bomber-kills-at-least-27-wounds-dozens-at-funeral-in-northwestern-pakistan",
               "source_id": "euronews.com",
               "continent": "Europe North",
               "published_at": null,
-              "scraped_at_utc": "2026-12-24T14:27:32.692699+00:00"
+              "scraped_at_utc": "2026-12-24T23:16:49.376596+00:00"
             }
           },
           {
-            "sim_to_centroid": 0.9321451187133789,
-            "article": {
-              "title": "Attentato suicida a un funerale nel nord-ovest del Pakistan: almeno 27 morti e 20 feriti",
-              "url": "https://www.corriere.it/esteri/26_dicembre_24/attentato-suicida-a-un-funerale-nel-nord-ovest-del-pakistan-almeno-27-morti-e-20-feriti-ee575e75-5409-40f9-94e1-2dc98eba4xlk.shtml",
-              "source_id": "corriere.it",
-              "continent": "Europe South",
-              "published_at": null,
-              "scraped_at_utc": "2026-12-24T14:28:48.012508+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.9230915307998657,
-            "article": {
-              "title": "Suicide bomber kills at least 27, injures dozens at Pakistan funeral",
-              "url": "https://www.abc.net.au/news/2026-12-24/funeral-mourners-killed-in-suicide-bombing-in-pakistan/107536022",
-              "source_id": "abc.net.au",
-              "continent": "Oceania",
-              "published_at": null,
-              "scraped_at_utc": "2026-12-24T14:29:50.942718+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.919025719165802,
-            "article": {
-              "title": "27 killed, over 50 injured in suicide attack at funeral gathering in Pakistan",
-              "url": "https://www.hindustantimes.com/world-news/pakistan-several-killed-suspected-suicide-bombing-khyber-pakhtunkhwa-funeral-afghan-border-death-toll-101798096960886.html",
-              "source_id": "hindustantimes.com",
-              "continent": "South Asia",
-              "published_at": null,
-              "scraped_at_utc": "2026-12-24T14:33:22.474726+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.9065787196159363,
+            "sim_to_centroid": 0.9125391840934753,
             "article": {
               "title": "Mindestens 27 Tote bei Selbstmordanschlag in Pakistan",
               "url": "https://www.diepresse.com/41577062/mindestens-27-tote-bei-selbstmordanschlag-in-pakistan",
               "source_id": "diepresse.com",
               "continent": "Europe North",
               "published_at": null,
-              "scraped_at_utc": "2026-12-24T14:27:54.069103+00:00"
+              "scraped_at_utc": "2026-12-24T23:17:15.902748+00:00"
             }
           },
           {
-            "sim_to_centroid": 0.9035813808441162,
+            "sim_to_centroid": 0.9085039496421814,
             "article": {
               "title": "Bei einem Selbstmordanschlag in Pakistan werden mindestens 27 Personen getötet",
               "url": "https://www.nzz.ch/panorama/bei-einem-selbstmordanschlag-in-pakistan-sterben-mindestens-17-menschen-ld.10101169",
               "source_id": "nzz.ch",
               "continent": "Europe South",
               "published_at": null,
-              "scraped_at_utc": "2026-12-24T14:28:00.047400+00:00"
+              "scraped_at_utc": "2026-12-24T23:17:21.999316+00:00"
             }
           },
           {
-            "sim_to_centroid": 0.8954955339431763,
+            "sim_to_centroid": 0.8837568759918213,
             "article": {
               "title": "Bomb kills at least 27 people at funeral ceremony in northwestern Pakistan",
               "url": "https://www.aljazeera.com/news/2026/12/24/bomb-kills-at-least-10-people-at-funeral-ceremony-in-northwestern-pakistan",
               "source_id": "aljazeera.com",
               "continent": "Middle East",
               "published_at": null,
-              "scraped_at_utc": "2026-12-24T14:30:06.425481+00:00"
+              "scraped_at_utc": "2026-12-24T23:19:29.951545+00:00"
             }
           },
           {
-            "sim_to_centroid": 0.893704891204834,
-            "article": {
-              "title": "At least 27 killed in suicide bombing in northwest Pakistan",
-              "url": "https://www.france24.com/en/asia-pacific/20261224-suicide-bomber-kills-at-least-27-in-northwest-pakistan",
-              "source_id": "france24.com",
-              "continent": "Europe South",
-              "published_at": null,
-              "scraped_at_utc": "2026-12-24T14:28:31.418777+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.892753005027771,
-            "article": {
-              "title": "Suicide bomber kills at least 27 in northwest Pakistan",
-              "url": "https://www.bangkokpost.com/world/3378221/suicide-bomber-kills-at-least-27-in-northwest-pakistan",
-              "source_id": "bangkokpost.com",
-              "continent": "East Asia",
-              "published_at": null,
-              "scraped_at_utc": "2026-12-24T14:34:20.714999+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.892753005027771,
-            "article": {
-              "title": "Suicide bomber kills at least 27 in northwest Pakistan",
-              "url": "https://www.thedailystar.net/news/world/asia/news/suicide-bomber-kills-least-27-northwest-pakistan-4368791",
-              "source_id": "thedailystar.net",
-              "continent": "South Asia",
-              "published_at": null,
-              "scraped_at_utc": "2026-12-24T14:33:24.801002+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.8804463148117065,
-            "article": {
-              "title": "27 dræbt i mistænkt selvmordsangreb i Pakistan",
-              "url": "https://www.dr.dk/nyheder/seneste/27-draebt-i-mistaenkt-selvmordsangreb-i-pakistan",
-              "source_id": "dr.dk",
-              "continent": "Europe North",
-              "published_at": null,
-              "scraped_at_utc": "2026-12-24T14:28:15.851007+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.8460226058959961,
+            "sim_to_centroid": 0.8555935621261597,
             "article": {
               "title": "Selbstmordanschlag auf Trauerfeier in Pakistan",
               "url": "https://www.zdfheute.de/politik/ausland/pakistan-anschlag-tote-verletzte-100.html",
               "source_id": "zdfheute.de",
               "continent": "Europe North",
               "published_at": null,
-              "scraped_at_utc": "2026-12-24T14:27:56.610190+00:00"
+              "scraped_at_utc": "2026-12-24T23:17:18.175279+00:00"
             }
           },
           {
-            "sim_to_centroid": 0.840948224067688,
-            "article": {
-              "title": "Många döda i bombdåd vid begravning i Pakistan",
-              "url": "https://www.dn.se/direkt/2026-12-24/manga-doda-i-bombdad-vid-begravning-i-pakistan/",
-              "source_id": "dn.se",
-              "continent": "Europe North",
-              "published_at": null,
-              "scraped_at_utc": "2026-12-24T14:28:05.472684+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.820366621017456,
+            "sim_to_centroid": 0.8304554224014282,
             "article": {
               "title": "पाकिस्तान: खैबर पख्तूनख्वा में जनाजे की नमाज के दौरान आत्मघाती हमला, 27 लोगों की मौत और 30 घायल",
               "url": "https://www.jagran.com/world/pakistan-pakistan-suicide-attack-on-funeral-prayer-in-khyber-pakhtunkhwa-leaves-several-dead-and-injured-40479497.html",
               "source_id": "jagran.com",
               "continent": "South Asia",
               "published_at": null,
-              "scraped_at_utc": "2026-12-24T14:33:19.709576+00:00"
+              "scraped_at_utc": "2026-12-24T23:22:43.872385+00:00"
             }
           },
           {
-            "sim_to_centroid": 0.8131673336029053,
+            "sim_to_centroid": 0.8019216060638428,
             "article": {
-              "title": "Deadly explosion hits funeral ceremony in northwestern Pakistan",
-              "url": "https://www.azernews.az/region/269858.html",
-              "source_id": "azernews.az",
+              "title": "Atentat sinucigaș la o înmormântare în Pakistan: Cel puțin 19 morți și peste 50 de răniți / Talibanii pakistanezi neagă implicarea",
+              "url": "https://www.g4media.ro/atentat-sinucigas-la-o-inmormantare-in-pakistan-cel-putin-19-morti-si-peste-50-de-raniti-talibanii-pakistanezi-neaga-implicarea.html",
+              "source_id": "g4media.ro",
               "continent": "Europe East",
               "published_at": null,
-              "scraped_at_utc": "2026-12-24T14:31:30.105724+00:00"
+              "scraped_at_utc": "2026-12-24T23:20:12.865181+00:00"
             }
           },
           {
-            "sim_to_centroid": 0.8080633878707886,
+            "sim_to_centroid": 0.7887473106384277,
             "article": {
-              "title": "Over 20 killed, 37 injured in suicide attack during funeral prayers in KP's Khyber",
-              "url": "https://www.dawn.com/news/2053455/over-20-killed-37-injured-in-suicide-attack-during-funeral-prayers-in-kps-khyber",
+              "title": "Over 20 killed, 30 injured in suicide attack during funeral prayers in KP's Khyber",
+              "url": "https://www.dawn.com/news/2053455/over-20-killed-30-injured-in-suicide-attack-during-funeral-prayers-in-kps-khyber",
               "source_id": "dawn.com",
               "continent": "South Asia",
               "published_at": null,
-              "scraped_at_utc": "2026-12-24T14:33:35.644147+00:00"
+              "scraped_at_utc": "2026-12-24T23:22:59.435250+00:00"
             }
           },
           {
-            "sim_to_centroid": 0.7696096897125244,
+            "sim_to_centroid": 0.7822097539901733,
             "article": {
               "title": "Pakistan Mehrere Tote durch Selbstmordanschlag",
               "url": "https://www.tagesschau.de/ausland/asien/pakistan-selbstmordanschlag-trauerfeier-100.html",
               "source_id": "tagesschau.de",
               "continent": "Europe North",
               "published_at": null,
-              "scraped_at_utc": "2026-12-24T14:27:44.580349+00:00"
+              "scraped_at_utc": "2026-12-24T23:17:01.123446+00:00"
             }
           },
           {
-            "sim_to_centroid": 0.7661355137825012,
-            "article": {
-              "title": "At least 15 killed, 12 injured in suicide blast in Pakistan’s Khyber Pakhtunkhwa",
-              "url": "https://www.thehindu.com/news/international/several-people-killed-in-suicide-blast-in-pakistan-khyber-pakhtunkhwa/article71852116.ece",
-              "source_id": "thehindu.com",
-              "continent": "South Asia",
-              "published_at": null,
-              "scraped_at_utc": "2026-12-24T14:33:20.884813+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.7573659420013428,
-            "article": {
-              "title": "باكستان.. عشرات القتلى والمصابين في تفجير استهدف صلاة جنازة في خيبر بختونخوا",
-              "url": "https://www.aljazeera.net/news/2026/12/24/%d8%b9%d8%a7%d8%ac%d9%84-%d8%b4%d8%b1%d8%b7%d8%a9-%d8%a8%d9%8a%d8%b4%d8%a7%d9%88%d8%b1-%d8%a8%d8%a5%d9%82%d9%84%d9%8a%d9%85-%d8%ae%d9%8a%d8%a8%d8%b1-%d9%81%d9%8a",
-              "source_id": "aljazeera.net",
-              "continent": "Middle East",
-              "published_at": null,
-              "scraped_at_utc": "2026-12-24T14:30:10.589678+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.746393084526062,
-            "article": {
-              "title": "Cenaze töreninde intihar saldırısı!",
-              "url": "https://www.milliyet.com.tr/dunya/son-dakika-pakistanda-cenaze-toreninde-intihar-saldirisi-can-kaybi-ve-yaralilar-var-7729443",
-              "source_id": "milliyet.com.tr",
-              "continent": "Middle East",
-              "published_at": null,
-              "scraped_at_utc": "2026-12-24T14:30:22.345894+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.7366615533828735,
+            "sim_to_centroid": 0.7636252641677856,
             "article": {
               "title": "पाकिस्तान में अफगान बॉर्डर के पास आत्मघाती हमला, 27 मौतें: जनाजे के दौरान धमाका, शवों के टुकड़े पेड़ों पर मिले; 52 घायल Play video",
               "url": "https://www.bhaskar.com/g/international/news/pakistan-khyber-paktunkhwa-blast-suicide-attack-funeral-update-140083844.html",
               "source_id": "bhaskar.com",
               "continent": "South Asia",
               "published_at": null,
-              "scraped_at_utc": "2026-12-24T14:33:18.525277+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.7169901132583618,
-            "article": {
-              "title": "ATENTADO EM FUNERAL Ataque suicida na província de Khyber Pakhtunkhwa, no Paquistão, mata ao menos 19 pessoas e deixa dezenas de feridos - Abdul Majeed /AFP",
-              "url": "https://www1.folha.uol.com.br/mundo/2026/12/ataque-em-funeral-mata-ao-menos-14-pessoas-no-paquistao.shtml",
-              "source_id": "folha.uol.com.br",
-              "continent": "South America",
-              "published_at": null,
-              "scraped_at_utc": "2026-12-24T14:29:16.589101+00:00"
+              "scraped_at_utc": "2026-12-24T23:22:42.350742+00:00"
             }
           }
         ]
       },
       {
-        "score": 81.14519048259115,
-        "size": 15,
-        "n_sources": 14,
-        "n_continents": 6,
+        "score": 47.577430900564146,
+        "size": 10,
+        "n_sources": 10,
+        "n_continents": 5,
         "continents": [
-          "China",
           "East Asia",
-          "Europe East",
           "Europe North",
           "Europe South",
-          "North America"
+          "North America",
+          "Oceania"
         ],
-        "coherence": 0.8930846452713013,
-        "title": "Dutch court orders Meta to halt sales of smart glasses in the Netherlands",
+        "coherence": 0.8900671005249023,
+        "title": "Dutch court bans sales of Meta glasses in the Netherlands over privacy concerns",
         "central_article": {
-          "title": "Dutch court orders Meta to halt sales of smart glasses in the Netherlands",
-          "url": "https://www.koreaherald.com/article/10980135",
-          "source_id": "koreaherald.com",
-          "continent": "East Asia",
+          "title": "Dutch court bans sales of Meta glasses in the Netherlands over privacy concerns",
+          "url": "https://www.latimes.com/business/story/2026-12-24/dutch-court-bans-sales-of-meta-glasses-in-netherlands-over-privacy-concerns",
+          "source_id": "latimes.com",
+          "continent": "North America",
           "published_at": null,
-          "scraped_at_utc": "2026-12-24T14:34:14.001533+00:00"
+          "scraped_at_utc": "2026-12-24T23:22:02.196035+00:00"
         },
         "members": [
           {
-            "sim_to_centroid": 0.9557894468307495,
+            "sim_to_centroid": 0.9567333459854126,
             "article": {
-              "title": "Dutch court orders Meta to halt sales of smart glasses in the Netherlands",
-              "url": "https://www.koreaherald.com/article/10980135",
-              "source_id": "koreaherald.com",
-              "continent": "East Asia",
+              "title": "Dutch court bans sales of Meta glasses in the Netherlands over privacy concerns",
+              "url": "https://www.latimes.com/business/story/2026-12-24/dutch-court-bans-sales-of-meta-glasses-in-netherlands-over-privacy-concerns",
+              "source_id": "latimes.com",
+              "continent": "North America",
               "published_at": null,
-              "scraped_at_utc": "2026-12-24T14:34:14.001533+00:00"
+              "scraped_at_utc": "2026-12-24T23:22:02.196035+00:00"
             }
           },
           {
-            "sim_to_centroid": 0.9557894468307495,
+            "sim_to_centroid": 0.9557813405990601,
             "article": {
-              "title": "Dutch court orders Meta to halt sales of smart glasses in the Netherlands",
-              "url": "https://www.straitstimes.com/world/europe/dutch-court-orders-meta-to-halt-sales-of-smart-glasses-in-the-netherlands?ref=latest-headlines",
-              "source_id": "straitstimes.com",
-              "continent": "East Asia",
+              "title": "Dutch court bans sale of Meta glasses, citing privacy concerns",
+              "url": "https://www.abc.net.au/news/2026-12-24/dutch-court-bans-sale-of-meta-glasses/107536098",
+              "source_id": "abc.net.au",
+              "continent": "Oceania",
               "published_at": null,
-              "scraped_at_utc": "2026-12-24T14:34:24.742646+00:00"
+              "scraped_at_utc": "2026-12-24T23:19:12.566331+00:00"
             }
           },
           {
-            "sim_to_centroid": 0.9451256990432739,
+            "sim_to_centroid": 0.9241552352905273,
             "article": {
               "title": "Dutch court bans sales of Meta smartglasses",
               "url": "https://www.politico.eu/article/dutch-court-bans-sales-of-meta-smartglasses/",
               "source_id": "politico.eu",
               "continent": "Europe North",
               "published_at": null,
-              "scraped_at_utc": "2026-12-24T14:27:33.888914+00:00"
+              "scraped_at_utc": "2026-12-24T23:16:50.952715+00:00"
             }
           },
           {
-            "sim_to_centroid": 0.9347852468490601,
+            "sim_to_centroid": 0.9168845415115356,
             "article": {
-              "title": "Sale of Meta smart glasses banned in Netherlands",
-              "url": "https://www.bbc.com/news/articles/cqdrrd642v36o",
-              "source_id": "bbc.com",
+              "title": "Gericht verbietet Verkauf von Meta-Brillen in den Niederlanden",
+              "url": "https://www.tagesschau.de/ausland/europa/niederlande-meta-glasses-100.html",
+              "source_id": "tagesschau.de",
               "continent": "Europe North",
               "published_at": null,
-              "scraped_at_utc": "2026-12-24T14:27:26.414929+00:00"
+              "scraped_at_utc": "2026-12-24T23:17:01.123446+00:00"
             }
           },
           {
-            "sim_to_centroid": 0.9311426877975464,
+            "sim_to_centroid": 0.9153792858123779,
             "article": {
-              "title": "Dutch court orders Meta to halt smart glasses sales over privacy fears",
-              "url": "https://www.scmp.com/news/world/europe/article/3379285/dutch-court-orders-meta-halt-smart-glasses-sales-over-privacy-fears?module=top_story&pgtype=homepage",
-              "source_id": "scmp.com",
-              "continent": "China",
-              "published_at": null,
-              "scraped_at_utc": "2026-12-24T14:32:47.128618+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.9311426877975464,
-            "article": {
-              "title": "Dutch court orders Meta to halt smart glasses sales over privacy fears",
-              "url": "https://www.scmp.com/news/world/europe/article/3379285/dutch-court-orders-meta-halt-smart-glasses-sales-over-privacy-fears?module=latest&pgtype=homepage",
-              "source_id": "scmp.com",
-              "continent": "China",
-              "published_at": null,
-              "scraped_at_utc": "2026-12-24T14:32:47.128618+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.9194521903991699,
-            "article": {
-              "title": "Meta musí v Nizozemsku hned přestat prodávat chytré brýle, rozhodl soud",
-              "url": "https://ct24.ceskatelevize.cz/clanek/svet/meta-musi-v-nizozemsku-hned-prestat-prodavat-chytre-bryle-rozhodl-soud-380738",
-              "source_id": "ct24.ceskatelevize.cz",
-              "continent": "Europe East",
-              "published_at": null,
-              "scraped_at_utc": "2026-12-24T14:30:47.692005+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.8969222903251648,
-            "article": {
-              "title": "Nederländerna förbjuder Metas glasögon",
-              "url": "https://www.dn.se/direkt/2026-12-24/nederlanderna-forbjuder-metas-glasogon/",
-              "source_id": "dn.se",
+              "title": "Meta smart glasses banned in Netherlands on privacy concerns",
+              "url": "https://www.irishtimes.com/world/europe/2026/12/24/meta-smart-glasses-banned-in-netherlands-on-privacy-concerns/",
+              "source_id": "irishtimes.com",
               "continent": "Europe North",
               "published_at": null,
-              "scraped_at_utc": "2026-12-24T14:28:05.472684+00:00"
+              "scraped_at_utc": "2026-12-24T23:19:28.680026+00:00"
             }
           },
           {
-            "sim_to_centroid": 0.8910587430000305,
+            "sim_to_centroid": 0.8804757595062256,
             "article": {
-              "title": "1 t Verden Meta må stanse salget av smartbriller i Nederland",
-              "url": "https://www.aftenposten.no/verden/i/vkOKJm/meta-maa-stanse-salget-av-smartbriller-i-nederland",
-              "source_id": "aftenposten.no",
-              "continent": "Europe North",
-              "published_at": null,
-              "scraped_at_utc": "2026-12-24T14:28:07.348108+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.888829231262207,
-            "article": {
-              "title": "Domstol forbyder salg af Metas 'smarte' briller",
-              "url": "https://www.dr.dk/nyheder/seneste/domstol-forbyder-salg-af-metas-smarte-briller",
-              "source_id": "dr.dk",
-              "continent": "Europe North",
-              "published_at": null,
-              "scraped_at_utc": "2026-12-24T14:28:15.851007+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.8876326680183411,
-            "article": {
-              "title": "Meta Smart Glasses Banned in Netherlands on Privacy Concerns",
-              "url": "https://www.bloomberg.com/news/articles/2026-12-24/meta-smart-glasses-banned-in-netherlands-over-privacy-concerns-my1k4dgu?srnd=homepage-americas",
-              "source_id": "bloomberg.com",
+              "title": "Dutch court orders immediate ban on sale of Meta glasses in the Netherlands over privacy concerns By Mike Corder, Associated Press",
+              "url": "https://www.pbs.org/newshour/world/dutch-court-orders-immediate-ban-on-sale-of-meta-glasses-in-the-netherlands-over-privacy-concerns",
+              "source_id": "pbs.org",
               "continent": "North America",
               "published_at": null,
-              "scraped_at_utc": "2026-12-24T14:32:42.243468+00:00"
+              "scraped_at_utc": "2026-12-24T23:22:10.159785+00:00"
             }
           },
           {
-            "sim_to_centroid": 0.8703136444091797,
+            "sim_to_centroid": 0.8726940155029297,
             "article": {
-              "title": "Just nu Nederländerna förbjuder Metas glasögon",
+              "title": "國際 Meta智慧眼鏡易用於偷拍 荷蘭法院禁售",
+              "url": "https://www.cna.com.tw/news/aopl/202612250003.aspx",
+              "source_id": "cna.com.tw",
+              "continent": "East Asia",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-24T23:23:57.167916+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.8473203182220459,
+            "article": {
+              "title": "Nederländerna förbjuder Metas glasögon Bedöms hota den personliga integriteten",
               "url": "https://www.svt.se/nyheter/utrikes/nederlanderna-forbjuder-metas-glasogon",
               "source_id": "svt.se",
               "continent": "Europe North",
               "published_at": null,
-              "scraped_at_utc": "2026-12-24T14:28:12.911625+00:00"
+              "scraped_at_utc": "2026-12-24T23:17:34.040225+00:00"
             }
           },
           {
-            "sim_to_centroid": 0.8189162015914917,
+            "sim_to_centroid": 0.8443317413330078,
             "article": {
-              "title": "Nederland Rechter in Nederland verbiedt de verkoop van camerabril van Meta: privacy wordt te gemakkelijk geschonden",
-              "url": "https://www.vrt.be/vrtnws/nl/2026/12/24/nederland-rechter-verkoop-brillen-meta/",
-              "source_id": "vrt.be",
+              "title": "Meldungen Wirtschaft : Gericht verbietet Meta-Brillen in den Niederlanden",
+              "url": "https://www.nzz.ch/wirtschaft/nun-ist-es-offiziell-spanier-hernandez-de-cos-wird-neuer-ezb-praesident-ld.10094736",
+              "source_id": "nzz.ch",
               "continent": "Europe South",
               "published_at": null,
-              "scraped_at_utc": "2026-12-24T14:28:35.036253+00:00"
+              "scraped_at_utc": "2026-12-24T23:17:21.999316+00:00"
             }
           },
           {
-            "sim_to_centroid": 0.8061809539794922,
-            "article": {
-              "title": "Rechter: camerabril Meta verboden, per direct uit de handel",
-              "url": "https://www.rtl.nl/nieuws/tech/artikel/5672195/rechter-uitspraak-camerabril-meta-verbod-smart-glasses",
-              "source_id": "rtl.nl",
-              "continent": "Europe North",
-              "published_at": null,
-              "scraped_at_utc": "2026-12-24T14:27:40.057157+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.7631884813308716,
+            "sim_to_centroid": 0.7869146466255188,
             "article": {
               "title": "Camerabrillen Rechter verbiedt de verkoop van Meta-bril in 'een baanbrekende uitspraak' In een kort geding heeft de rechtbank in Amsterdam geoordeeld dat de verkoop van de camerabril van Meta in strijd is met privacywetgeving, en wordt verboden.",
               "url": "https://www.nrc.nl/nieuws/2026/12/24/rechter-verbiedt-de-verkoop-van-meta-bril-in-een-baanbrekende-uitspraak-a4944595",
               "source_id": "nrc.nl",
               "continent": "Europe North",
               "published_at": null,
-              "scraped_at_utc": "2026-12-24T14:27:37.081350+00:00"
+              "scraped_at_utc": "2026-12-24T23:16:54.117914+00:00"
             }
           }
         ]
       },
       {
-        "score": 52.813203247433265,
-        "size": 12,
-        "n_sources": 11,
-        "n_continents": 7,
+        "score": 40.742108152101565,
+        "size": 11,
+        "n_sources": 10,
+        "n_continents": 5,
         "continents": [
-          "Africa",
-          "Europe East",
-          "Europe North",
-          "Europe South",
-          "North America",
-          "Oceania",
-          "South America"
-        ],
-        "coherence": 0.8245911598205566,
-        "title": "Filmlegenden Clint Eastwood er død - 96 år",
-        "central_article": {
-          "title": "Filmlegenden Clint Eastwood er død - 96 år",
-          "url": "https://sermitsiaq.ag/samfund/filmlegenden-clint-eastwood-er-dod-96-ar/2461470",
-          "source_id": "sermitsiaq.ag",
-          "continent": "Europe North",
-          "published_at": null,
-          "scraped_at_utc": "2026-12-24T14:28:21.858220+00:00"
-        },
-        "members": [
-          {
-            "sim_to_centroid": 0.9091384410858154,
-            "article": {
-              "title": "Filmlegenden Clint Eastwood er død - 96 år",
-              "url": "https://sermitsiaq.ag/samfund/filmlegenden-clint-eastwood-er-dod-96-ar/2461470",
-              "source_id": "sermitsiaq.ag",
-              "continent": "Europe North",
-              "published_at": null,
-              "scraped_at_utc": "2026-12-24T14:28:21.858220+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.9067643880844116,
-            "article": {
-              "title": "Clint Eastwood dies aged 96",
-              "url": "https://www.channel4.com/news/clint-eastwood-dies-aged-96",
-              "source_id": "channel4.com",
-              "continent": "Europe North",
-              "published_at": null,
-              "scraped_at_utc": "2026-12-24T14:27:31.280985+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.8758212327957153,
-            "article": {
-              "title": "Clint Eastwood est mort à 96 ans : Hollywood perd son dernier mythe",
-              "url": "https://www.lesoir.be/790016/article/2026-12-23/clint-eastwood-est-mort-96-ans-hollywood-perd-son-dernier-mythe",
-              "source_id": "lesoir.be",
-              "continent": "Europe South",
-              "published_at": null,
-              "scraped_at_utc": "2026-12-24T14:28:39.339316+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.8467642068862915,
-            "article": {
-              "title": "Géant du cinéma américain, l'acteur et réalisateur Clint Eastwood est mort à 96 ans Cinéma",
-              "url": "https://www.rts.ch/info/culture/cinema/2026/article/l-acteur-et-realisateur-clint-eastwood-est-mort-a-96-ans-29457327.html",
-              "source_id": "rts.ch",
-              "continent": "Europe South",
-              "published_at": null,
-              "scraped_at_utc": "2026-12-24T14:28:33.341785+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.8378715515136719,
-            "article": {
-              "title": "Clint Eastwood’s cause of death released after actor dies at 96",
-              "url": "https://www.independent.co.uk/arts-entertainment/films/news/clint-eastwood-cause-of-death-age-b3107958.html",
-              "source_id": "independent.co.uk",
-              "continent": "Europe North",
-              "published_at": null,
-              "scraped_at_utc": "2026-12-24T14:27:27.691781+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.835326075553894,
-            "article": {
-              "title": "Remembering Clint Eastwood and his legacy in American cinema",
-              "url": "https://www.pbs.org/newshour/show/remembering-clint-eastwood-and-his-legacy-in-american-cinema",
-              "source_id": "pbs.org",
-              "continent": "North America",
-              "published_at": null,
-              "scraped_at_utc": "2026-12-24T14:32:45.951295+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.8251891732215881,
-            "article": {
-              "title": "Revelan la causa de muerte de Clint Eastwood, actor y director ganador de cuatro premios Óscar",
-              "url": "https://www.eltiempo.com/cultura/cine-y-tv/revelan-la-causa-de-muerte-de-clint-eastwood-actor-y-director-ganador-de-cuatro-premios-oscar-quien-fallecio-a-los-96-anos-en-carmel-california-3611670",
-              "source_id": "eltiempo.com",
-              "continent": "South America",
-              "published_at": null,
-              "scraped_at_utc": "2026-12-24T14:29:08.304909+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.7871286273002625,
-            "article": {
-              "title": "Five of Clint Eastwood's essential films and how to watch them",
-              "url": "https://www.bbc.com/news/articles/c64ggdnn21peo",
-              "source_id": "bbc.com",
-              "continent": "Europe North",
-              "published_at": null,
-              "scraped_at_utc": "2026-12-24T14:27:26.414929+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.784961998462677,
-            "article": {
-              "title": "The hit movies to remember Clint Eastwood by",
-              "url": "https://www.abc.net.au/news/2026-12-24/clint-eastwood-top-films/107533210",
-              "source_id": "abc.net.au",
-              "continent": "Oceania",
-              "published_at": null,
-              "scraped_at_utc": "2026-12-24T14:29:50.942718+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.7638493776321411,
-            "article": {
-              "title": "Умер американский актер и режиссер Клинт Иствуд",
-              "url": "https://ont.by/ru/society-ru/view/umer-amerikanskij-akter-i-rezhisser-klint-istvud-330929-2026",
-              "source_id": "ont.by",
-              "continent": "Europe East",
-              "published_at": null,
-              "scraped_at_utc": "2026-12-24T14:31:48.352264+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.7624789476394653,
-            "article": {
-              "title": "‘Celebrate his genius’: Co-stars reflect on life and legacy of Clint Eastwood",
-              "url": "https://www.channel4.com/news/celebrate-his-genius-co-stars-reflect-on-life-and-legacy-of-clint-eastwood",
-              "source_id": "channel4.com",
-              "continent": "Europe North",
-              "published_at": null,
-              "scraped_at_utc": "2026-12-24T14:27:31.280985+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.7597993612289429,
-            "article": {
-              "title": "Mort de Clint Eastwood, qui filma l’Irak à Rabat et Salé",
-              "url": "https://ledesk.ma/culture/mort-de-clint-eastwood-qui-filma-lirak-a-rabat-et-sale/",
-              "source_id": "ledesk.ma",
-              "continent": "Africa",
-              "published_at": null,
-              "scraped_at_utc": "2026-12-24T14:32:09.655967+00:00"
-            }
-          }
-        ]
-      },
-      {
-        "score": 52.48834847916021,
-        "size": 12,
-        "n_sources": 12,
-        "n_continents": 6,
-        "continents": [
-          "Africa",
+          "China",
           "East Asia",
-          "Europe North",
           "North America",
           "South America",
           "South Asia"
         ],
-        "coherence": 0.8367850184440613,
+        "coherence": 0.8590478301048279,
+        "title": "Pope Leo, on Christmas Eve, appeals for unity in ‘complicated’ world",
+        "central_article": {
+          "title": "Pope Leo, on Christmas Eve, appeals for unity in ‘complicated’ world",
+          "url": "https://www.scmp.com/news/world/europe/article/3379296/pope-leo-christmas-eve-appeals-unity-complicated-world?module=top_story&pgtype=homepage",
+          "source_id": "scmp.com",
+          "continent": "China",
+          "published_at": null,
+          "scraped_at_utc": "2026-12-24T23:22:11.422904+00:00"
+        },
+        "members": [
+          {
+            "sim_to_centroid": 0.9435701370239258,
+            "article": {
+              "title": "Pope Leo, on Christmas Eve, appeals for unity in ‘complicated’ world",
+              "url": "https://www.scmp.com/news/world/europe/article/3379296/pope-leo-christmas-eve-appeals-unity-complicated-world?module=top_story&pgtype=homepage",
+              "source_id": "scmp.com",
+              "continent": "China",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-24T23:22:11.422904+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.9435701370239258,
+            "article": {
+              "title": "Pope Leo, on Christmas Eve, appeals for unity in ‘complicated’ world",
+              "url": "https://www.scmp.com/news/world/europe/article/3379296/pope-leo-christmas-eve-appeals-unity-complicated-world?module=latest&pgtype=homepage",
+              "source_id": "scmp.com",
+              "continent": "China",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-24T23:22:11.422904+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.9435701370239258,
+            "article": {
+              "title": "Pope Leo, on Christmas Eve, appeals for unity in ‘complicated’ world",
+              "url": "https://www.straitstimes.com/world/europe/pope-leo-on-christmas-eve-appeals-for-unity-in-complicated-world?ref=latest-headlines",
+              "source_id": "straitstimes.com",
+              "continent": "East Asia",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-24T23:23:51.000938+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.942787766456604,
+            "article": {
+              "title": "Pope Leo, on Christmas Eve, appeals for unity in 'complicated' world",
+              "url": "https://www.thehindu.com/news/international/pope-leo-on-christmas-eve-appeals-for-unity-in-complicated-world/article71854607.ece",
+              "source_id": "thehindu.com",
+              "continent": "South Asia",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-24T23:22:45.095670+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.942787766456604,
+            "article": {
+              "title": "Pope Leo, on Christmas Eve, appeals for unity in 'complicated' world",
+              "url": "https://www.channelnewsasia.com/world/pope-leo-christmas-eve-appeals-unity-in-complicated-world-6736556",
+              "source_id": "channelnewsasia.com",
+              "continent": "East Asia",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-24T23:23:30.076697+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.8271987438201904,
+            "article": {
+              "title": "Hace Papa llamado a la unidad en un mundo 'complicado'",
+              "url": "https://www.reforma.com/hace-papa-llamado-a-la-unidad-en-un-mundo-complicado/ar3338539?v=2",
+              "source_id": "reforma.com",
+              "continent": "North America",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-24T23:18:16.707249+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.8195101618766785,
+            "article": {
+              "title": "Papa León XIV expresó su esperanza de que la ‘paz de la Navidad’ crezca y se extienda por el mundo",
+              "url": "https://www.nacion.com/el-mundo/papa-leon-xiv-expreso-su-esperanza-de-que-la-paz/SAH7IHKU5ZFSFHP54KVILM55FM/story/",
+              "source_id": "nacion.com",
+              "continent": "North America",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-24T23:18:19.893387+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.8073201179504395,
+            "article": {
+              "title": "Papa León XIV, en la misa de gallo: “Que la paz de la Navidad se difunda hoy en todo el mundo”",
+              "url": "https://elcomercio.pe/mundo/europa/papa-leon-xiv-en-la-misa-de-gallo-que-la-paz-de-la-navidad-se-difunda-hoy-en-todo-el-mundo-nochebuena-basilica-de-san-pedro-vaticano-ultimas-noticia/",
+              "source_id": "elcomercio.pe",
+              "continent": "South America",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-24T23:18:46.483285+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.8041726350784302,
+            "article": {
+              "title": "Mundo Papa León XIV espera que “paz de la Navidad” crezca y se extienda por el mundo",
+              "url": "https://www.crhoy.com/mundo/papa-leon-xiv-espera-que-paz-de-la-navidad-crezca-y-se-extienda-por-el-mundo/",
+              "source_id": "crhoy.com",
+              "continent": "North America",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-24T23:18:24.980672+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.7657767534255981,
+            "article": {
+              "title": "MENSAGEM PAPAL Papa Leão 14 pede paz na Terra e lamenta 'fios emaranhados' do mundo em Missa do Galo no Vaticano; assista - Yara Nardi/Reuters",
+              "url": "https://www1.folha.uol.com.br/mundo/2026/12/papa-leao-14-pede-paz-e-lamenta-fios-emaranhados-do-mundo-em-missa-do-galo-no-vaticano.shtml",
+              "source_id": "folha.uol.com.br",
+              "continent": "South America",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-24T23:18:38.525129+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.7092612981796265,
+            "article": {
+              "title": "Navidad en Panamá: arzobispo José Domingo Ulloa llama a fortalecer la solidaridad",
+              "url": "https://www.laestrella.com.pa/panama/nacional/navidad-en-panama-arzobispo-jose-domingo-ulloa-llama-a-fortalecer-la-solidaridad-CN28165124",
+              "source_id": "laestrella.com.pa",
+              "continent": "North America",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-24T23:18:28.605969+00:00"
+            }
+          }
+        ]
+      },
+      {
+        "score": 39.70900681380966,
+        "size": 15,
+        "n_sources": 13,
+        "n_continents": 5,
+        "continents": [
+          "East Asia",
+          "Europe North",
+          "Europe South",
+          "Middle East",
+          "South America"
+        ],
+        "coherence": 0.8014381527900696,
+        "title": "Bethlehem celebrates Christmas with hope of better future for occupied West Bank",
+        "central_article": {
+          "title": "Bethlehem celebrates Christmas with hope of better future for occupied West Bank",
+          "url": "https://www.france24.com/en/middle-east/20261224-bethlehem-celebrates-christmas-with-hopes-for-post-war-future-in-occupied-west-bank",
+          "source_id": "france24.com",
+          "continent": "Europe South",
+          "published_at": null,
+          "scraped_at_utc": "2026-12-24T23:17:54.057589+00:00"
+        },
+        "members": [
+          {
+            "sim_to_centroid": 0.9053971767425537,
+            "article": {
+              "title": "Bethlehem celebrates Christmas with hope of better future for occupied West Bank",
+              "url": "https://www.france24.com/en/middle-east/20261224-bethlehem-celebrates-christmas-with-hopes-for-post-war-future-in-occupied-west-bank",
+              "source_id": "france24.com",
+              "continent": "Europe South",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-24T23:17:54.057589+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.8961647152900696,
+            "article": {
+              "title": "Bethlehem celebrates Christmas with hopes for brighter post-war future",
+              "url": "https://www.channelnewsasia.com/world/bethlehem-celebrates-christmas-hopes-brighter-post-war-future-6736451",
+              "source_id": "channelnewsasia.com",
+              "continent": "East Asia",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-24T23:23:30.076697+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.853248119354248,
+            "article": {
+              "title": "Hundreds of Palestinians gather in Bethlehem for Christmas Eve celebrations",
+              "url": "https://www.aljazeera.com/news/2026/12/24/hundreds-of-palestinians-gather-in-bethlehem-for-christmas-eve-celebrations",
+              "source_id": "aljazeera.com",
+              "continent": "Middle East",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-24T23:19:29.951545+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.825455904006958,
+            "article": {
+              "title": "Belém celebra Natal com esperança de deixar para trás anos de guerra",
+              "url": "https://oglobo.globo.com/mundo/noticia/2026/12/24/belem-celebra-natal-com-esperanca-de-deixar-para-tras-anos-de-guerra.ghtml",
+              "source_id": "oglobo.globo.com",
+              "continent": "South America",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-24T23:18:41.908016+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.8168951272964478,
+            "article": {
+              "title": "Cidade onde nasceu Jesus Cristo celebra Natal com esperança de fim da guerra no Oriente Médio",
+              "url": "https://www1.folha.uol.com.br/mundo/2026/12/cidade-onde-nasceu-jesus-celebra-natal-com-esperanca-de-fim-da-guerra-no-oriente-medio.shtml",
+              "source_id": "folha.uol.com.br",
+              "continent": "South America",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-24T23:18:38.525129+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.8117938041687012,
+            "article": {
+              "title": "Bethléem a donné le coup d'envoi des célébrations de Noël dans l'espoir de jours meilleurs",
+              "url": "https://www.rtbf.be/article/bethleem-a-donne-le-coup-d-envoi-des-celebrations-de-noel-dans-l-espoir-de-jours-meilleurs-11834588",
+              "source_id": "rtbf.be",
+              "continent": "Europe South",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-24T23:18:00.125307+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.8012188673019409,
+            "article": {
+              "title": "How Israel's genocide has changed Christmas in Gaza",
+              "url": "https://www.newarab.com/features/how-israels-genocide-has-changed-christmas-gaza",
+              "source_id": "newarab.com",
+              "continent": "Middle East",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-24T23:19:47.993409+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.7972082495689392,
+            "article": {
+              "title": "Weihnachten in Bethlehem: Die Pfadfinder trommeln wieder",
+              "url": "https://www.tagesschau.de/ausland/asien/westjordanland-bethlehem-weihnachten-100.html",
+              "source_id": "tagesschau.de",
+              "continent": "Europe North",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-24T23:17:01.123446+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.7966470718383789,
+            "article": {
+              "title": "Gaza's Christians cling to Christmas traditions despite genocide",
+              "url": "https://www.newarab.com/news/gazas-christians-cling-christmas-traditions-despite-genocide",
+              "source_id": "newarab.com",
+              "continent": "Middle East",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-24T23:19:47.993409+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.7932188510894775,
+            "article": {
+              "title": "Gazans revive Christmas traditions amid fragile peace",
+              "url": "https://www.thenationalnews.com/news/mena/2026/12/24/gazans-reviving-christmas-traditions-after-more-than-year-of-fragile-peace/",
+              "source_id": "thenationalnews.com",
+              "continent": "Middle East",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-24T23:19:31.520814+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.7626997828483582,
+            "article": {
+              "title": "Christians and Muslims guard West Bank churches before Christmas",
+              "url": "https://www.newarab.com/features/christians-and-muslims-guard-west-bank-churches-christmas",
+              "source_id": "newarab.com",
+              "continent": "Middle East",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-24T23:19:47.993409+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.7585740089416504,
+            "article": {
+              "title": "Noël s'ouvre à Bethléem, où les touristes étrangers se font plus rares",
+              "url": "https://www.rts.ch/info/monde/2026/article/bethleem-noel-s-ouvre-avec-peu-de-touristes-etrangers-29458657.html",
+              "source_id": "rts.ch",
+              "continent": "Europe South",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-24T23:17:55.641447+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.7575401067733765,
+            "article": {
+              "title": "Belén celebra la Navidad con la esperanza de pasar página a la guerra",
+              "url": "https://elcomercio.pe/mundo/oriente-medio/belen-celebra-la-navidad-con-la-esperanza-de-pasar-pagina-a-la-guerra-navidad-2026-ultimas-noticia/",
+              "source_id": "elcomercio.pe",
+              "continent": "South America",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-24T23:18:46.483285+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.7325483560562134,
+            "article": {
+              "title": "„Gott schaut uns in die Augen“: Das Hoffnungspotenzial des Weihnachtsfests",
+              "url": "https://www.diepresse.com/41564201/gott-schaut-uns-in-die-augen-das-hoffnungspotenzial-des-weihnachtsfests",
+              "source_id": "diepresse.com",
+              "continent": "Europe North",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-24T23:17:15.902748+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.7129625678062439,
+            "article": {
+              "title": "بدء مراسم احتفالات عيد الميلاد في كنيسة المهد ببيت لحم",
+              "url": "https://www.aljazeera.net/news/2026/12/25/%d8%a8%d8%af%d8%a1-%d9%85%d8%b1%d8%a7%d8%b3%d9%85-%d8%a7%d8%ad%d8%aa%d9%81%d8%a7%d9%84%d8%a7%d8%aa-%d8%b9%d9%8a%d8%af-%d8%a7%d9%84%d9%85%d9%8a%d9%84%d8%a7%d8%af-%d9%81%d9%8a",
+              "source_id": "aljazeera.net",
+              "continent": "Middle East",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-24T23:19:34.448818+00:00"
+            }
+          }
+        ]
+      },
+      {
+        "score": 37.433479561542015,
+        "size": 7,
+        "n_sources": 7,
+        "n_continents": 6,
+        "continents": [
+          "Europe East",
+          "Europe North",
+          "Europe South",
+          "Middle East",
+          "North America",
+          "Oceania"
+        ],
+        "coherence": 0.8769791722297668,
+        "title": "A SpaceX azt állítja, hogy engedély nélküli dróntevékenység miatt korlátozta a Starlinket Ukrajnában",
+        "central_article": {
+          "title": "A SpaceX azt állítja, hogy engedély nélküli dróntevékenység miatt korlátozta a Starlinket Ukrajnában",
+          "url": "https://telex.hu/kulfold/2026/12/24/a-spacex-azt-allitja-hogy-engedely-nelkuli-drontevekenyseg-miatt-korlatozta-a-starlinket-ukrajnaban",
+          "source_id": "telex.hu",
+          "continent": "Europe East",
+          "published_at": null,
+          "scraped_at_utc": "2026-12-24T23:20:01.942199+00:00"
+        },
+        "members": [
+          {
+            "sim_to_centroid": 0.9017432928085327,
+            "article": {
+              "title": "A SpaceX azt állítja, hogy engedély nélküli dróntevékenység miatt korlátozta a Starlinket Ukrajnában",
+              "url": "https://telex.hu/kulfold/2026/12/24/a-spacex-azt-allitja-hogy-engedely-nelkuli-drontevekenyseg-miatt-korlatozta-a-starlinket-ukrajnaban",
+              "source_id": "telex.hu",
+              "continent": "Europe East",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-24T23:20:01.942199+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.8992398977279663,
+            "article": {
+              "title": "SpaceX admite que limitó Starlink en Ucrania y debilitó sus defensas aéreas ante ataques rusos",
+              "url": "https://www.lavanguardia.com/internacional/20261224/11716274/spacex-admite-limito-starlink-ucrania-debilito-defensas-aereas-ataques-rusos.html",
+              "source_id": "lavanguardia.com",
+              "continent": "Europe South",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-24T23:18:03.361246+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.8974326848983765,
+            "article": {
+              "title": "Musk's SpaceX says it restricted satellite speeds in Ukraine over drone warfare",
+              "url": "https://www.bbc.com/news/articles/cxyvv777r1rdo",
+              "source_id": "bbc.com",
+              "continent": "Europe North",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-24T23:16:42.640296+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.8901849985122681,
+            "article": {
+              "title": "SpaceX says it imposed satellite internet restrictions on Ukraine over use of drones",
+              "url": "https://www.theglobeandmail.com/world/article-spacex-ukraine-starlink-satellite-speed-restrictions-drone/",
+              "source_id": "theglobeandmail.com",
+              "continent": "North America",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-24T23:19:11.131006+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.8879426717758179,
+            "article": {
+              "title": "SpaceX reveals its reasons after making first admission of slowing Starlink in Ukraine",
+              "url": "https://www.sbs.com.au/news/article/spacex-reveals-its-reasons-after-making-first-admission-of-slowing-starlink-in-ukraine/lcdhjz6gh",
+              "source_id": "sbs.com.au",
+              "continent": "Oceania",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-24T23:19:14.226204+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.855344295501709,
+            "article": {
+              "title": "Musk confirms Ukraine Starlink slowdown: Did Kyiv breach SpaceX contract?",
+              "url": "https://www.aljazeera.com/news/2026/12/24/musk-confirms-ukraine-starlink-slowdown-did-kyiv-breach-spacex-contract",
+              "source_id": "aljazeera.com",
+              "continent": "Middle East",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-24T23:19:29.951545+00:00"
+            }
+          },
+          {
+            "sim_to_centroid": 0.8069660663604736,
+            "article": {
+              "title": "Ukraine ‘extensively’ misused Starlink for drone warfare",
+              "url": "https://www.rt.com/news/650522-spacex-ukraine-stralink-violations/",
+              "source_id": "rt.com",
+              "continent": "Europe East",
+              "published_at": null,
+              "scraped_at_utc": "2026-12-24T23:20:29.305265+00:00"
+            }
+          }
+        ]
+      },
+      {
+        "score": 25.501561667170034,
+        "size": 7,
+        "n_sources": 7,
+        "n_continents": 5,
+        "continents": [
+          "Africa",
+          "East Asia",
+          "Europe East",
+          "Europe North",
+          "South Asia"
+        ],
+        "coherence": 0.8366783261299133,
         "title": "VS en China verlengen pauze in handelsoorlog",
         "central_article": {
           "title": "VS en China verlengen pauze in handelsoorlog",
@@ -1136,887 +2002,89 @@
           "source_id": "nrc.nl",
           "continent": "Europe North",
           "published_at": null,
-          "scraped_at_utc": "2026-12-24T14:27:37.081350+00:00"
+          "scraped_at_utc": "2026-12-24T23:16:54.117914+00:00"
         },
         "members": [
           {
-            "sim_to_centroid": 0.9184554815292358,
+            "sim_to_centroid": 0.9077851176261902,
             "article": {
               "title": "VS en China verlengen pauze in handelsoorlog",
               "url": "https://www.nrc.nl/nieuws/2025/10/26/economieblog-a4910786",
               "source_id": "nrc.nl",
               "continent": "Europe North",
               "published_at": null,
-              "scraped_at_utc": "2026-12-24T14:27:37.081350+00:00"
+              "scraped_at_utc": "2026-12-24T23:16:54.117914+00:00"
             }
           },
           {
-            "sim_to_centroid": 0.8914574384689331,
+            "sim_to_centroid": 0.8924582004547119,
             "article": {
               "title": "US, China extend trade truce for 6 months",
               "url": "https://pajhwok.com/2026/12/24/us-china-extend-trade-truce-for-6-months/",
               "source_id": "pajhwok.com",
               "continent": "South Asia",
               "published_at": null,
-              "scraped_at_utc": "2026-12-24T14:33:40.491510+00:00"
+              "scraped_at_utc": "2026-12-24T23:23:04.641484+00:00"
             }
           },
           {
-            "sim_to_centroid": 0.889578104019165,
-            "article": {
-              "title": "USA und China verlängern Pause im Zollstreit um sechs Monate",
-              "url": "https://www.zdfheute.de/wirtschaft/usa-trump-handelsstreit-pause-china-verlaengert-100.html",
-              "source_id": "zdfheute.de",
-              "continent": "Europe North",
-              "published_at": null,
-              "scraped_at_utc": "2026-12-24T14:27:56.610190+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.8719733953475952,
-            "article": {
-              "title": "Außenhandel USA und China verlängern Pause im Zollstreit",
-              "url": "https://www.tagesschau.de/ausland/amerika/usa-china-handelsstreit-122.html",
-              "source_id": "tagesschau.de",
-              "continent": "Europe North",
-              "published_at": null,
-              "scraped_at_utc": "2026-12-24T14:27:44.580349+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.8690990805625916,
-            "article": {
-              "title": "Estados Unidos y China prorrogan tregua de aranceles: ¿hasta cuándo?",
-              "url": "https://www.elespectador.com/economia/macroeconomia/estados-unidos-y-china-prorrogan-tregua-de-aranceles-hasta-cuando/",
-              "source_id": "elespectador.com",
-              "continent": "South America",
-              "published_at": null,
-              "scraped_at_utc": "2026-12-24T14:29:27.540072+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.8664323091506958,
+            "sim_to_centroid": 0.8909426927566528,
             "article": {
               "title": "Verenigde Staten en China verlengen pauze handelsoorlog tot juli",
               "url": "https://fd.nl/politiek/1623714/verenigde-staten-en-china-verlengen-pauze-handelsoorlog-tot-juli",
               "source_id": "fd.nl",
               "continent": "Europe North",
               "published_at": null,
-              "scraped_at_utc": "2026-12-24T14:27:42.341015+00:00"
+              "scraped_at_utc": "2026-12-24T23:16:58.875304+00:00"
             }
           },
           {
-            "sim_to_centroid": 0.862930178642273,
+            "sim_to_centroid": 0.8595883250236511,
             "article": {
-              "title": "Trump administration says the U.S. and China have agreed to extend their trade truce for 6 months",
-              "url": "https://www.pbs.org/newshour/politics/trump-administration-says-the-u-s-and-china-have-agreed-to-extend-their-trade-truce-for-6-months",
-              "source_id": "pbs.org",
-              "continent": "North America",
+              "title": "US and China extend trade truce until July 2027",
+              "url": "https://www.euronews.com/2026/12/24/us-and-china-extend-trade-truce-until-july-2027-despite-tensions-over-chip-restrictions",
+              "source_id": "euronews.com",
+              "continent": "Europe North",
               "published_at": null,
-              "scraped_at_utc": "2026-12-24T14:32:45.951295+00:00"
+              "scraped_at_utc": "2026-12-24T23:16:49.376596+00:00"
             }
           },
           {
-            "sim_to_centroid": 0.8165038228034973,
-            "article": {
-              "title": "China Extends US Trade Truce, Delaying Showdown Over Chips",
-              "url": "https://www.bloomberg.com/news/articles/2026-12-24/china-threatens-to-retaliate-against-us-over-latest-tech-curbs?srnd=homepage-americas",
-              "source_id": "bloomberg.com",
-              "continent": "North America",
-              "published_at": null,
-              "scraped_at_utc": "2026-12-24T14:32:42.243468+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.7862610816955566,
+            "sim_to_centroid": 0.8012984395027161,
             "article": {
               "title": "BRIEF REPRIEVE US, China agree to extend trade truce for 6 months despite chip tensions By Reuters",
-              "url": "https://www.dailymaverick.co.za/article/2026-12-24-us-china-agree-to-extend-trade-truce-for-6-months-despite-chip-tensions/?dm_source=blocks-grid-square&dm_medium=card-link&dm_campaign=inform&dm_position=9",
+              "url": "https://www.dailymaverick.co.za/article/2026-12-24-us-china-agree-to-extend-trade-truce-for-6-months-despite-chip-tensions/?dm_source=blocks-list-item&dm_medium=card-link&dm_campaign=inform&dm_position=15",
               "source_id": "dailymaverick.co.za",
               "continent": "Africa",
               "published_at": null,
-              "scraped_at_utc": "2026-12-24T14:31:56.587324+00:00"
+              "scraped_at_utc": "2026-12-24T23:21:20.978286+00:00"
             }
           },
           {
-            "sim_to_centroid": 0.7729699611663818,
+            "sim_to_centroid": 0.784267783164978,
             "article": {
               "title": "美中延長貿易休戰半年 政策盤算與晶片法案變數一次看",
               "url": "https://www.cna.com.tw/news/aopl/202612240051.aspx",
               "source_id": "cna.com.tw",
               "continent": "East Asia",
               "published_at": null,
-              "scraped_at_utc": "2026-12-24T14:34:31.140155+00:00"
+              "scraped_at_utc": "2026-12-24T23:23:57.167916+00:00"
             }
           },
           {
-            "sim_to_centroid": 0.7540934681892395,
+            "sim_to_centroid": 0.7204073667526245,
             "article": {
-              "title": "Der Handelsstreit mit China macht offiziell Pause, aber ein neues Gesetz setzt Trump unter Druck",
-              "url": "https://www.diepresse.com/41576891/der-handelsstreit-mit-china-macht-offiziell-pause-aber-ein-neues-gesetz",
-              "source_id": "diepresse.com",
-              "continent": "Europe North",
-              "published_at": null,
-              "scraped_at_utc": "2026-12-24T14:27:54.069103+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.7416650056838989,
-            "article": {
-              "title": "Nikkei und Topix Asien-Börsen nach verlängertem Handelsabkommen zwischen USA und China im Aufwind",
-              "url": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/nikkei-und-topix-asien-boersen-nach-verlaengertem-handelsabkommen-im-aufwind/100280118.html",
-              "source_id": "handelsblatt.com",
-              "continent": "Europe North",
-              "published_at": null,
-              "scraped_at_utc": "2026-12-24T14:27:49.054083+00:00"
-            }
-          }
-        ]
-      },
-      {
-        "score": 45.72962011329813,
-        "size": 9,
-        "n_sources": 9,
-        "n_continents": 7,
-        "continents": [
-          "East Asia",
-          "Europe East",
-          "Europe North",
-          "Europe South",
-          "Middle East",
-          "North America",
-          "South America"
-        ],
-        "coherence": 0.8359223008155823,
-        "title": "Cuba on edge as rumours of potential US military action rattle island",
-        "central_article": {
-          "title": "Cuba on edge as rumours of potential US military action rattle island",
-          "url": "https://www.straitstimes.com/world/cuba-on-edge-as-rumors-of-potential-u-s-military-action-rattle-island?ref=top-stories",
-          "source_id": "straitstimes.com",
-          "continent": "East Asia",
-          "published_at": null,
-          "scraped_at_utc": "2026-12-24T14:34:24.742646+00:00"
-        },
-        "members": [
-          {
-            "sim_to_centroid": 0.8945437669754028,
-            "article": {
-              "title": "Cuba on edge as rumours of potential US military action rattle island",
-              "url": "https://www.straitstimes.com/world/cuba-on-edge-as-rumors-of-potential-u-s-military-action-rattle-island?ref=top-stories",
-              "source_id": "straitstimes.com",
-              "continent": "East Asia",
-              "published_at": null,
-              "scraped_at_utc": "2026-12-24T14:34:24.742646+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.8882489204406738,
-            "article": {
-              "title": "Rumours of potential U.S. military action rattle Cuba",
-              "url": "https://www.theglobeandmail.com/world/article-cuba-rumours-potential-us-military-action/",
-              "source_id": "theglobeandmail.com",
-              "continent": "North America",
-              "published_at": null,
-              "scraped_at_utc": "2026-12-24T14:29:49.390522+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.8725200891494751,
-            "article": {
-              "title": "Why are tensions high between the US and Cuba right now?",
-              "url": "https://www.bbc.com/news/articles/c6vggln8l99do",
-              "source_id": "bbc.com",
-              "continent": "Europe North",
-              "published_at": null,
-              "scraped_at_utc": "2026-12-24T14:27:26.414929+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.8664882779121399,
-            "article": {
-              "title": "Wordt Cuba binnengevallen? VS voert druk op met dreigementen",
-              "url": "https://www.rtl.nl/nieuws/buitenland/artikel/5672069/vs-dreiging-inval-cuba",
-              "source_id": "rtl.nl",
-              "continent": "Europe North",
-              "published_at": null,
-              "scraped_at_utc": "2026-12-24T14:27:40.057157+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.8420472145080566,
-            "article": {
-              "title": "Nouvelle poussée de fièvre entre les Etats-Unis et Cuba",
-              "url": "https://www.lesoir.be/790088/article/2026-12-23/nouvelle-poussee-de-fievre-entre-les-etats-unis-et-cuba",
-              "source_id": "lesoir.be",
-              "continent": "Europe South",
-              "published_at": null,
-              "scraped_at_utc": "2026-12-24T14:28:39.339316+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.8054240942001343,
-            "article": {
-              "title": "Q&A: Cuba’s top diplomat in Washington discusses US threats",
-              "url": "https://www.aljazeera.com/news/2026/12/23/qa-cubas-top-diplomat-in-washington-discusses-us-threats",
-              "source_id": "aljazeera.com",
-              "continent": "Middle East",
-              "published_at": null,
-              "scraped_at_utc": "2026-12-24T14:30:06.425481+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.7879992723464966,
-            "article": {
-              "title": "Some US official question success of potential Cuba operation",
-              "url": "https://tass.com/world/2240527",
-              "source_id": "tass.com",
+              "title": "«Война пошлин» поставлена на новую паузу",
+              "url": "https://www.kommersant.ru/doc/9208490",
+              "source_id": "kommersant.ru",
               "continent": "Europe East",
               "published_at": null,
-              "scraped_at_utc": "2026-12-24T14:31:12.348794+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.7845250368118286,
-            "article": {
-              "title": "Ejercicios militares de EE. UU. frente a Cuba avivan tensiones en Navidad: \"Echan miedo\"",
-              "url": "https://www.elespectador.com/mundo/america/ejercicios-militares-de-ee-uu-frente-a-cuba-avivan-tensiones-en-navidad-echan-miedo/",
-              "source_id": "elespectador.com",
-              "continent": "South America",
-              "published_at": null,
-              "scraped_at_utc": "2026-12-24T14:29:27.540072+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.781504213809967,
-            "article": {
-              "title": "Cuba allo stremo attende l’invasione Usa: il 3 gennaio nel mirino tra paura, orgoglio e speranza",
-              "url": "https://www.repubblica.it/esteri/2026/12/24/news/cuba_allo_stremo_attende_l_invasione_usa_il_3_gennaio_nel_mirino_tra_paura_orgoglio_e_speranza-425824199/",
-              "source_id": "repubblica.it",
-              "continent": "Europe South",
-              "published_at": null,
-              "scraped_at_utc": "2026-12-24T14:28:46.376875+00:00"
-            }
-          }
-        ]
-      },
-      {
-        "score": 42.376580442472125,
-        "size": 18,
-        "n_sources": 13,
-        "n_continents": 6,
-        "continents": [
-          "East Asia",
-          "Europe East",
-          "Europe North",
-          "Europe South",
-          "Middle East",
-          "South America"
-        ],
-        "coherence": 0.7779774069786072,
-        "title": "Bethlehem celebrates Christmas with hopes for better future in occupied West Bank",
-        "central_article": {
-          "title": "Bethlehem celebrates Christmas with hopes for better future in occupied West Bank",
-          "url": "https://www.france24.com/en/middle-east/20261224-bethlehem-celebrates-christmas-with-hopes-for-post-war-future-in-occupied-west-bank",
-          "source_id": "france24.com",
-          "continent": "Europe South",
-          "published_at": null,
-          "scraped_at_utc": "2026-12-24T14:28:31.418777+00:00"
-        },
-        "members": [
-          {
-            "sim_to_centroid": 0.8818323612213135,
-            "article": {
-              "title": "Bethlehem celebrates Christmas with hopes for better future in occupied West Bank",
-              "url": "https://www.france24.com/en/middle-east/20261224-bethlehem-celebrates-christmas-with-hopes-for-post-war-future-in-occupied-west-bank",
-              "source_id": "france24.com",
-              "continent": "Europe South",
-              "published_at": null,
-              "scraped_at_utc": "2026-12-24T14:28:31.418777+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.8647745847702026,
-            "article": {
-              "title": "Hundreds of Palestinians gather in Bethlehem for Christmas Eve celebrations",
-              "url": "https://www.aljazeera.com/news/2026/12/24/hundreds-of-palestinians-gather-in-bethlehem-for-christmas-eve-celebrations",
-              "source_id": "aljazeera.com",
-              "continent": "Middle East",
-              "published_at": null,
-              "scraped_at_utc": "2026-12-24T14:30:06.425481+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.8557658195495605,
-            "article": {
-              "title": "Thousands gather for Christmas in Bethlehem with cautious hope",
-              "url": "https://www.koreaherald.com/article/10980126",
-              "source_id": "koreaherald.com",
-              "continent": "East Asia",
-              "published_at": null,
-              "scraped_at_utc": "2026-12-24T14:34:14.001533+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.8144077658653259,
-            "article": {
-              "title": "Betliejuje prasidėjo Kalėdų šventimas",
-              "url": "https://www.lrt.lt/naujienos/pasaulyje/6/3154104/betliejuje-prasidejo-kaledu-sventimas",
-              "source_id": "lrt.lt",
-              "continent": "Europe East",
-              "published_at": null,
-              "scraped_at_utc": "2026-12-24T14:31:18.478389+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.8007673025131226,
-            "article": {
-              "title": "Weihnachten in Bethlehem: Die Pfadfinder trommeln wieder",
-              "url": "https://www.tagesschau.de/ausland/asien/westjordanland-bethlehem-weihnachten-100.html",
-              "source_id": "tagesschau.de",
-              "continent": "Europe North",
-              "published_at": null,
-              "scraped_at_utc": "2026-12-24T14:27:44.580349+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.798878014087677,
-            "article": {
-              "title": "How Israel's genocide has changed Christmas in Gaza",
-              "url": "https://www.newarab.com/features/how-israels-genocide-has-changed-christmas-gaza",
-              "source_id": "newarab.com",
-              "continent": "Middle East",
-              "published_at": null,
-              "scraped_at_utc": "2026-12-24T14:30:24.137000+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.7946786284446716,
-            "article": {
-              "title": "Gaza's Christians cling to Christmas traditions despite genocide",
-              "url": "https://www.newarab.com/news/gazas-christians-cling-christmas-traditions-despite-genocide",
-              "source_id": "newarab.com",
-              "continent": "Middle East",
-              "published_at": null,
-              "scraped_at_utc": "2026-12-24T14:30:24.137000+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.7885472178459167,
-            "article": {
-              "title": "Gazans revive Christmas traditions amid fragile peace",
-              "url": "https://www.thenationalnews.com/news/mena/2026/12/24/gazans-reviving-christmas-traditions-after-more-than-year-of-fragile-peace/",
-              "source_id": "thenationalnews.com",
-              "continent": "Middle East",
-              "published_at": null,
-              "scraped_at_utc": "2026-12-24T14:30:07.823280+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.7838318347930908,
-            "article": {
-              "title": "Christians and Muslims guard West Bank churches before Christmas",
-              "url": "https://www.newarab.com/features/christians-and-muslims-guard-west-bank-churches-christmas",
-              "source_id": "newarab.com",
-              "continent": "Middle East",
-              "published_at": null,
-              "scraped_at_utc": "2026-12-24T14:30:24.137000+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.7746070623397827,
-            "article": {
-              "title": "Belém celebra Natal com esperança de deixar para trás anos de guerra",
-              "url": "https://oglobo.globo.com/mundo/noticia/2026/12/24/belem-celebra-natal-com-esperanca-de-deixar-para-tras-anos-de-guerra.ghtml",
-              "source_id": "oglobo.globo.com",
-              "continent": "South America",
-              "published_at": null,
-              "scraped_at_utc": "2026-12-24T14:29:19.958346+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.763483464717865,
-            "article": {
-              "title": "Noël s'ouvre à Bethléem, où les touristes étrangers se font plus rares",
-              "url": "https://www.rts.ch/info/monde/2026/article/bethleem-noel-s-ouvre-avec-peu-de-touristes-etrangers-29458657.html",
-              "source_id": "rts.ch",
-              "continent": "Europe South",
-              "published_at": null,
-              "scraped_at_utc": "2026-12-24T14:28:33.341785+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.7548360824584961,
-            "article": {
-              "title": "A very cultural Christmas",
-              "url": "https://www.france24.com/en/tv-shows/arts24/20261218-a-very-cultural-christmas",
-              "source_id": "france24.com",
-              "continent": "Europe South",
-              "published_at": null,
-              "scraped_at_utc": "2026-12-24T14:28:31.418777+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.7398836612701416,
-            "article": {
-              "title": "Betlemme, tornano i turisti per Natale. Riaperto il checkpoint con Gerusalemme |",
-              "url": "https://www.repubblica.it/esteri/2026/12/24/news/a_betlemme_tornano_turisti_per_natale_riaperto_checkpoint_con_gerusalemme-425823835/",
-              "source_id": "repubblica.it",
-              "continent": "Europe South",
-              "published_at": null,
-              "scraped_at_utc": "2026-12-24T14:28:46.376875+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.727088212966919,
-            "article": {
-              "title": "„Gott schaut uns in die Augen“: Das Hoffnungspotenzial des Weihnachtsfests",
-              "url": "https://www.diepresse.com/41564201/gott-schaut-uns-in-die-augen-das-hoffnungspotenzial-des-weihnachtsfests",
-              "source_id": "diepresse.com",
-              "continent": "Europe North",
-              "published_at": null,
-              "scraped_at_utc": "2026-12-24T14:27:54.069103+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.7250596284866333,
-            "article": {
-              "title": "Mixed Christmas with Hormuz tensions, strikes in Yemen and Gaza",
-              "url": "https://www.newarab.com/news/mixed-christmas-hormuz-tensions-strikes-yemen-and-gaza",
-              "source_id": "newarab.com",
-              "continent": "Middle East",
-              "published_at": null,
-              "scraped_at_utc": "2026-12-24T14:30:24.137000+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.7220737934112549,
-            "article": {
-              "title": "انطلاق الاحتفال بعيد الميلاد من كنيسة المهد في بيت لحم بالضفة الغربية",
-              "url": "https://www.annahar.com/arab-world/378061/انطلاق-الاحتفال-بعيد-الميلاد-من-كنيسة-المهد-في-بيت-لحم-بالضفة-الغربية",
-              "source_id": "annahar.com",
-              "continent": "Middle East",
-              "published_at": null,
-              "scraped_at_utc": "2026-12-24T14:30:30.208093+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.715813159942627,
-            "article": {
-              "title": "« Nous sommes là depuis plus de 2 000 ans » : à Damas, les chrétiens célèbrent Noël malgré tout Abdullah OKAILY",
-              "url": "https://www.lorientlejour.com/article/1558718/nous-sommes-la-depuis-plus-de-2-000-ans-a-damas-les-chretiens-celebrent-noel-malgre-tout.html",
-              "source_id": "lorientlejour.com",
-              "continent": "Middle East",
-              "published_at": null,
-              "scraped_at_utc": "2026-12-24T14:30:16.491538+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.6972650289535522,
-            "article": {
-              "title": "Weihnachten Gemeinsames Festmahl gegen die Einsamkeit",
-              "url": "https://www.tagesschau.de/inland/gesellschaft/weihnachten-einsamkeit-festmahl-senioren-100.html",
-              "source_id": "tagesschau.de",
-              "continent": "Europe North",
-              "published_at": null,
-              "scraped_at_utc": "2026-12-24T14:27:44.580349+00:00"
-            }
-          }
-        ]
-      },
-      {
-        "score": 40.0,
-        "size": 8,
-        "n_sources": 8,
-        "n_continents": 5,
-        "continents": [
-          "Europe East",
-          "Europe North",
-          "Europe South",
-          "North America",
-          "Oceania"
-        ],
-        "coherence": 0.9079848527908325,
-        "title": "SpaceX confirme avoir limité le réseau Starlink en Ukraine",
-        "central_article": {
-          "title": "SpaceX confirme avoir limité le réseau Starlink en Ukraine",
-          "url": "https://www.rts.ch/info/monde/2026/article/ukraine-spacex-confirme-avoir-limite-le-reseau-starlink-29458592.html",
-          "source_id": "rts.ch",
-          "continent": "Europe South",
-          "published_at": null,
-          "scraped_at_utc": "2026-12-24T14:28:33.341785+00:00"
-        },
-        "members": [
-          {
-            "sim_to_centroid": 0.9284766912460327,
-            "article": {
-              "title": "SpaceX confirme avoir limité le réseau Starlink en Ukraine",
-              "url": "https://www.rts.ch/info/monde/2026/article/ukraine-spacex-confirme-avoir-limite-le-reseau-starlink-29458592.html",
-              "source_id": "rts.ch",
-              "continent": "Europe South",
-              "published_at": null,
-              "scraped_at_utc": "2026-12-24T14:28:33.341785+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.9253708720207214,
-            "article": {
-              "title": "SpaceX admits it slowed down Starlink for Ukrainian forces",
-              "url": "https://www.smh.com.au/world/europe/spacex-admits-it-slowed-down-starlink-for-ukrainian-forces-20261224-p61opq.html",
-              "source_id": "smh.com.au",
-              "continent": "Oceania",
-              "published_at": null,
-              "scraped_at_utc": "2026-12-24T14:29:53.758739+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.9251721501350403,
-            "article": {
-              "title": "SpaceX admite que limitó Starlink en Ucrania y debilitó sus defensas aéreas ante ataques rusos",
-              "url": "https://www.lavanguardia.com/internacional/20261224/11716274/spacex-admite-limito-starlink-ucrania-debilito-defensas-aereas-ataques-rusos.html",
-              "source_id": "lavanguardia.com",
-              "continent": "Europe South",
-              "published_at": null,
-              "scraped_at_utc": "2026-12-24T14:28:40.915883+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.9200010895729065,
-            "article": {
-              "title": "SpaceX reveals its reasons after making first admission of slowing Starlink in Ukraine",
-              "url": "https://www.sbs.com.au/news/article/spacex-reveals-its-reasons-after-making-first-admission-of-slowing-starlink-in-ukraine/lcdhjz6gh",
-              "source_id": "sbs.com.au",
-              "continent": "Oceania",
-              "published_at": null,
-              "scraped_at_utc": "2026-12-24T14:29:52.290492+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.9195351004600525,
-            "article": {
-              "title": "SpaceX erkent voor het eerst dat het de satellietcommunicatie via Starlink in Oekraïne heeft beperkt",
-              "url": "https://www.nrc.nl/nieuws/2025/08/19/oekraineblog-19-aug-a4903434",
-              "source_id": "nrc.nl",
-              "continent": "Europe North",
-              "published_at": null,
-              "scraped_at_utc": "2026-12-24T14:27:37.081350+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.8913965821266174,
-            "article": {
-              "title": "A SpaceX azt állítja, hogy engedély nélküli dróntevékenység miatt korlátozta a Starlinket Ukrajnában",
-              "url": "https://telex.hu/kulfold/2026/12/24/a-spacex-azt-allitja-hogy-engedely-nelkuli-drontevekenyseg-miatt-korlatozta-a-starlinket-ukrajnaban",
-              "source_id": "telex.hu",
-              "continent": "Europe East",
-              "published_at": null,
-              "scraped_at_utc": "2026-12-24T14:30:38.892749+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.889541745185852,
-            "article": {
-              "title": "SpaceX заявила, что не разрешала использовать Starlink в украинских беспилотниках — и поэтому ограничивала скорость",
-              "url": "https://meduza.io/news/2026/12/23/spacex-zayavila-chto-ne-razreshala-ispolzovat-starlink-v-ukrainskih-bespilotnikah-i-poetomu-ogranichivala-skorost",
-              "source_id": "meduza.io",
-              "continent": "Europe East",
-              "published_at": null,
-              "scraped_at_utc": "2026-12-24T14:31:00.108564+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.8643845319747925,
-            "article": {
-              "title": "SpaceX says it imposed satellite speed restrictions in Ukraine over drone warfare use",
-              "url": "https://www.theglobeandmail.com/world/article-spacex-ukraine-starlink-satellite-speed-restrictions-drone/",
-              "source_id": "theglobeandmail.com",
-              "continent": "North America",
-              "published_at": null,
-              "scraped_at_utc": "2026-12-24T14:29:49.390522+00:00"
-            }
-          }
-        ]
-      },
-      {
-        "score": 38.726326696034505,
-        "size": 15,
-        "n_sources": 13,
-        "n_continents": 5,
-        "continents": [
-          "East Asia",
-          "Europe North",
-          "Europe South",
-          "North America",
-          "Oceania"
-        ],
-        "coherence": 0.7964264750480652,
-        "title": "Christmas Eve travellers face disruptions as severe weather sweeps across parts of U.S.",
-        "central_article": {
-          "title": "Christmas Eve travellers face disruptions as severe weather sweeps across parts of U.S.",
-          "url": "https://www.theglobeandmail.com/world/article-us-weather-christmas-travel-flight-delays-rain-snow/",
-          "source_id": "theglobeandmail.com",
-          "continent": "North America",
-          "published_at": null,
-          "scraped_at_utc": "2026-12-24T14:29:49.390522+00:00"
-        },
-        "members": [
-          {
-            "sim_to_centroid": 0.9060960412025452,
-            "article": {
-              "title": "Christmas Eve travellers face disruptions as severe weather sweeps across parts of U.S.",
-              "url": "https://www.theglobeandmail.com/world/article-us-weather-christmas-travel-flight-delays-rain-snow/",
-              "source_id": "theglobeandmail.com",
-              "continent": "North America",
-              "published_at": null,
-              "scraped_at_utc": "2026-12-24T14:29:49.390522+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.8954951763153076,
-            "article": {
-              "title": "Christmas Eve travelers can expect heavy rain and snow across the eastern US",
-              "url": "https://www.chicagotribune.com/2026/12/24/christmas-eve-travel-rain-snow-eastern-us/",
-              "source_id": "chicagotribune.com",
-              "continent": "North America",
-              "published_at": null,
-              "scraped_at_utc": "2026-12-24T14:32:40.837882+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.8785682916641235,
-            "article": {
-              "title": "Christmas Eve Storm Disrupts Holiday Travel Across Northeast US",
-              "url": "https://www.bloomberg.com/news/articles/2026-12-24/christmas-eve-storm-disrupts-us-holiday-travel-across-northeast?srnd=homepage-americas",
-              "source_id": "bloomberg.com",
-              "continent": "North America",
-              "published_at": null,
-              "scraped_at_utc": "2026-12-24T14:32:42.243468+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.8630926609039307,
-            "article": {
-              "title": "USA: Schneestürme durchkreuzen an Weihnachten die Reisepläne",
-              "url": "https://www.diepresse.com/41576890/usa-schneestuerme-durchkreuzen-an-weihnachten-die-reiseplaene",
-              "source_id": "diepresse.com",
-              "continent": "Europe North",
-              "published_at": null,
-              "scraped_at_utc": "2026-12-24T14:27:54.069103+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.8367248773574829,
-            "article": {
-              "title": "Hunderte Flüge gestrichen Schneestürme in den USA durchkreuzen Reisepläne zu Weihnachten",
-              "url": "https://www.spiegel.de/panorama/usa-schneesturm-erschwert-reisen-zu-weihnachten-hunderte-fluege-gestrichen-a-9627d6d7-fd5b-4342-a105-c0ab17878034",
-              "source_id": "spiegel.de",
-              "continent": "Europe North",
-              "published_at": null,
-              "scraped_at_utc": "2026-12-24T14:27:47.187781+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.8183087110519409,
-            "article": {
-              "title": "Heavy rain and snow disrupt holiday air travel across the eastern US",
-              "url": "https://www.france24.com/en/americas/20261224-heavy-rain-and-snow-distrupts-holiday-air-travel-across-the-eastern-us",
-              "source_id": "france24.com",
-              "continent": "Europe South",
-              "published_at": null,
-              "scraped_at_utc": "2026-12-24T14:28:31.418777+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.8150336742401123,
-            "article": {
-              "title": "In den USA werden an Heiligabend Überschwemmungen und Sturm befürchtet",
-              "url": "https://www.nzz.ch/panorama/kurz-vor-weihnachten-wintersturm-gefaehrdet-reiseverkehr-in-den-usa-ld.10100224",
-              "source_id": "nzz.ch",
-              "continent": "Europe South",
-              "published_at": null,
-              "scraped_at_utc": "2026-12-24T14:28:00.047400+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.7948895692825317,
-            "article": {
-              "title": "Christmas Eve traffic on highways expected to increase ahead of midnight",
-              "url": "https://www.thestar.com.my/news/nation/2026/12/24/christmas-eve-traffic-on-highways-expected-to-increase-ahead-of-midnight",
-              "source_id": "thestar.com.my",
-              "continent": "East Asia",
-              "published_at": null,
-              "scraped_at_utc": "2026-12-24T14:34:27.518653+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.7828553915023804,
-            "article": {
-              "title": "Sturmböen und heftiger Regen: Weihnachten wird ungemütlich",
-              "url": "https://www.zdfheute.de/panorama/wetter-weihnachten-102.html",
-              "source_id": "zdfheute.de",
-              "continent": "Europe North",
-              "published_at": null,
-              "scraped_at_utc": "2026-12-24T14:27:56.610190+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.748928427696228,
-            "article": {
-              "title": "Shoppers flock for seafood, last-minute presents on Christmas Eve",
-              "url": "https://www.abc.net.au/news/2026-12-24/australians-christmas-eve-last-minute-shopping/107532042",
-              "source_id": "abc.net.au",
-              "continent": "Oceania",
-              "published_at": null,
-              "scraped_at_utc": "2026-12-24T14:29:50.942718+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.7333393096923828,
-            "article": {
-              "title": "The glow in the sky on Christmas Eve not seen in over two centuries",
-              "url": "https://www.sbs.com.au/news/article/supermoon-christmas-eve-australia-how-to-watch/sq56qhod6",
-              "source_id": "sbs.com.au",
-              "continent": "Oceania",
-              "published_at": null,
-              "scraped_at_utc": "2026-12-24T14:29:52.290492+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.7255820035934448,
-            "article": {
-              "title": "Get Ready for a Rare Christmas Eve Supermoon",
-              "url": "https://time.com/article/2026/12/21/what-to-know-christmas-eve-supermoon/",
-              "source_id": "time.com",
-              "continent": "North America",
-              "published_at": null,
-              "scraped_at_utc": "2026-12-24T14:32:43.777739+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.7234483957290649,
-            "article": {
-              "title": "At least 50 Qantas domestic flights cancelled on Christmas Eve",
-              "url": "https://www.abc.net.au/news/2026-12-24/qantas-flights-cancelled-christmas-eve/107534958",
-              "source_id": "abc.net.au",
-              "continent": "Oceania",
-              "published_at": null,
-              "scraped_at_utc": "2026-12-24T14:29:50.942718+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.7134249210357666,
-            "article": {
-              "title": "France prepares for the traditional Christmas Eve feast",
-              "url": "https://www.france24.com/en/europe/20261224-french-celebrants-prepare-for-the-traditional-christmas-eve-feast",
-              "source_id": "france24.com",
-              "continent": "Europe South",
-              "published_at": null,
-              "scraped_at_utc": "2026-12-24T14:28:31.418777+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.7106093764305115,
-            "article": {
-              "title": "Schnee und Starkregen Wetterchaos führt zu Reisechaos in den USA",
-              "url": "https://www.tagesschau.de/ausland/amerika/usa-wetter-chaos-100.html",
-              "source_id": "tagesschau.de",
-              "continent": "Europe North",
-              "published_at": null,
-              "scraped_at_utc": "2026-12-24T14:27:44.580349+00:00"
-            }
-          }
-        ]
-      },
-      {
-        "score": 18.51031161959485,
-        "size": 6,
-        "n_sources": 6,
-        "n_continents": 4,
-        "continents": [
-          "Europe East",
-          "Europe North",
-          "North America",
-          "South America"
-        ],
-        "coherence": 0.848054826259613,
-        "title": "ООН временно возглавит Кэтрин Поллард. Она станет первой женщиной на этом посту за всю историю организации (но, видимо, ненадолго)",
-        "central_article": {
-          "title": "ООН временно возглавит Кэтрин Поллард. Она станет первой женщиной на этом посту за всю историю организации (но, видимо, ненадолго)",
-          "url": "https://meduza.io/news/2026/12/24/oon-vremenno-vozglavila-ketrin-pollard-ona-stanet-pervoy-zhenschinoy-na-etom-postu-za-vsyu-istoriyu-organizatsii",
-          "source_id": "meduza.io",
-          "continent": "Europe East",
-          "published_at": null,
-          "scraped_at_utc": "2026-12-24T14:31:00.108564+00:00"
-        },
-        "members": [
-          {
-            "sim_to_centroid": 0.8721264600753784,
-            "article": {
-              "title": "ООН временно возглавит Кэтрин Поллард. Она станет первой женщиной на этом посту за всю историю организации (но, видимо, ненадолго)",
-              "url": "https://meduza.io/news/2026/12/24/oon-vremenno-vozglavila-ketrin-pollard-ona-stanet-pervoy-zhenschinoy-na-etom-postu-za-vsyu-istoriyu-organizatsii",
-              "source_id": "meduza.io",
-              "continent": "Europe East",
-              "published_at": null,
-              "scraped_at_utc": "2026-12-24T14:31:00.108564+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.8665105700492859,
-            "article": {
-              "title": "2 uur geleden • Buitenland Met Catherine Pollard krijgt de VN voor het eerst in 81 jaar een vrouw aan het roer",
-              "url": "https://nos.nl/artikel/2645231-met-catherine-pollard-krijgt-de-vn-voor-het-eerst-in-81-jaar-een-vrouw-aan-het-roer",
-              "source_id": "nos.nl",
-              "continent": "Europe North",
-              "published_at": null,
-              "scraped_at_utc": "2026-12-24T14:27:35.162682+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.85033118724823,
-            "article": {
-              "title": "La guyanesa Catherine Pollard jura como secretaria general interina de la ONU",
-              "url": "https://elcomercio.pe/mundo/onu/catherine-pollard-la-diplomatica-de-guyana-jura-como-secretaria-general-interina-de-la-onu-consejo-de-seguridad-antonio-guterres-ultimas-noticia/",
-              "source_id": "elcomercio.pe",
-              "continent": "South America",
-              "published_at": null,
-              "scraped_at_utc": "2026-12-24T14:29:24.383409+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.8408485651016235,
-            "article": {
-              "title": "The United Nations Appoints Its First Female Leader In History, Temporarily",
-              "url": "https://time.com/article/2026/12/24/united-nations-appoints-first-female-leader-only-temporarily/",
-              "source_id": "time.com",
-              "continent": "North America",
-              "published_at": null,
-              "scraped_at_utc": "2026-12-24T14:32:43.777739+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.8360341787338257,
-            "article": {
-              "title": "Quién es Catherine Pollard, nombrada líder interina de la ONU ante el insólito bloqueo para elegir el cargo al que aspira América Latina",
-              "url": "https://www.bbc.com/mundo/articles/cm4ggxw0n3gko",
-              "source_id": "bbc.com",
-              "continent": "Europe North",
-              "published_at": null,
-              "scraped_at_utc": "2026-12-24T14:28:51.274493+00:00"
-            }
-          },
-          {
-            "sim_to_centroid": 0.8224779367446899,
-            "article": {
-              "title": "World UN General Assembly appoints Catherine Pollard as Caretaker Secretary-General , 24 December",
-              "url": "https://armenpress.am/en/article/1269120",
-              "source_id": "armenpress.am",
-              "continent": "Europe East",
-              "published_at": null,
-              "scraped_at_utc": "2026-12-24T14:31:28.516899+00:00"
+              "scraped_at_utc": "2026-12-24T23:20:31.195060+00:00"
             }
           }
         ]
       }
     ],
-    "created_at_utc": "2026-12-24T15:03:54Z"
+    "created_at_utc": "2026-12-24T23:37:47Z"
   }
 ]
